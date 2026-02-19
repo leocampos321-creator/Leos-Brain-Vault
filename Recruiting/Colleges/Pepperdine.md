@@ -4,12 +4,12 @@ conference: "WCC"
 city: "Malibu"
 state: "CA"
 tier: 3
-coach: ""
+coach: "Tim Ward"
 email: ""
-website: ""
+website: "https://pepperdinewaves.com/sports/womens-soccer/coaches"
 interest: "high"
 status: "not_contacted"
-notes: ""
+notes: "Email not publicly indexed — find at pepperdinewaves.com staff directory"
 ---
 # Pepperdine
 
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
-- **Email:**
+- **Head Coach:** Tim Ward
+- **Email:** *(verify at pepperdinewaves.com staff directory)*
 - **Phone:**
-- **Website:**
+- **Website:** https://pepperdinewaves.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

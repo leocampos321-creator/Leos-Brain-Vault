@@ -4,12 +4,12 @@ conference: "ACC"
 city: "Blacksburg"
 state: "VA"
 tier: 3
-coach: ""
+coach: "Chugger Adair"
 email: ""
-website: ""
+website: "https://hokiesports.com/sports/womens-soccer/coaches"
 interest: "high"
 status: "not_contacted"
-notes: ""
+notes: "Email not publicly indexed — find at hokiesports.com staff directory"
 ---
 # Virginia Tech
 
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
-- **Email:**
+- **Head Coach:** Chugger Adair
+- **Email:** *(verify at hokiesports.com staff directory)*
 - **Phone:**
-- **Website:**
+- **Website:** https://hokiesports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "Ivy League"
 city: "Cambridge"
 state: "MA"
 tier: 3
-coach: ""
-email: ""
-website: ""
+coach: "Chris Hamblin"
+email: "hamblin@fas.harvard.edu"
+website: "https://gocrimson.com/sports/womens-soccer/coaches"
 interest: "high"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
-- **Email:**
+- **Head Coach:** Chris Hamblin
+- **Email:** hamblin@fas.harvard.edu
 - **Phone:**
-- **Website:**
+- **Website:** https://gocrimson.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

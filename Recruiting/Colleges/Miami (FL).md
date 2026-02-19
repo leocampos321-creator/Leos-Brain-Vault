@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Coral Gables"
 state: "FL"
 tier: 3
-coach: ""
-email: ""
-website: ""
+coach: "Ken Masuhr"
+email: "soccer@miami.edu"
+website: "https://miamihurricanes.com/sports/soc/coaches"
 interest: "high"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
-- **Email:**
+- **Head Coach:** Ken Masuhr
+- **Email:** soccer@miami.edu
 - **Phone:**
-- **Website:**
+- **Website:** https://miamihurricanes.com/sports/soc/coaches
 
 ## Recruiting Notes
 
