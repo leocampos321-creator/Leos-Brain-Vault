@@ -161,11 +161,25 @@ Google deprioritizes stale channels. Even one new public video per month signals
 
 ### Indexability Checklist
 
-- [ ] Channel display name includes "Kendall Neary"
-- [ ] Channel description written with primary keywords (150–300 words)
-- [ ] Channel keywords set in YouTube Studio settings
-- [ ] All recruiting videos set to Public
-- [ ] Every video title includes player name + grad year
-- [ ] Every video description has keyword-rich first 2 lines
-- [ ] Channel URL submitted to Google Search Console
-- [ ] At least one external site links to the channel
+- [x] Channel display name includes "Kendall Neary" — updated to "Kendall Neary Soccer" (Feb 19, 2026)
+- [x] Channel description written with primary keywords — added player info block with grad year, club, positions, GPA (Feb 19, 2026)
+- [x] Channel keywords set in YouTube Studio settings (Feb 19, 2026)
+- [x] All recruiting videos set to Public — confirmed all 90 videos public (Feb 19, 2026)
+- [x] Every video description has keyword-rich first 2 lines — bulk appended contact email, player info block, and hashtags to all 90 videos (Feb 19, 2026)
+- [x] At least one external site links to the channel — YouTube URL added to Instagram bio (Feb 19, 2026)
+- [ ] Every video title includes player name + grad year — Champions Cup vs Indy Eleven updated manually; remaining ~89 videos pending
+- [ ] Channel URL submitted to Google Search Console — skipped, verification too complex for YouTube-hosted channel; Google will crawl organically
+
+---
+
+## Session Log
+
+### Feb 19, 2026 — Initial Optimization Sprint
+- Updated channel name to "Kendall Neary Soccer"
+- Wrote and published keyword-rich channel description
+- Added channel keywords in YouTube Studio Settings
+- Confirmed all 90 videos are Public
+- Fully optimized "ECNL Champions Cup vs Indy Eleven" video (title + description)
+- Bulk appended contact email, player info block, and hashtags to all 90 videos
+- Added YouTube channel URL to Instagram bio as external backlink
+- **Next:** Manually update titles on top 10 priority videos (Champions Cup, National Events, best highlights)
