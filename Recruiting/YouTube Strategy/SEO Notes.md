@@ -97,3 +97,75 @@ Shorts serve the algorithm (broad discovery). Long-form game film serves coaches
 - Post long-form game film within **1 week of the match** while it's fresh
 - Post Shorts **during or right after tournament weekends** when engagement is highest
 - Avoid posting multiple videos the same day — space at least 24–48 hours apart
+
+---
+
+## Search Engine Indexability (Google / Bing)
+
+Google indexes YouTube channels and videos as standalone search results. A channel that doesn't appear in Google search is either too new, has thin content, or is missing key signals. Work through these in order.
+
+### Step 1 — Fix the Channel Basics in YouTube Studio
+
+Go to **YouTube Studio → Customization → Basic Info**:
+
+- **Channel name:** Should include her full name. Recommended: `Kendall Neary Soccer` or `Kendall Neary | Class of 2031`
+- **Handle:** `@KendallSNeary_15` is fine to keep, but the *display name* matters more for search
+- **Description:** This is the most important field for Google indexing. Write 3–5 sentences using primary keywords naturally. Use this as a starting point:
+
+```
+Kendall Neary | Class of 2031 | Attacking Midfielder / Striker
+Florida Kraze Krush ECNL (2013 Team) | ECNL Southeast Conference
+
+Recruiting highlight videos, Veo game film, and match footage for college coaches.
+D1 soccer recruit | GPA 4.0 | Academic Interest: STEM
+
+For recruiting inquiries: [contact email]
+```
+
+### Step 2 — Add Channel Keywords in YouTube Studio
+
+Go to **YouTube Studio → Settings → Channel → Basic Info → Keywords**. These are hidden from viewers but read by Google. Add:
+
+```
+Kendall Neary, Class of 2031, 2031 soccer recruit, ECNL, Florida Kraze Krush, ECNL Southeast, attacking midfielder, D1 soccer recruiting, college soccer highlights, women's soccer recruiting, soccer game film
+```
+
+### Step 3 — Make Sure All Videos Are Public
+
+Unlisted and private videos are **not indexed by Google**. Any video intended for coaches to find via search must be set to **Public**. Unlisted links can still be shared directly with coaches but won't appear in search results.
+
+### Step 4 — Optimize Every Video's Metadata
+
+Google indexes the title, description, and tags of each video individually. Each video is its own search result. Apply the title and description templates to every existing video — even retroactively. Priority order:
+1. Fix titles first (highest SEO weight)
+2. Fix descriptions (second highest — especially the first 2 lines)
+3. Add/update hashtags
+
+### Step 5 — Request Google Indexing (Optional but Fast)
+
+Once the channel description and at least 2–3 videos are fully optimized:
+1. Go to [Google Search Console](https://search.google.com/search-console) and add the channel URL as a property: `https://www.youtube.com/@KendallSNeary_15`
+2. Use the **URL Inspection** tool to submit the channel URL and individual video URLs for indexing
+3. Google typically crawls submitted URLs within 24–72 hours
+
+### Step 6 — Build an External Signal (Backlink)
+
+Google ranks pages higher when other sites link to them. One strong link is enough to get the channel noticed. Options:
+- Add the YouTube channel URL to any recruiting profile (NCSA, FieldLevel, etc.)
+- Link to it from a recruiting blog post, BeReal, or any public social profile
+- Ask Florida Kraze Krush to share a video on their social accounts — a link from a club with established domain authority helps significantly
+
+### Step 7 — Maintain Posting Cadence
+
+Google deprioritizes stale channels. Even one new public video per month signals an active channel and prompts re-crawling of the entire channel page.
+
+### Indexability Checklist
+
+- [ ] Channel display name includes "Kendall Neary"
+- [ ] Channel description written with primary keywords (150–300 words)
+- [ ] Channel keywords set in YouTube Studio settings
+- [ ] All recruiting videos set to Public
+- [ ] Every video title includes player name + grad year
+- [ ] Every video description has keyword-rich first 2 lines
+- [ ] Channel URL submitted to Google Search Console
+- [ ] At least one external site links to the channel
