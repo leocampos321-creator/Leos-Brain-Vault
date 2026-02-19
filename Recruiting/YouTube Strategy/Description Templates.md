@@ -1,0 +1,1 @@
+boilerplate structure to use for every video

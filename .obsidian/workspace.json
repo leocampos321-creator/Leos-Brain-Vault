@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "23ca62ff139adb2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "de04f2b585a4723b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "72c343637ee2121c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SEO Notes"
+            }
+          }
+        ]
+      },
+      {
+        "id": "abafe7ed8647da0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d7b735e17ed88c6a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dfddd44e58a01edd",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ea00fccd6388c79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54721e0f3c5d3731",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fced7751b5fb5e99",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "69d505e54999d9e9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3139b200b77a6410",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a74a05cfcbda477",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad11c65366f7c8af",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SEO Notes"
+            }
+          },
+          {
+            "id": "1b16a4ec0fa0e1bd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SEO Notes"
+            }
+          },
+          {
+            "id": "63d0b422b9253243",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d8eb0b55e318a0d7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "cb0a66621756e204",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SEO Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "72c343637ee2121c",
+  "lastOpenFiles": [
+    "Recruiting/YouTube Strategy/Description Templates.md",
+    "Recruiting/YouTube Strategy/SEO Notes.md",
+    "Recruiting/YouTube Strategy/Title Templates.md",
+    "Recruiting/YouTube Strategy/Hashtags.md",
+    "Recruiting/Notes/Player Profile.md",
+    "Recruiting/YouTube Strategy",
+    "Recruiting/Camp Invites/IMG_3670.png",
+    "Recruiting/Camp Invites/IMG_3731.png",
+    "Recruiting/Camp Invites/IMG_3930.png",
+    "Recruiting/Camp Invites/IMG_4013.png",
+    "Recruiting/Camp Invites/IMG_3998.png",
+    "Recruiting/Camp Invites/IMG_3817.png",
+    "Recruiting/Camp Invites/IMG_4011.png",
+    "Recruiting/Camp Invites/IMG_4027.png",
+    "Recruiting/Camp Invites/IMG_4014.png",
+    "Recruiting/Camp Invites/IMG_3933.png",
+    "Recruiting/Camp Invites",
+    "Recruiting/Video Tracker",
+    "Recruiting/Email Templates",
+    "Welcome to Leo's Personal Vault.md",
+    "Recruiting/Notes",
+    "Recruiting"
+  ]
+}
