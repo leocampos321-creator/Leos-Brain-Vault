@@ -10,14 +10,12 @@
 - **Contact:** lcampos222@att.net
 
 ## Target Schools
-| School | Coach | Email | Phone |
-|--------|-------|-------|-------|
-| Harvard | Chris Hamblin | hamblin@fas.harvard.edu | — |
-| Miami (FL) | Ken Masuhr | soccer@miami.edu | — |
-| Virginia Tech | Chugger Adair | verify at hokiesports.com | — |
-| Wake Forest | Tony da Luz | daluz@wfu.edu | 336-758-4375 |
-| Oklahoma | Matt Mott | mattmott@ou.edu | — |
-| Pepperdine | Tim Ward | verify at pepperdinewaves.com | — |
+Harvard, Miami (FL), Virginia Tech, Wake Forest, Oklahoma, Pepperdine
+— Coach contacts are in individual notes under `Recruiting/Colleges/`
+
+## Outreach Strategy (future — 9th grade+)
+Coach email campaigns before and after ECNL showcases and major events.
+Email Templates folder will hold pre/post-event templates when ready.
 
 ## Vault Structure
 ```
