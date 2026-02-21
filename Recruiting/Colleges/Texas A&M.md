@@ -4,9 +4,9 @@ conference: "SEC"
 city: "College Station"
 state: "TX"
 tier: 2
-coach: ""
+coach: "Bobby Shuttleworth"
 email: ""
-website: ""
+website: "https://12thman.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Bobby Shuttleworth
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://12thman.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

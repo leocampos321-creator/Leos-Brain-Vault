@@ -25,7 +25,9 @@ Run `/process-invites` anytime you add a new image to `Recruiting/Camp Invites/`
 | Pepperdine | All Girls College ID Clinic | Jun 29–30, 2026 | Pepperdine University, Malibu CA | — | — | malibusocceracademy.com | invited | IMG_3817 |
 | Georgia | Elite ID Camp I | Mar 28, 2026 | Athens, GA | Gr 8–12, Girls | — | Bulldog Soccer 2026 Summer Camp Series | invited | IMG_3930, IMG_4012 |
 | Georgia | Elite ID Camp II | Jun 8, 2026 | Athens, GA | Gr 8+, Girls | — | Bulldog Soccer 2026 Summer Camp Series | invited | IMG_3930, IMG_4012 |
+| Georgia | Residential Camp I | Jun 11–14, 2026 | Athens, GA | Girls ages 8–16 | — | Bulldog Soccer 2026 Summer Camp Series | invited | E14C269F |
 | Georgia | Residential Camp II | Jul 8–12, 2026 | Athens, GA | Gr 8–16, Girls | — | Bulldog Soccer 2026 Summer Camp Series | invited | IMG_3930, IMG_4012 |
+| Georgia | Goalkeeper and Striker Camp | Jul 17, 2026 | Athens, GA | Ages 8–18 | — | Bulldog Soccer 2026 Summer Camp Series | invited | E14C269F |
 | Harvard | Summer College ID Clinic — Session 1 | Jul 6–7, 2026 | Harvard University Athletic Facilities, Cambridge MA | Gr 7–12, Girls | $385 | crimsonsoccer.us/girls-summer-college-id.html | invited | IMG_3998 |
 | Harvard | Summer College ID Clinic — Session 2 | Jul 9–10, 2026 | Harvard University Athletic Facilities, Cambridge MA | Gr 7–12, Girls | $385 | crimsonsoccer.us/girls-summer-college-id.html | invited | IMG_3998 |
 | Harvard | Summer College ID Clinic — Session 3 | Jul 27–28, 2026 | Harvard University Athletic Facilities, Cambridge MA | Gr 7–12, Girls | $385 | crimsonsoccer.us/girls-summer-college-id.html | invited | IMG_3998 |
@@ -44,4 +46,4 @@ Run `/process-invites` anytime you add a new image to `Recruiting/Camp Invites/`
 - **Virginia Tech (IMG_3731/3933)** — Teams of 8+ receive $75/person discount. $250 deposit required. Coaches receive discounted room & board.
 - **Harvard Summer (IMG_3998)** — Three session options. Day 1: 12:30pm–8:00pm, Day 2: 9:00am–2:00pm. Sells out — register early.
 - **Miami (IMG_3671)** — No specific dates given. Email from Ken Masuhr (Head Coach) directly. Limit of 50 registrants per session.
-- **Georgia (IMG_3930/4012)** — Full 2026 camp series announced. Listed camps are the ones relevant for Kendall's age/level. Full series available at Bulldog Soccer link.
+- **Georgia (IMG_3930/4012/E14C269F)** — Full 2026 camp series announced. E14C269F is a duplicate flyer; added Residential Camp I and Goalkeeper & Striker Camp not previously logged. Full series at Bulldog Soccer link. Note: GK & Striker Camp date (Jul 17) is a best-read from blurry image — confirm before registering.

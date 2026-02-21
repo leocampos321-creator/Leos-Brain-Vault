@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Chicago"
 state: "IL"
 tier: 4
-coach: ""
+coach: "Michele O'Brien"
 email: ""
-website: ""
+website: "https://depaulbluedemons.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Michele O'Brien
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://depaulbluedemons.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

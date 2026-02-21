@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Gainesville"
 state: "FL"
 tier: 4
-coach: ""
+coach: "Nick Zimmerman"
 email: ""
-website: ""
+website: "https://floridagators.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Nick Zimmerman
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://floridagators.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

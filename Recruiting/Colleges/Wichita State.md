@@ -4,7 +4,7 @@ conference: "AAC"
 city: "Wichita"
 state: "KS"
 tier: 4
-coach: ""
+coach: "N/A - No D1 program"
 email: ""
 website: ""
 interest: "unknown"
@@ -21,7 +21,7 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** N/A - No D1 program
 - **Email:**
 - **Phone:**
 - **Website:**

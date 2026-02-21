@@ -4,9 +4,9 @@ conference: "WCC"
 city: "San Diego"
 state: "CA"
 tier: 3
-coach: ""
+coach: "Greg LaPorte"
 email: ""
-website: ""
+website: "https://usdtoreros.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Greg LaPorte
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://usdtoreros.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Tallahassee"
 state: "FL"
 tier: 1
-coach: ""
+coach: "Brian Pensky"
 email: ""
-website: ""
+website: "https://seminoles.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Brian Pensky
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://seminoles.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

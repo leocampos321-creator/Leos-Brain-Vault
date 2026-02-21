@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Charlottesville"
 state: "VA"
 tier: 1
-coach: ""
+coach: "Steve Swanson"
 email: ""
-website: ""
+website: "https://virginiasports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Steve Swanson
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://virginiasports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

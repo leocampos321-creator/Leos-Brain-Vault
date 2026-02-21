@@ -4,9 +4,9 @@ conference: "Big 12"
 city: "Salt Lake City"
 state: "UT"
 tier: 3
-coach: ""
+coach: "Hideki Nakada"
 email: ""
-website: ""
+website: "https://utahutes.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Hideki Nakada
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://utahutes.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

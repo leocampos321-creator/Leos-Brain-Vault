@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Queens"
 state: "NY"
 tier: 4
-coach: ""
+coach: "Ian Stone"
 email: ""
-website: ""
+website: "https://redstormsports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Ian Stone
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://redstormsports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

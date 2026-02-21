@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Columbia"
 state: "MO"
 tier: 4
-coach: ""
+coach: "Stefanie Golan"
 email: ""
-website: ""
+website: "https://mutigers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Stefanie Golan
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://mutigers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

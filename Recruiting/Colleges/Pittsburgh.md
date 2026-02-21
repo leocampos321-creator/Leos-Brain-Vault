@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Pittsburgh"
 state: "PA"
 tier: 3
-coach: ""
+coach: "Ben Waldrum"
 email: ""
-website: ""
+website: "https://pittsburghpanthers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Ben Waldrum
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://pittsburghpanthers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

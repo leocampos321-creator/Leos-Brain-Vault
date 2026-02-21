@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Eugene"
 state: "OR"
 tier: 3
-coach: ""
+coach: "Tracy Joyner"
 email: ""
-website: ""
+website: "https://goducks.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Tracy Joyner
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://goducks.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

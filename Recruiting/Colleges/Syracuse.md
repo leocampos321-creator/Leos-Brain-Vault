@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Syracuse"
 state: "NY"
 tier: 3
-coach: ""
+coach: "Nicky Adams"
 email: ""
-website: ""
+website: "https://cuse.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Nicky Adams
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://cuse.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

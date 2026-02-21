@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Athens"
 state: "GA"
 tier: 4
-coach: ""
+coach: "Keidane McAlpine"
 email: ""
-website: ""
+website: "https://georgiadogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Keidane McAlpine
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://georgiadogs.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

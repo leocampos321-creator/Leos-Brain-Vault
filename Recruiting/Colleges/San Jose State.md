@@ -4,9 +4,9 @@ conference: "Mountain West"
 city: "San Jose"
 state: "CA"
 tier: 4
-coach: ""
+coach: "Sonia Curvelo"
 email: ""
-website: ""
+website: "https://sjsuspartans.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Sonia Curvelo
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://sjsuspartans.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Stanford"
 state: "CA"
 tier: 1
-coach: ""
+coach: "Paul Ratcliffe"
 email: ""
-website: ""
+website: "https://gostanford.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Paul Ratcliffe
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gostanford.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

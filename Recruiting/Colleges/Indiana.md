@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Bloomington"
 state: "IN"
 tier: 3
-coach: ""
+coach: "Josh Rife"
 email: ""
-website: ""
+website: "https://iuhoosiers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Josh Rife
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://iuhoosiers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "Ivy League"
 city: "New Haven"
 state: "CT"
 tier: 4
-coach: ""
+coach: "Sarah Martinez"
 email: ""
-website: ""
+website: "https://yalebulldogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Sarah Martinez
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://yalebulldogs.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

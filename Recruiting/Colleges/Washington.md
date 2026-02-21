@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Seattle"
 state: "WA"
 tier: 2
-coach: ""
+coach: "Nicole Van Dyke"
 email: ""
-website: ""
+website: "https://gohuskies.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Nicole Van Dyke
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gohuskies.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

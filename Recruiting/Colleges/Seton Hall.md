@@ -4,9 +4,9 @@ conference: "Big East"
 city: "South Orange"
 state: "NJ"
 tier: 4
-coach: ""
+coach: "Josh Osit"
 email: ""
-website: ""
+website: "https://shupirates.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Josh Osit
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://shupirates.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

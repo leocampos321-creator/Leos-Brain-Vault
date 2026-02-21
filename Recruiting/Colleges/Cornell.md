@@ -4,9 +4,9 @@ conference: "Ivy League"
 city: "Ithaca"
 state: "NY"
 tier: 4
-coach: ""
+coach: "Rob Ferguson"
 email: ""
-website: ""
+website: "https://cornellbigred.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Rob Ferguson
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://cornellbigred.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

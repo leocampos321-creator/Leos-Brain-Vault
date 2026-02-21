@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Raleigh"
 state: "NC"
 tier: 4
-coach: ""
+coach: "Gary Higgins"
 email: ""
-website: ""
+website: "https://gopack.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Gary Higgins
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gopack.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

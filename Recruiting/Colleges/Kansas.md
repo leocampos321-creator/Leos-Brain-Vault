@@ -4,9 +4,9 @@ conference: "Big 12"
 city: "Lawrence"
 state: "KS"
 tier: 4
-coach: ""
+coach: "Nate Lie"
 email: ""
-website: ""
+website: "https://kuathletics.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Nate Lie
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://kuathletics.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

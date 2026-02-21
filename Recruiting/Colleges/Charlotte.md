@@ -4,9 +4,9 @@ conference: "AAC"
 city: "Charlotte"
 state: "NC"
 tier: 4
-coach: ""
+coach: "Brandi Fontaine"
 email: ""
-website: ""
+website: "https://charlotte49ers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Brandi Fontaine
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://charlotte49ers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

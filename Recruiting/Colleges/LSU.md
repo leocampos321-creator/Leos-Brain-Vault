@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Baton Rouge"
 state: "LA"
 tier: 4
-coach: ""
+coach: "Sian Hudson"
 email: ""
-website: ""
+website: "https://lsusports.net/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Sian Hudson
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://lsusports.net/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

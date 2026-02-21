@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Madison"
 state: "WI"
 tier: 2
-coach: ""
+coach: "Paula Wilkins"
 email: ""
-website: ""
+website: "https://uwbadgers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Paula Wilkins
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://uwbadgers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

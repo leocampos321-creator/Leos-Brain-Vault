@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Durham"
 state: "NC"
 tier: 1
-coach: ""
+coach: "Kieran Hall"
 email: ""
-website: ""
+website: "https://goduke.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Kieran Hall
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://goduke.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

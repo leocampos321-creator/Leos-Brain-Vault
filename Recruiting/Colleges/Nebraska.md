@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Lincoln"
 state: "NE"
 tier: 3
-coach: ""
+coach: "John Walker"
 email: ""
-website: ""
+website: "https://huskers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** John Walker
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://huskers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

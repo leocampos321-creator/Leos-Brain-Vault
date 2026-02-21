@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Omaha"
 state: "NE"
 tier: 4
-coach: ""
+coach: "Jimmy Walker"
 email: ""
-website: ""
+website: "https://gocreighton.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Jimmy Walker
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gocreighton.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

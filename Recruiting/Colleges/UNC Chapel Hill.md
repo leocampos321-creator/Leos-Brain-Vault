@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Chapel Hill"
 state: "NC"
 tier: 1
-coach: ""
+coach: "Damon Nahas"
 email: ""
-website: ""
+website: "https://goheels.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Damon Nahas
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://goheels.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

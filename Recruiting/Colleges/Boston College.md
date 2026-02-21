@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Chestnut Hill"
 state: "MA"
 tier: 3
-coach: ""
+coach: "Chris Watkins"
 email: ""
-website: ""
+website: "https://bceagles.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Chris Watkins
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://bceagles.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

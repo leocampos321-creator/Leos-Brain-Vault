@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "State College"
 state: "PA"
 tier: 2
-coach: ""
+coach: "Erica Dambach"
 email: ""
-website: ""
+website: "https://gopsusports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Erica Dambach
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gopsusports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

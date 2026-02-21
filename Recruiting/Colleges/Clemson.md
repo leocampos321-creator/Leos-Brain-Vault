@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Clemson"
 state: "SC"
 tier: 4
-coach: ""
+coach: "Eddie Radwanski"
 email: ""
-website: ""
+website: "https://clemsontigers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Eddie Radwanski
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://clemsontigers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

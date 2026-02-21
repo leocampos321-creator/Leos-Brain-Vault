@@ -4,9 +4,9 @@ conference: "Big 12"
 city: "Fort Worth"
 state: "TX"
 tier: 2
-coach: ""
+coach: "Eric Bell"
 email: ""
-website: ""
+website: "https://gofrogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Eric Bell
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gofrogs.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

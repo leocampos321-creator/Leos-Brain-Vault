@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Los Angeles"
 state: "CA"
 tier: 3
-coach: ""
+coach: "Jane Alukonis"
 email: ""
-website: ""
+website: "https://usctrojans.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Jane Alukonis
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://usctrojans.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

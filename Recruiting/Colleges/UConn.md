@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Storrs"
 state: "CT"
 tier: 4
-coach: ""
+coach: "Margaret Rodriguez"
 email: ""
-website: ""
+website: "https://uconnhuskies.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Margaret Rodriguez
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://uconnhuskies.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

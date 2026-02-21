@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Milwaukee"
 state: "WI"
 tier: 4
-coach: ""
+coach: "Chris Allen"
 email: ""
-website: ""
+website: "https://gomarquette.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Chris Allen
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gomarquette.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

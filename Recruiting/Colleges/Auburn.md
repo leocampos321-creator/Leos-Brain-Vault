@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Auburn"
 state: "AL"
 tier: 4
-coach: ""
+coach: "James Armstrong"
 email: ""
-website: ""
+website: "https://auburntigers.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** James Armstrong
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://auburntigers.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

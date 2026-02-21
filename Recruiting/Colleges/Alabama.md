@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Tuscaloosa"
 state: "AL"
 tier: 4
-coach: ""
+coach: "Wes Hart"
 email: ""
-website: ""
+website: "https://rolltide.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Wes Hart
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://rolltide.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

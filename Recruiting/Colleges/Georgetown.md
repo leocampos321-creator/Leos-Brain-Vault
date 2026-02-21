@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Washington"
 state: "DC"
 tier: 1
-coach: ""
+coach: "Dave Nolan"
 email: ""
-website: ""
+website: "https://guhoyas.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Dave Nolan
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://guhoyas.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

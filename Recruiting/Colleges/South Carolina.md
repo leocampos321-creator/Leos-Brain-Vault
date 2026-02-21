@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Columbia"
 state: "SC"
 tier: 2
-coach: ""
+coach: "Shelley Smith"
 email: ""
-website: ""
+website: "https://gamecocksonline.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Shelley Smith
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gamecocksonline.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

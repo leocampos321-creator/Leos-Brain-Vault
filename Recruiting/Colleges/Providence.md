@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Providence"
 state: "RI"
 tier: 4
-coach: ""
+coach: "Sam Lopes"
 email: ""
-website: ""
+website: "https://friars.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Sam Lopes
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://friars.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "WCC"
 city: "Santa Clara"
 state: "CA"
 tier: 2
-coach: ""
+coach: "Jerry Smith"
 email: ""
-website: ""
+website: "https://santaclarabroncos.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Jerry Smith
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://santaclarabroncos.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Starkville"
 state: "MS"
 tier: 4
-coach: ""
+coach: "Kevin O'Brien"
 email: ""
-website: ""
+website: "https://hailstate.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Kevin O'Brien
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://hailstate.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

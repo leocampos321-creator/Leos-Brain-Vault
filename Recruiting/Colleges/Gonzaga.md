@@ -4,9 +4,9 @@ conference: "WCC"
 city: "Spokane"
 state: "WA"
 tier: 3
-coach: ""
+coach: "Katie Benz"
 email: ""
-website: ""
+website: "https://gozags.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Katie Benz
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://gozags.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

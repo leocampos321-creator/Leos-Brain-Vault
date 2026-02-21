@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Notre Dame"
 state: "IN"
 tier: 1
-coach: ""
+coach: "Nate Norman"
 email: ""
-website: ""
+website: "https://fightingirish.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Nate Norman
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://fightingirish.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

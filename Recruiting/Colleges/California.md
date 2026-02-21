@@ -4,9 +4,9 @@ conference: "ACC"
 city: "Berkeley"
 state: "CA"
 tier: 4
-coach: ""
+coach: "Neil McGuire"
 email: ""
-website: ""
+website: "https://calbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Neil McGuire
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://calbears.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

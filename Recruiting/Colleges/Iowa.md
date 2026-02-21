@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Iowa City"
 state: "IA"
 tier: 2
-coach: ""
+coach: "Dean Ward"
 email: ""
-website: ""
+website: "https://hawkeyesports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Dean Ward
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://hawkeyesports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

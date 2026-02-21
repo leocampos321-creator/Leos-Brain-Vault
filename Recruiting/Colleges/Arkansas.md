@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Fayetteville"
 state: "AR"
 tier: 2
-coach: ""
+coach: "Colby Hale"
 email: ""
-website: ""
+website: "https://razorbacks.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Colby Hale
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://razorbacks.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

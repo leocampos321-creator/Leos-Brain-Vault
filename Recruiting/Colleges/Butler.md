@@ -4,9 +4,9 @@ conference: "Big East"
 city: "Indianapolis"
 state: "IN"
 tier: 4
-coach: ""
+coach: "Tari St. John"
 email: ""
-website: ""
+website: "https://butlersports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Tari St. John
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://butlersports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

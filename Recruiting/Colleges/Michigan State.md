@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "East Lansing"
 state: "MI"
 tier: 2
-coach: ""
+coach: "Jeff Hosler"
 email: ""
-website: ""
+website: "https://msuspartans.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Jeff Hosler
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://msuspartans.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

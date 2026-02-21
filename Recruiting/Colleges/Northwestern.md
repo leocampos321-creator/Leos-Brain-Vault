@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Evanston"
 state: "IL"
 tier: 3
-coach: ""
+coach: "Michael Moynihan"
 email: ""
-website: ""
+website: "https://nusports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Michael Moynihan
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://nusports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

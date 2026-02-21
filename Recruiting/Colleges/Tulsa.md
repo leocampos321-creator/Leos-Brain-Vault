@@ -4,9 +4,9 @@ conference: "AAC"
 city: "Tulsa"
 state: "OK"
 tier: 4
-coach: ""
+coach: "Jim Rhein"
 email: ""
-website: ""
+website: "https://tulsahurricane.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Jim Rhein
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://tulsahurricane.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

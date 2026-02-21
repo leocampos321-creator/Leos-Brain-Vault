@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Columbus"
 state: "OH"
 tier: 3
-coach: ""
+coach: "Lori Walker-Hock"
 email: ""
-website: ""
+website: "https://ohiostatebuckeyes.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Lori Walker-Hock
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://ohiostatebuckeyes.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

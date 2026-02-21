@@ -4,9 +4,9 @@ conference: "Mountain West"
 city: "Las Vegas"
 state: "NV"
 tier: 4
-coach: ""
+coach: "Kacey Bingham"
 email: ""
-website: ""
+website: "https://unlvrebels.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Kacey Bingham
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://unlvrebels.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

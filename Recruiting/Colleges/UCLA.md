@@ -4,9 +4,9 @@ conference: "Big Ten"
 city: "Los Angeles"
 state: "CA"
 tier: 1
-coach: ""
+coach: "Gof Boyoko"
 email: ""
-website: ""
+website: "https://uclabruins.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Gof Boyoko
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://uclabruins.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

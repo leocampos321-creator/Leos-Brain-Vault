@@ -4,9 +4,9 @@ conference: "Big 12"
 city: "Houston"
 state: "TX"
 tier: 4
-coach: ""
+coach: "Ben Williams"
 email: ""
-website: ""
+website: "https://uhcougars.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Ben Williams
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://uhcougars.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

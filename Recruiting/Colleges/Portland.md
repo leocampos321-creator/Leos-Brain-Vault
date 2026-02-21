@@ -4,9 +4,9 @@ conference: "WCC"
 city: "Portland"
 state: "OR"
 tier: 2
-coach: ""
+coach: "Michelle French"
 email: ""
-website: ""
+website: "https://portlandpilots.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Michelle French
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://portlandpilots.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Austin"
 state: "TX"
 tier: 4
-coach: ""
+coach: "Margueritte Bates"
 email: ""
-website: ""
+website: "https://texaslonghorns.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Margueritte Bates
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://texaslonghorns.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 

@@ -4,9 +4,9 @@ conference: "SEC"
 city: "Knoxville"
 state: "TN"
 tier: 1
-coach: ""
+coach: "Joe Kirt"
 email: ""
-website: ""
+website: "https://utsports.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "not_contacted"
 notes: ""
@@ -21,10 +21,10 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:**
+- **Head Coach:** Joe Kirt
 - **Email:**
 - **Phone:**
-- **Website:**
+- **Website:** https://utsports.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
 
