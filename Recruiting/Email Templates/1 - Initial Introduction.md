@@ -43,7 +43,7 @@
 - [ ] Confirm coach name is current — coaching changes happen
 - [ ] Attach Player Profile (PDF or link)
 - [ ] Verify YouTube channel has recent, public game film
-- [ ] Update contact email/phone if different from lcampos222@att.net
+- [ ] Confirm contact email is kendallsneary2031@gmail.com
 
 ## Notes
 - Keep it under 250 words — coaches read dozens of these

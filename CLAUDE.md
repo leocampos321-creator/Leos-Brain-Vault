@@ -1,4 +1,6 @@
-# Vault Context for Claude
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Player
 - **Name:** Kendall S. Neary
@@ -6,8 +8,9 @@
 - **Club:** Florida Kraze Krush ECNL (2013 Team) — ECNL Southeast
 - **Positions:** Left Forward / Attacking Midfielder (#7, #10, #11) — primarily left forward; occasional center mid
 - **GPA:** 4.0 | **Academic Interest:** STEM
-- **YouTube:** @KendallSNeary_15
-- **Contact:** lcampos222@att.net
+- **YouTube:** @KendallSNeary_15 ("Kendall Neary Soccer")
+- **Recruiting Email:** kendallsneary2031@gmail.com — ALL coach emails sent from this address only
+- **Parent Contact:** lcampos222@att.net — NEVER send coach emails from this address (hard guardrail)
 
 ## Target Schools
 Harvard, Miami (FL), Virginia Tech, Wake Forest, Oklahoma, Pepperdine
@@ -16,6 +19,12 @@ Harvard, Miami (FL), Virginia Tech, Wake Forest, Oklahoma, Pepperdine
 ## Outreach Strategy (future — 9th grade+)
 Coach email campaigns before and after ECNL showcases and major events.
 Email Templates folder will hold pre/post-event templates when ready.
+
+## Email Rules (Hard Guardrails)
+1. **Always preview before sending** — draft every email and present it for review/edits before sending. Never send without explicit approval.
+2. **Introduction emails are one-time only** — before sending any intro email, check the college note's `status` field. If status is anything other than `not_contacted`, do NOT send an intro email. Intro emails are first-outreach only.
+3. **Always send from kendallsneary2031@gmail.com** — never use lcampos222@att.net or any other address.
+4. **Update status after sending** — after a confirmed send, update the college note's YAML `status` from `not_contacted` to `emailed`.
 
 ## Vault Structure
 ```
@@ -26,18 +35,28 @@ Recruiting/
 ├── Camp Invites/             # Screenshot images of email invites
 ├── Email Templates/          # (empty — to be built)
 ├── Notes/
-│   └── Player Profile.md
+│   ├── Player Profile.md
+│   └── Stats.md
 ├── Video Tracker/            # (empty — to be built)
-└── YouTube Strategy/         # Hashtags, Title Templates, Description Templates, SEO Notes
+└── YouTube Strategy/
+    ├── Description Templates.md
+    ├── Hashtags.md
+    ├── SEO Notes.md
+    └── Title Templates.md
 ```
 
 ## Skills
-- `/process-invites` — reads new images in Camp Invites/, extracts data, updates Camp Invite Tracker.md
+- `/process-invites` — reads new images in `Camp Invites/`, extracts data, updates `Camp Invite Tracker.md`
+
+## Camp Invite Tracker
+Status key: `invited` · `registered` · `attended` · `declined` · `expired` · `⚠️ upcoming`
+
+The `⚠️ Action Required` section at the top of the tracker surfaces upcoming camps that need attention.
 
 ## Stats
 - ECNL and all-competition stats tracked in `Recruiting/Notes/Stats.md`
 - Source: DarkHorse AI (directional, not 100% accurate)
-- Current data: 2023-24 / 2024-25 combined — 17G / 16A across 20 ECNL games
+- Current data: 2023-24 / 2024-25 combined — 17G / 16A across 20 ECNL games (ECNL); 25G / 28A across 32 games (all-competition)
 
 ## NCAA Recruiting Timeline (Class of 2031)
 - **June 15, 2029** (after sophomore year): coaches may begin direct contact — calls, texts, emails, DMs, verbal offers
@@ -48,7 +67,7 @@ Recruiting/
 
 ## Key Facts
 - Obsidian vault with Dataview plugin installed
-- College notes use YAML frontmatter: name, conference, city, state, tier, coach, email, website, interest, status
-- Interest values: `high` / `unknown` — 6 target schools pre-tagged `high`
-- Status values: `not_contacted` / `emailed` / `responded` / `visited` / `committed`
+- College notes use YAML frontmatter: `name`, `conference`, `city`, `state`, `tier`, `coach`, `email`, `website`, `interest`, `status`, `notes`
+- `interest` values: `high` / `unknown` — 6 target schools pre-tagged `high`
+- `status` values: `not_contacted` / `emailed` / `responded` / `visited` / `committed`
 - YouTube SEO optimized Feb 19, 2026 — channel name "Kendall Neary Soccer", bulk description update done

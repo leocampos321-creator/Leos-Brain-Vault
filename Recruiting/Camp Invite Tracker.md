@@ -10,7 +10,7 @@ Run `/process-invites` anytime you add a new image to `Recruiting/Camp Invites/`
 
 | School | Camp Type | Date | Status | Notes |
 |--------|-----------|------|--------|-------|
-| Oklahoma | Winter Prospect ID Camp | Feb 28, 2026 | ⚠️ upcoming | **9 days away.** Register at mattmottsoccercamps.com · Contact: gruss@ou.edu |
+| Oklahoma | Winter Prospect ID Camp | Feb 28, 2026 | ⚠️ upcoming | **6 days away.** Register at mattmottsoccercamps.com · Contact: gruss@ou.edu |
 
 ---
 
@@ -37,10 +37,13 @@ Run `/process-invites` anytime you add a new image to `Recruiting/Camp Invites/`
 | Oklahoma State | College Experience Camp | Jun 1–4, 2025 | Oklahoma State University, Stillwater OK | — | — | — | expired | IMG_4014 |
 | USF | ID Camp | Apr 25, 2026 | USF Women's Soccer Training Facility, Tampa FL | Gr 8–Soph JUCO | — | girlsusfwomenssoccercamps.totalcamps.com | invited | IMG_4027 |
 | USF | ID Camp | Jul 18, 2026 | USF Women's Soccer Training Facility, Tampa FL | Gr 8–Soph JUCO | — | girlsusfwomenssoccercamps.totalcamps.com | invited | IMG_4027 |
+| Wake Forest | Spring College Camp (Spry Stadium) | 2026 (dates TBD) | Wake Forest University, Winston-Salem NC | — | — | CLICK HERE TO REGISTER (link in email) | invited | BEC93C5B |
 
 ---
 
 ## Notes
+
+- **Wake Forest (BEC93C5B)** — Email from Brittany Cameron (staff), Jan 20. Personal invite to 2026 Spring College Camp at Spry Stadium. Notable: Wake Forest facilities named host site for German National Team at 2026 Men's World Cup. Specific dates not visible in screenshot — confirm via registration link.
 
 - **Pepperdine (IMG_3817)** — Multi-school event hosted by Malibu Soccer Academy. Confirmed schools: Pepperdine, Cal Berkeley, USD, UC Santa Barbara, Long Beach State, Cal State Northridge, Point Loma, California Lutheran + more. Registration opened Jan 1.
 - **Virginia Tech (IMG_3731/3933)** — Teams of 8+ receive $75/person discount. $250 deposit required. Coaches receive discounted room & board.
