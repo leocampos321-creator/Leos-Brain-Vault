@@ -2,6 +2,9 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Default Working Context
+When Leo opens a terminal session, assume we are working in this vault: `/Users/leocampos/Documents/Leo's Personal Vault`. All recruiting tasks, emails, and file edits happen here. No need to ask where to work.
+
 ## Player
 - **Name:** Kendall S. Neary
 - **Grad Year:** Class of 2031 (current 7th grader)
