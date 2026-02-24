@@ -25,7 +25,8 @@ Email Templates folder will hold pre/post-event templates when ready.
 2. **Introduction emails are one-time only** — before sending any intro email, check the college note's `status` field. If status is anything other than `not_contacted`, do NOT send an intro email. Intro emails are first-outreach only.
 3. **Always send from kendallsneary2031@gmail.com** — never use lcampos222@att.net or any other address.
 4. **Update status after sending** — after a confirmed send, update the college note's YAML `status` from `not_contacted` to `emailed`.
-5. **Kendall's voice only** — all emails must sound like Kendall, not like a template or an adult writing for her. Read `Recruiting/Notes/Player Profile.md` (Voice & Personality section) before drafting any email. Key traits to reflect: direct and specific, no fluff, short sentences, confident without being showy, motivated by family. Use her actual phrases and patterns as a guide. Never use em dashes (—) as they are a known AI writing signal. Use plain punctuation instead.
+5. **Kendall's voice only** — all emails must sound like Kendall, not like a template or an adult writing for her. Read `Recruiting/Notes/Player Profile.md` (Voice & Personality section) before drafting any email. Key traits to reflect: direct and specific, no fluff, short sentences, confident without being showy, motivated by family. Use her actual phrases and patterns as a guide.
+6. **No em dashes, ever** — do not use em dashes (—) or double hyphens (--) in any email. Both are known AI writing signals. Use periods, commas, or plain sentence structure instead.
 
 ## Vault Structure
 ```
