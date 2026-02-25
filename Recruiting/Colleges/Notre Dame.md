@@ -5,10 +5,10 @@ city: "Notre Dame"
 state: "IN"
 tier: 1
 coach: "Nate Norman"
-email: "mnorman@nd.edu"
+email: "nnorman@nd.edu"
 website: "https://fightingirish.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Notre Dame
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Nate Norman
-- **Email:** mnorman@nd.edu
+- **Email:** nnorman@nd.edu
 - **Phone:**
 - **Website:** https://fightingirish.com/sports/womens-soccer/coaches
 
@@ -60,4 +60,5 @@ youtube.com/@KendallSNeary_15 | kendallsneary2031@gmail.com
 
 | Date | Type | Notes |
 |------|------|-------|
-| 2026-02-24 | Intro email FAILED | Email to mnorman@nd.edu did not go through — need correct email |
+| 2026-02-24 | Intro email FAILED | Email to mnorman@nd.edu did not go through — wrong initial |
+| 2026-02-24 | Intro email sent | Resent to nnorman@nd.edu |

@@ -5,10 +5,10 @@ city: "Waco"
 state: "TX"
 tier: 1
 coach: "Michelle Lenard"
-email: "mlenard@baylor.edu"
+email: "michelle_lenard@baylor.edu"
 website: "https://baylorbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Baylor
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Michelle Lenard
-- **Email:** mlenard@baylor.edu
+- **Email:** michelle_lenard@baylor.edu
 - **Phone:**
 - **Website:** https://baylorbears.com/sports/womens-soccer/coaches
 
@@ -60,4 +60,5 @@ youtube.com/@KendallSNeary_15 | kendallsneary2031@gmail.com
 
 | Date | Type | Notes |
 |------|------|-------|
-| 2026-02-24 | Intro email FAILED | Email to mlenard@baylor.edu did not go through — need correct email |
+| 2026-02-24 | Intro email FAILED | Email to mlenard@baylor.edu did not go through — wrong format |
+| 2026-02-24 | Intro email sent | Resent to michelle_lenard@baylor.edu |

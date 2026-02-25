@@ -5,10 +5,10 @@ city: "Durham"
 state: "NC"
 tier: 1
 coach: "Kieran Hall"
-email: "khall@duke.edu"
+email: "kieran.hall@duke.edu"
 website: "https://goduke.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Duke
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Kieran Hall
-- **Email:** khall@duke.edu
+- **Email:** kieran.hall@duke.edu
 - **Phone:**
 - **Website:** https://goduke.com/sports/womens-soccer/coaches
 
@@ -60,4 +60,5 @@ youtube.com/@KendallSNeary_15 | kendallsneary2031@gmail.com
 
 | Date | Type | Notes |
 |------|------|-------|
-| 2026-02-24 | Intro email FAILED | Email to khall@duke.edu did not go through — need correct email |
+| 2026-02-24 | Intro email FAILED | Email to khall@duke.edu did not go through — silent rejection |
+| 2026-02-24 | Intro email sent | Resent to kieran.hall@duke.edu |
