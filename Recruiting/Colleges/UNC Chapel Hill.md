@@ -5,10 +5,10 @@ city: "Chapel Hill"
 state: "NC"
 tier: 1
 coach: "Damon Nahas"
-email: ""
+email: "dnahas@email.unc.edu"
 website: "https://goheels.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # UNC Chapel Hill
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Damon Nahas
-- **Email:**
+- **Email:** dnahas@email.unc.edu
 - **Phone:**
 - **Website:** https://goheels.com/sports/womens-soccer/coaches
 

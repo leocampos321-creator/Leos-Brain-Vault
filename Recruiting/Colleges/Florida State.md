@@ -5,10 +5,10 @@ city: "Tallahassee"
 state: "FL"
 tier: 1
 coach: "Brian Pensky"
-email: ""
+email: "bpensky@fsu.edu"
 website: "https://seminoles.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Florida State
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Brian Pensky
-- **Email:**
+- **Email:** bpensky@fsu.edu
 - **Phone:**
 - **Website:** https://seminoles.com/sports/womens-soccer/coaches
 

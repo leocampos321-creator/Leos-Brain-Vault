@@ -5,10 +5,10 @@ city: "New York"
 state: "NY"
 tier: 4
 coach: "Tracey Bartholomew"
-email: ""
+email: "columbiawsoccer@gmail.com"
 website: "https://gocolumbialions.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Columbia
@@ -21,9 +21,9 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:** Tracey Bartholomew
-- **Email:**
-- **Phone:**
+- **Head Coach:** Tracey Bartholomew | columbiawsoccer@gmail.com
+- **Associate Head Coach:** Amphone Keovongmanysar | amphone.keovongmanysar@columbia.edu
+- **Phone:** 212-854-4559
 - **Website:** https://gocolumbialions.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-24 | Email | Intro email sent from kendallsneary2031@gmail.com — FKK Camp hybrid template |

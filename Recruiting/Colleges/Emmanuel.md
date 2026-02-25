@@ -1,0 +1,36 @@
+---
+name: "Emmanuel"
+conference: "Conference Carolinas"
+city: "Franklin Springs"
+state: "GA"
+tier: 5
+coach: "Alex Latorre"
+email: "alatorre@eu.edu"
+website: "https://goeulions.com/sports/womens-soccer/coaches"
+interest: "unknown"
+status: "not_contacted"
+notes: "Attended FKK Girls College ID Camp Feb 21-22, 2026. D2 Conference Carolinas. Email inferred from standard format -- verify before sending."
+---
+# Emmanuel University
+
+| | |
+|---|---|
+| **Conference** | Conference Carolinas |
+| **Location** | Franklin Springs, GA |
+| **Division** | NCAA Division II |
+| **Tier** | 5 |
+
+## Coach Contact
+
+- **Head Coach:** Alex Latorre | alatorre@eu.edu *(verify before sending)*
+- **Website:** https://goeulions.com/sports/womens-soccer/coaches
+
+## Recruiting Notes
+
+Attended FKK Girls College ID Camp February 21-22, 2026.
+
+## Contact History
+
+| Date | Type | Notes |
+|------|------|-------|
+|  |  |  |

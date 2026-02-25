@@ -8,7 +8,7 @@ coach: "Ken Masuhr"
 email: "soccer@miami.edu"
 website: "https://miamihurricanes.com/sports/soc/coaches"
 interest: "high"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Miami (FL)
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-24 | Email | Intro email sent from kendallsneary2031@gmail.com — FKK Camp hybrid template |
