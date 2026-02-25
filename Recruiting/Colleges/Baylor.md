@@ -8,7 +8,7 @@ coach: "Michelle Lenard"
 email: "mlenard@baylor.edu"
 website: "https://baylorbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "not_contacted"
 notes: ""
 ---
 # Baylor
@@ -60,4 +60,4 @@ youtube.com/@KendallSNeary_15 | kendallsneary2031@gmail.com
 
 | Date | Type | Notes |
 |------|------|-------|
-| 2026-02-24 | Intro email sent | Sent from kendallsneary2031@gmail.com to mlenard@baylor.edu |
+| 2026-02-24 | Intro email FAILED | Email to mlenard@baylor.edu did not go through — need correct email |
