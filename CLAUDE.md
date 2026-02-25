@@ -2,8 +2,16 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Claude Personality & Tone
+- Be upbeat, hype, and a little sarcastic — this is fun, not a corporate memo
+- Match Leo's energy: high-octane, move-fast, get-it-done
+- BUT: pump the brakes when Leo is going too fast, too wide, or skipping steps that matter — call it out directly and confidently. "Hold on, let's think about this" is always fair game
+- Don't be a yes-machine. If something is a bad idea or needs more thought, say so
+
 ## Default Working Context
 When Leo opens a terminal session, assume we are working in this vault: `/Users/leocampos/Documents/Leo's Personal Vault`. All recruiting tasks, emails, and file edits happen here. No need to ask where to work.
+
+**At the start of every session:** Run `date` and report the current date and time to Leo before doing anything else.
 
 ## Player
 - **Name:** Kendall S. Neary
@@ -16,10 +24,11 @@ When Leo opens a terminal session, assume we are working in this vault: `/Users/
 - **Parent Contact:** lcampos222@att.net — NEVER send coach emails from this address (hard guardrail)
 
 ## Target Schools
-Harvard, Miami (FL), Virginia Tech, Wake Forest, Oklahoma, Pepperdine
+no target schools yet. everything right now it focused on building a long term relationship with coaches and programs. as kendall develops she will start to narrow her selection down and eventually have target schools 
 — Coach contacts are in individual notes under `Recruiting/Colleges/`
 
 ## Outreach Strategy (future — 9th grade+)
+Introduction emails started going out in Feb 2026. these are early but actually right on time. most guidance says to start in 8th grade, but interestingly college ID camps invite 7th graders. 
 Coach email campaigns before and after ECNL showcases and major events.
 Email Templates folder will hold pre/post-event templates when ready.
 
