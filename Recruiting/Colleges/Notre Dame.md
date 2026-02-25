@@ -8,7 +8,7 @@ coach: "Nate Norman"
 email: "mnorman@nd.edu"
 website: "https://fightingirish.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "not_contacted"
 notes: ""
 ---
 # Notre Dame
@@ -60,4 +60,4 @@ youtube.com/@KendallSNeary_15 | kendallsneary2031@gmail.com
 
 | Date | Type | Notes |
 |------|------|-------|
-| 2026-02-24 | Intro email sent | Sent from kendallsneary2031@gmail.com to mnorman@nd.edu |
+| 2026-02-24 | Intro email FAILED | Email to mnorman@nd.edu did not go through — need correct email |
