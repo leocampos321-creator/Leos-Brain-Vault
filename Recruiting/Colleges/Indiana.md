@@ -5,10 +5,10 @@ city: "Bloomington"
 state: "IN"
 tier: 3
 coach: "Josh Rife"
-email: ""
+email: "wsoccer@iu.edu"
 website: "https://iuhoosiers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Indiana
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Josh Rife
-- **Email:**
+- **Email:** wsoccer@iu.edu
 - **Phone:**
 - **Website:** https://iuhoosiers.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to wsoccer@iu.edu |

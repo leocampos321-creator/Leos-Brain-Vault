@@ -8,7 +8,7 @@ coach: "Matt Mott"
 email: "mattmott@ou.edu"
 website: "https://soonersports.com/sports/soccer/coaches"
 interest: "high"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Oklahoma
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to mattmott@ou.edu |

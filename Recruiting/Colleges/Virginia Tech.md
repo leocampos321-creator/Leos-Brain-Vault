@@ -9,7 +9,7 @@ email: ""
 website: "https://hokiesports.com/sports/womens-soccer/coaches"
 interest: "high"
 status: "not_contacted"
-notes: "Email not publicly indexed — find at hokiesports.com staff directory"
+notes: "Email not publicly listed anywhere online — may need to call 540-641-0536 or contact via hokiesports.com"
 ---
 # Virginia Tech
 

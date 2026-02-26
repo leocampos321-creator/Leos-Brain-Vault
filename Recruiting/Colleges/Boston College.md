@@ -5,10 +5,10 @@ city: "Chestnut Hill"
 state: "MA"
 tier: 3
 coach: "Chris Watkins"
-email: ""
+email: "wsoccer@bc.edu"
 website: "https://bceagles.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Boston College
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Chris Watkins
-- **Email:**
+- **Email:** wsoccer@bc.edu
 - **Phone:**
 - **Website:** https://bceagles.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to wsoccer@bc.edu |

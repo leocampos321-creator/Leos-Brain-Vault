@@ -5,10 +5,10 @@ city: "Tempe"
 state: "AZ"
 tier: 3
 coach: "Graham Winkworth"
-email: ""
+email: "Graham.Winkworth@asu.edu"
 website: "https://thesundevils.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Arizona State
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Graham Winkworth
-- **Email:**
+- **Email:** Graham.Winkworth@asu.edu
 - **Phone:**
 - **Website:** https://thesundevils.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to Graham.Winkworth@asu.edu |

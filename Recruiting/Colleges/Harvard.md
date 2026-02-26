@@ -8,7 +8,7 @@ coach: "Chris Hamblin"
 email: "hamblin@fas.harvard.edu"
 website: "https://gocrimson.com/sports/womens-soccer/coaches"
 interest: "high"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Harvard
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to hamblin@fas.harvard.edu |

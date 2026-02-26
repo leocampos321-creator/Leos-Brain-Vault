@@ -5,11 +5,11 @@ city: "Malibu"
 state: "CA"
 tier: 3
 coach: "Tim Ward"
-email: ""
+email: "Tim.Ward@pepperdine.edu"
 website: "https://pepperdinewaves.com/sports/womens-soccer/coaches"
 interest: "high"
-status: "not_contacted"
-notes: "Email not publicly indexed — find at pepperdinewaves.com staff directory"
+status: "emailed"
+notes: ""
 ---
 # Pepperdine
 
@@ -22,7 +22,7 @@ notes: "Email not publicly indexed — find at pepperdinewaves.com staff directo
 ## Coach Contact
 
 - **Head Coach:** Tim Ward
-- **Email:** *(verify at pepperdinewaves.com staff directory)*
+- **Email:** Tim.Ward@pepperdine.edu
 - **Phone:**
 - **Website:** https://pepperdinewaves.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly indexed — find at pepperdinewaves.com staff directo
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email | Intro email sent to Tim.Ward@pepperdine.edu |
