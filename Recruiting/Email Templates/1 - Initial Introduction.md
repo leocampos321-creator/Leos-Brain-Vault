@@ -21,7 +21,7 @@
 > A few things about me:
 > - **Position:** Attacking Midfielder / Striker (#8, #10, #11)
 > - **Club:** Florida Kraze Krush ECNL (2013 Team) — ECNL Southeast
-> - **GPA:** 4.0 | **Academic Interest:** STEM
+> - **GPA:** 4.667 weighted (4.0 unweighted) | **Academic Interest:** STEM | 7th grader earning high school credits in advanced coursework
 >
 > I have attached my player profile and my YouTube channel features game film and highlight clips from the current season:
 > **youtube.com/@KendallSNeary_15**
@@ -49,3 +49,4 @@
 - Keep it under 250 words — coaches read dozens of these
 - Specificity beats flattery — one real detail about their program goes further than "dream school"
 - NCAA rules allow recruits to contact coaches at any time; coaches have restrictions on when they can reply
+- **Academic language (always use this framing):** Don't just say "4.0 GPA." Say she has a 4.667 weighted GPA, is a 7th grader earning high school credits in advanced coursework, and that the academic side is not background — it is the point. For elite academic programs, this is a major differentiator.

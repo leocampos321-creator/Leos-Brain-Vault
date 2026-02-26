@@ -5,10 +5,10 @@ city: "Washington"
 state: "DC"
 tier: 1
 coach: "Dave Nolan"
-email: ""
+email: "Naomi.Meiburger@georgetown.edu"
 website: "https://guhoyas.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Georgetown
@@ -32,4 +32,5 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-25 | Email FAILED | Dave.Nolan@georgetown.edu bounced — invalid recipient |
+| 2026-02-25 | Email | Resent to Naomi.Meiburger@georgetown.edu (assistant coach) — same intro template |

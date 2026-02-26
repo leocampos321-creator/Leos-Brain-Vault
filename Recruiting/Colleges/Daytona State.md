@@ -8,7 +8,7 @@ coach: "Hope Clark"
 email: "Hope.Clark@DaytonaState.edu"
 website: "https://dscfalcons.com/sports/wsoc/coaches/index"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: "Attended FKK Girls College ID Camp Feb 21-22, 2026. NJCAA D1. Local Florida school."
 ---
 # Daytona State College
@@ -34,3 +34,4 @@ Attended FKK Girls College ID Camp February 21-22, 2026.
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-02-24 | Email | Intro email sent from kendallsneary2031@gmail.com — FKK Camp hybrid template |
+| 2026-02-25 | Reply received | Coach Clark confirmed she has evaluated Kendall in training, games, and showcases. Mentioned conditional full scholarship (tuition, fees, books, meals, housing): "Should Daytona State stay on your radar and your development continues on the same path, there will be a full scholarship available for you when the time comes." Asked to be kept updated on upcoming showcases and tournaments. |

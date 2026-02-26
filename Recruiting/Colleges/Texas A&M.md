@@ -5,10 +5,10 @@ city: "College Station"
 state: "TX"
 tier: 2
 coach: "Bobby Shuttleworth"
-email: ""
+email: "soccer@athletics.tamu.edu"
 website: "https://12thman.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Texas A&M
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Bobby Shuttleworth
-- **Email:**
+- **Email:** soccer@athletics.tamu.edu
 - **Phone:**
 - **Website:** https://12thman.com/sports/womens-soccer/coaches
 
@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 |  |  |  |
+| 2026-02-25 | Email | Intro email sent to soccer@athletics.tamu.edu (program shared email) — standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Acknowledged Shuttleworth's new role as HC (hired Dec 2025). |

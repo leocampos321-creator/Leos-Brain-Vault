@@ -5,10 +5,10 @@ city: "Madison"
 state: "WI"
 tier: 2
 coach: "Paula Wilkins"
-email: ""
+email: "PLW@athletics.wisc.edu"
 website: "https://uwbadgers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Wisconsin
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Paula Wilkins
-- **Email:**
+- **Email:** PLW@athletics.wisc.edu
 - **Phone:**
 - **Website:** https://uwbadgers.com/sports/womens-soccer/coaches
 
@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 |  |  |  |
+| 2026-02-25 | Email | Intro email sent to PLW@athletics.wisc.edu — standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). |

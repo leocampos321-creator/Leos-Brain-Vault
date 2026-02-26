@@ -5,10 +5,10 @@ city: "Iowa City"
 state: "IA"
 tier: 2
 coach: "Dean Ward"
-email: ""
+email: "dean-ward@uiowa.edu"
 website: "https://hawkeyesports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Iowa
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Dean Ward
-- **Email:**
+- **Email:** dean-ward@uiowa.edu
 - **Phone:**
 - **Website:** https://hawkeyesports.com/sports/womens-soccer/coaches
 
@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 |  |  |  |
+| 2026-02-25 | Email | Intro email sent to dean-ward@uiowa.edu — standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Acknowledged his new role as HC (hired Feb 12, 2026). |

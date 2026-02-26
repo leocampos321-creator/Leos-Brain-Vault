@@ -8,7 +8,7 @@ coach: "Ken Masuhr"
 email: "soccer@miami.edu"
 website: "https://miamihurricanes.com/sports/soc/coaches"
 interest: "high"
-status: "emailed"
+status: "responded"
 notes: ""
 ---
 # Miami (FL)
@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-02-24 | Email | Intro email sent from kendallsneary2031@gmail.com — FKK Camp hybrid template |
+| 2026-02-25 | Reply received | Auto-acknowledgment from soccer@miami.edu — added to database, NCAA rules limit further direct contact until June 2029. Recommended: fill out recruiting questionnaire at miamihurricanes.com. Monitoring inbox for future schedule updates. |

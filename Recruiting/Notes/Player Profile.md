@@ -3,8 +3,9 @@ Grad Year: Class of 2031 (Current 7th Grader)
 Positions: Left Forward / Attacking Midfielder (#7, #10, #11)
 Club: Florida Kraze Krush ECNL (2013 Team)
 Conference: ECNL Southeast
-GPA: 4.0
+GPA: 4.0 Unweighted / 4.667 Weighted
 Academic Interests: STEM
+Academic Status: 7th grader earning high school credits in advanced coursework (2025-2026)
 
 ---
 

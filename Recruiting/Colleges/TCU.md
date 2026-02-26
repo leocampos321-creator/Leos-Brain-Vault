@@ -5,10 +5,10 @@ city: "Fort Worth"
 state: "TX"
 tier: 2
 coach: "Eric Bell"
-email: ""
+email: "tcusoccer@tcu.edu"
 website: "https://gofrogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # TCU
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Eric Bell
-- **Email:**
+- **Email:** tcusoccer@tcu.edu
 - **Phone:**
 - **Website:** https://gofrogs.com/sports/womens-soccer/coaches
 
@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 |  |  |  |
+| 2026-02-25 | Email | Intro email sent to tcusoccer@tcu.edu (program shared email) — standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). |
