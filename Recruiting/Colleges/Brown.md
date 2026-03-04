@@ -5,10 +5,10 @@ city: "Providence"
 state: "RI"
 tier: 4
 coach: "Kia McNeill"
-email: ""
+email: "kia_mcneill@brown.edu"
 website: "https://brownbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Brown
@@ -22,8 +22,8 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Kia McNeill
-- **Email:**
-- **Phone:**
+- **Email:** kia_mcneill@brown.edu
+- **Phone:** 401-863-3048
 - **Website:** https://brownbears.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes

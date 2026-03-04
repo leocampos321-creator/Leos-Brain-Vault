@@ -5,10 +5,10 @@ city: "Stillwater"
 state: "OK"
 tier: 4
 coach: "Colin Carmichael"
-email: ""
+email: "colin.carmichael@okstate.edu"
 website: "https://okstate.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Oklahoma State

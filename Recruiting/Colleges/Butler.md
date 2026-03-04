@@ -5,10 +5,10 @@ city: "Indianapolis"
 state: "IN"
 tier: 4
 coach: "Tari St. John"
-email: ""
+email: "tstjohn@butler.edu"
 website: "https://butlersports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Butler

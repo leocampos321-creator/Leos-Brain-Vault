@@ -5,11 +5,11 @@ city: "College Park"
 state: "MD"
 tier: 3
 coach: "Michael Marchiano"
-email: ""
+email: "michael.marchiano@umd.edu"
 website: "https://umterps.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: ""
+status: "emailed"
+notes: "michael.marchiano@umd.edu bounced (User does not exist) on 2026-02-26. New hire Dec 2024, email format may differ."
 ---
 # Maryland
 
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Michael Marchiano
-- **Email:**
+- **Email:** michael.marchiano@umd.edu *(bounced — does not exist)*
 - **Phone:**
 - **Website:** https://umterps.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email attempted — michael.marchiano@umd.edu bounced (does not exist). |

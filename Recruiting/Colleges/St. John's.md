@@ -5,10 +5,10 @@ city: "Queens"
 state: "NY"
 tier: 4
 coach: "Ian Stone"
-email: ""
+email: "stonei@stjohns.edu"
 website: "https://redstormsports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # St. John's

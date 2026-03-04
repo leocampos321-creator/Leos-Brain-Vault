@@ -5,11 +5,11 @@ city: "Saint Leo"
 state: "FL"
 tier: 5
 coach: "Tyson John"
-email: ""
+email: "tyson.john@saintleo.edu"
 website: "https://saintleolions.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed — new hire Feb 2026"
+status: "emailed"
+notes: "Email unverified — format-based; hired Feb 2026"
 ---
 # Saint Leo
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed — new hire Feb 2026"
 ## Coach Contact
 
 - **Head Coach:** Tyson John
-- **Email:** *(not publicly listed — hired Feb 2026)*
+- **Email:** tyson.john@saintleo.edu *(unverified — tjohn@ access denied, trying First.Last format)*
 - **Phone:**
 - **Website:** https://saintleolions.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly listed — new hire Feb 2026"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com — tjohn@ access denied, resent to tyson.john@ |

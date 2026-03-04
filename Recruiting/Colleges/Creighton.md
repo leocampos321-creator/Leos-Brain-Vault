@@ -5,10 +5,10 @@ city: "Omaha"
 state: "NE"
 tier: 4
 coach: "Jimmy Walker"
-email: ""
+email: "jameswalker@creighton.edu"
 website: "https://gocreighton.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Creighton

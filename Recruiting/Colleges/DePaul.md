@@ -5,10 +5,10 @@ city: "Chicago"
 state: "IL"
 tier: 4
 coach: "Michele O'Brien"
-email: ""
+email: "mobrie41@depaul.edu"
 website: "https://depaulbluedemons.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # DePaul

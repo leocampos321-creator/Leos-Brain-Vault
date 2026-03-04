@@ -8,7 +8,7 @@ coach: "Ken Masuhr"
 email: "soccer@miami.edu"
 website: "https://miamihurricanes.com/sports/soc/coaches"
 interest: "high"
-status: "responded"
+status: "emailed"
 notes: ""
 ---
 # Miami (FL)

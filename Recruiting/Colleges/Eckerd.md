@@ -5,11 +5,11 @@ city: "St. Petersburg"
 state: "FL"
 tier: 5
 coach: "Luke Sheekey"
-email: ""
+email: "sheekel@eckerd.edu"
 website: "https://eckerdtritons.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed"
+status: "emailed"
+notes: "Email unverified — format-based (initial+last, 61% of school)"
 ---
 # Eckerd
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Luke Sheekey
-- **Email:** *(not publicly listed)*
+- **Email:** sheekel@eckerd.edu *(unverified — lsheekey@ and luke.sheekey@ both bounced 5.1.1; pattern from other Eckerd staff suggests last6+first_initial format)*
 - **Phone:**
 - **Website:** https://eckerdtritons.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,6 @@ notes: "Email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email FAILED | lsheekey@eckerd.edu bounced 5.1.1 — resent to luke.sheekey@ |
+| 2026-02-26 | Email FAILED | luke.sheekey@eckerd.edu also bounced 5.1.1 — both formats wrong |
+| 2026-02-26 | Email | Resent to sheekel@eckerd.edu — inferred from Eckerd staff email pattern (last6+first_initial) |

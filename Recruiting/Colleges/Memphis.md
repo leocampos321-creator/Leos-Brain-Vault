@@ -5,10 +5,10 @@ city: "Memphis"
 state: "TN"
 tier: 4
 coach: "Brooks Monaghan"
-email: ""
+email: "bmonaghn@memphis.edu"
 website: "https://gotigersgo.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Memphis
@@ -22,8 +22,8 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Brooks Monaghan
-- **Email:**
-- **Phone:**
+- **Email:** bmonaghn@memphis.edu
+- **Phone:** 901-678-3427
 - **Website:** https://gotigersgo.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes

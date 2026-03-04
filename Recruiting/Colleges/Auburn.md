@@ -5,10 +5,10 @@ city: "Auburn"
 state: "AL"
 tier: 4
 coach: "James Armstrong"
-email: ""
+email: "asoccer@auburn.edu"
 website: "https://auburntigers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Auburn

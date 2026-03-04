@@ -5,11 +5,11 @@ city: "Miami Shores"
 state: "FL"
 tier: 5
 coach: "Jay Harris"
-email: ""
+email: "jaharris@barry.edu"
 website: "https://gobarrybucs.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed"
+status: "emailed"
+notes: "Email confirmed via search"
 ---
 # Barry
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Jay Harris
-- **Email:** *(not publicly listed)*
+- **Email:** jaharris@barry.edu
 - **Phone:**
 - **Website:** https://gobarrybucs.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

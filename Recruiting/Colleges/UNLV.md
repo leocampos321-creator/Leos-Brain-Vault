@@ -5,10 +5,10 @@ city: "Las Vegas"
 state: "NV"
 tier: 4
 coach: "Kacey Bingham"
-email: ""
+email: "kacey.bingham@unlv.edu"
 website: "https://unlvrebels.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # UNLV

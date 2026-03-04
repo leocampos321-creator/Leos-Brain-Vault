@@ -5,10 +5,10 @@ city: "Piscataway"
 state: "NJ"
 tier: 3
 coach: "Mike O'Neill"
-email: ""
+email: "moneill@scarletknights.com"
 website: "https://scarletknights.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Rutgers
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Mike O'Neill
-- **Email:**
+- **Email:** moneill@scarletknights.com *(confirmed delivered)*
 - **Phone:**
 - **Website:** https://scarletknights.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

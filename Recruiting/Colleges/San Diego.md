@@ -5,10 +5,10 @@ city: "San Diego"
 state: "CA"
 tier: 3
 coach: "Greg LaPorte"
-email: ""
+email: "glaporte@sandiego.edu"
 website: "https://usdtoreros.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # San Diego
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Greg LaPorte
-- **Email:**
+- **Email:** glaporte@sandiego.edu *(unverified — format inferred from USD staff pattern)*
 - **Phone:**
 - **Website:** https://usdtoreros.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

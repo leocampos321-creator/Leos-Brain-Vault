@@ -5,10 +5,10 @@ city: "Los Angeles"
 state: "CA"
 tier: 3
 coach: "Chris Chamides"
-email: ""
+email: "chris.chamides@lmu.edu"
 website: "https://lmulions.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Loyola Marymount

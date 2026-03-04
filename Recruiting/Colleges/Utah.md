@@ -5,10 +5,10 @@ city: "Salt Lake City"
 state: "UT"
 tier: 3
 coach: "Hideki Nakada"
-email: ""
+email: "h.nakada@utah.edu"
 website: "https://utahutes.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Utah
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Hideki Nakada
-- **Email:**
+- **Email:** h.nakada@utah.edu
 - **Phone:**
 - **Website:** https://utahutes.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

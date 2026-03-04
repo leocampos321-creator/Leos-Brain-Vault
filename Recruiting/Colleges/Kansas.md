@@ -5,10 +5,10 @@ city: "Lawrence"
 state: "KS"
 tier: 4
 coach: "Nate Lie"
-email: ""
+email: "lien@ku.edu"
 website: "https://kuathletics.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Kansas
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Nate Lie
-- **Email:**
+- **Email:** lien@ku.edu
 - **Phone:**
 - **Website:** https://kuathletics.com/sports/womens-soccer/coaches
 

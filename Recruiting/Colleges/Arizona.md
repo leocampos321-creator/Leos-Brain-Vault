@@ -5,10 +5,10 @@ city: "Tucson"
 state: "AZ"
 tier: 3
 coach: "Becca Moros"
-email: ""
+email: "rmoros@arizona.edu"
 website: "https://arizonawildcats.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Arizona

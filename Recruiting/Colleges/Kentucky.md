@@ -5,10 +5,10 @@ city: "Lexington"
 state: "KY"
 tier: 4
 coach: "Troy Fabiano"
-email: ""
+email: "ukwomenssoccer@uky.edu"
 website: "https://ukathletics.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Kentucky
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Troy Fabiano
-- **Email:**
+- **Email:** ukwomenssoccer@uky.edu (program email; no personal email listed publicly)
 - **Phone:**
 - **Website:** https://ukathletics.com/sports/womens-soccer/coaches
 

@@ -8,8 +8,8 @@ coach: "Giovanni De La Rosa"
 email: ""
 website: "https://fnusports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "NAIA — email not publicly listed"
+status: "emailed"
+notes: "Email delivery blocked — gdelarosa@ and delarosa@ both returned 5.4.1 Access Denied from Exchange server. Addresses may exist but server blocks external email. Dead end via email."
 ---
 # Florida National
 
@@ -22,7 +22,7 @@ notes: "NAIA — email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Giovanni De La Rosa
-- **Email:** *(not publicly listed)*
+- **Email:** unknown — gdelarosa@ and delarosa@ both returned 5.4.1 Access Denied; Exchange server blocking external email. Cannot reach via email.
 - **Phone:**
 - **Website:** https://fnusports.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,5 @@ notes: "NAIA — email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email FAILED | gdelarosa@fnu.edu — 5.4.1 Access Denied |
+| 2026-02-26 | Email FAILED | delarosa@fnu.edu — also 5.4.1 Access Denied. Exchange server blocking all external email. Cannot reach this coach via email. |

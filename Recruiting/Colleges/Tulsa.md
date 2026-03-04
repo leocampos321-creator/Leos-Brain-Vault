@@ -5,10 +5,10 @@ city: "Tulsa"
 state: "OK"
 tier: 4
 coach: "Jim Rhein"
-email: ""
+email: "jim-rhein@utulsa.edu"
 website: "https://tulsahurricane.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Tulsa

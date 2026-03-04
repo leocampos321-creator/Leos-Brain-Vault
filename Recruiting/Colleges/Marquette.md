@@ -5,10 +5,10 @@ city: "Milwaukee"
 state: "WI"
 tier: 4
 coach: "Chris Allen"
-email: ""
+email: "wsoccer@marquette.edu"
 website: "https://gomarquette.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Marquette

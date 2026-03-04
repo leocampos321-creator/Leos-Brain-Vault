@@ -5,10 +5,10 @@ city: "Evanston"
 state: "IL"
 tier: 3
 coach: "Michael Moynihan"
-email: ""
+email: "wsoccer@northwestern.edu"
 website: "https://nusports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Northwestern
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Michael Moynihan
-- **Email:**
+- **Email:** wsoccer@northwestern.edu
 - **Phone:**
 - **Website:** https://nusports.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

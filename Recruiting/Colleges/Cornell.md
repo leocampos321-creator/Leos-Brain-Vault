@@ -5,10 +5,10 @@ city: "Ithaca"
 state: "NY"
 tier: 4
 coach: "Rob Ferguson"
-email: ""
+email: "CornellSoccer@cornell.edu"
 website: "https://cornellbigred.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Cornell

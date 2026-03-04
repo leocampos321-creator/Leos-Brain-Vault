@@ -5,10 +5,10 @@ city: "Syracuse"
 state: "NY"
 tier: 3
 coach: "Nicky Adams"
-email: ""
+email: "nmadams@syr.edu"
 website: "https://cuse.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Syracuse
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Nicky Adams
-- **Email:**
+- **Email:** nmadams@syr.edu
 - **Phone:**
 - **Website:** https://cuse.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

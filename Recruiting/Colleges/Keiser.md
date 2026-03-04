@@ -5,11 +5,11 @@ city: "Fort Lauderdale"
 state: "FL"
 tier: 5
 coach: "Alex Adams"
-email: ""
+email: "alex.adams@keiseruniversity.edu"
 website: "https://kuseahawks.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "NAIA — email not publicly listed"
+status: "emailed"
+notes: "Email unverified — format-based (initial+last, 63% of school); 2025 NAIA Coach of the Year"
 ---
 # Keiser
 
@@ -22,7 +22,7 @@ notes: "NAIA — email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Alex Adams
-- **Email:** *(not publicly listed)*
+- **Email:** alex.adams@keiseruniversity.edu *(unverified — aadams@ access denied, trying First.Last format)*
 - **Phone:**
 - **Website:** https://kuseahawks.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "NAIA — email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com — aadams@ access denied, resent to alex.adams@ |

@@ -5,10 +5,10 @@ city: "New Haven"
 state: "CT"
 tier: 4
 coach: "Sarah Martinez"
-email: ""
+email: "sarah.martinez@yale.edu"
 website: "https://yalebulldogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Yale

@@ -5,10 +5,10 @@ city: "Manhattan"
 state: "KS"
 tier: 4
 coach: "Colleen Corbin"
-email: ""
+email: "ccorbin@kstatesports.com"
 website: "https://www.kstatesports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Kansas State

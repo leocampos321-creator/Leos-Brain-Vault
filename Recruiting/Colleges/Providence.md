@@ -5,10 +5,10 @@ city: "Providence"
 state: "RI"
 tier: 4
 coach: "Sam Lopes"
-email: ""
+email: "slopes1@providence.edu"
 website: "https://friars.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Providence

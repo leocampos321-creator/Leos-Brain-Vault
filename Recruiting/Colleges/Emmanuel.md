@@ -5,10 +5,10 @@ city: "Franklin Springs"
 state: "GA"
 tier: 5
 coach: "Alex Latorre"
-email: "alatorre@eu.edu"
+email: "alex.latorre@ec.edu"
 website: "https://goeulions.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: "Attended FKK Girls College ID Camp Feb 21-22, 2026. D2 Conference Carolinas. Email inferred from standard format -- verify before sending."
 ---
 # Emmanuel University
@@ -22,7 +22,7 @@ notes: "Attended FKK Girls College ID Camp Feb 21-22, 2026. D2 Conference Caroli
 
 ## Coach Contact
 
-- **Head Coach:** Alex Latorre | alatorre@eu.edu *(verify before sending)*
+- **Head Coach:** Alex Latorre | alex.latorre@ec.edu *(confirmed delivered)*
 - **Website:** https://goeulions.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
@@ -33,4 +33,4 @@ Attended FKK Girls College ID Camp February 21-22, 2026.
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

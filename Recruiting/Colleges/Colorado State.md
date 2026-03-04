@@ -5,10 +5,10 @@ city: "Fort Collins"
 state: "CO"
 tier: 4
 coach: "Keeley Hagen"
-email: ""
+email: "csufutbol@colostate.edu"
 website: "https://csurams.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Colorado State
@@ -22,8 +22,8 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Keeley Hagen
-- **Email:**
-- **Phone:**
+- **Email:** csufutbol@colostate.edu (program email; personal likely keeley.hagen@colostate.edu)
+- **Phone:** (970) 491-7147
 - **Website:** https://csurams.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes

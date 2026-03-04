@@ -5,10 +5,10 @@ city: "Ames"
 state: "IA"
 tier: 4
 coach: "Matt Fannon"
-email: ""
+email: "mfannon@iastate.edu"
 website: "https://cyclones.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Iowa State

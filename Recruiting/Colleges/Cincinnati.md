@@ -5,10 +5,10 @@ city: "Cincinnati"
 state: "OH"
 tier: 4
 coach: "Erica Demers"
-email: ""
+email: "demersea@ucmail.uc.edu"
 website: "https://gobearcats.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Cincinnati

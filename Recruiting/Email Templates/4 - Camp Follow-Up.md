@@ -1,49 +1,43 @@
 # Template 4 — Camp Follow-Up
 
-**When to use:** Within 24–48 hours of attending a program's ID camp or college clinic. This is the warmest possible outreach — the coach just met Kendall in person.
+**When to use:** Within 24 hours of attending a program's ID camp or college clinic. The coach just saw Kendall in person. This is the warmest possible outreach.
 
 **Best sent:** The evening of the last day of camp or the following morning.
 
 ---
 
-## Subject Line Options
-- `Thank You | [Camp Name] | Kendall Neary | Class of 2031`
-- `Kendall Neary | [School Name] ID Camp Follow-Up | Class of 2031`
+## Subject Line
+`Kendall Neary | [School Name] Camp Follow-Up | Class of 2031`
 
 ---
 
 ## Email Body
 
-> Dear Coach [Last Name],
+> Coach [First Name],
 >
-> I wanted to reach out to thank you and your staff for an incredible experience at **[Camp Name]** this past [weekend / week]. It was a privilege to train on your campus and work alongside your coaching staff.
+> Thank you for [Camp Name] this past [weekend/week]. [One specific observation — a drill, a session, something a coach said, something she noticed. Not generic. E.g., "The finishing work in the afternoon session gave me something to think about. I am already working on it." OR "Watching your drills gave me a lot to think about."]
 >
-> A few things I took away from camp:
-> [1–2 specific, genuine observations — a drill they ran, something a coach said, what you noticed about the program's style or culture. Be specific. Generic compliments are forgettable.]
+> [One line about what she took away from seeing the program in person — honest, specific, not flattering. E.g., "Being on campus made [School] feel more real to me. It is a program I want to stay close to."]
 >
-> Attending [Camp Name] only reinforced my interest in [School Name]. I would love to stay in touch as I continue my recruiting journey.
+> My game film is on YouTube if you want another look: youtube.com/@KendallSNeary_15
 >
-> My game film is available on my YouTube channel if you would like to review it further:
-> **youtube.com/@KendallSNeary_15**
+> I will keep you updated as more events come up.
 >
-> My parents can be reached at [contact email] or [phone]. Thank you again, Coach [Last Name] — I hope to see you on the field again soon.
->
-> Sincerely,
 > Kendall Neary
-> Class of 2031 | Attacking Midfielder / Striker
-> Florida Kraze Krush ECNL | ECNL Southeast
-> [YouTube link] | [contact email]
+> kendallsneary2031@gmail.com
+> Class of 2031 | Florida Kraze Krush ECNL
 
 ---
 
 ## Checklist Before Sending
-- [ ] Send within 24–48 hours — memory fades fast after a busy camp weekend
-- [ ] Fill in the specific observations section — this is what separates this email from every other follow-up they receive
-- [ ] Note the camp in the college note's Contact History table
-- [ ] Update college note status to `emailed` (or `responded` if coach already talked to you at camp)
-- [ ] If a specific coach or staff member took extra time with Kendall, address the email to them directly
+- [ ] Send within 24 hours — memory fades fast
+- [ ] Fill in the specific observation — coaches can tell immediately if this is copy-paste
+- [ ] If a coach gave individual feedback or spent extra time with Kendall, reference that moment by name
+- [ ] Log in college note Contact History — update status to `emailed` or `responded` if coach spoke to her directly at camp
+- [ ] Use `/draft-email` skill to build this with Kendall's input
 
 ## Notes
-- The specific observations section is non-negotiable — coaches can tell immediately if an email is a copy-paste
-- If the coach spoke to you directly at camp, reference that conversation by name: "I really appreciated the feedback you gave me on my movement off the ball during the afternoon session."
+- The specific observations section is what makes this email work. Generic compliments are forgettable.
 - This email often generates the first real reply — coaches remember players who follow up well
+- No em dashes anywhere in the email
+- Never mention parents or family contact info — Kendall writes her own emails

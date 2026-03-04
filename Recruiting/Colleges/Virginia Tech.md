@@ -5,11 +5,11 @@ city: "Blacksburg"
 state: "VA"
 tier: 3
 coach: "Chugger Adair"
-email: ""
+email: "chugger@vt.edu"
 website: "https://hokiesports.com/sports/womens-soccer/coaches"
 interest: "high"
-status: "not_contacted"
-notes: "Email not publicly listed anywhere online — may need to call 540-641-0536 or contact via hokiesports.com"
+status: "emailed"
+notes: "Previous attempts (cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu) all bounced. Resent to chugger@vt.edu on 2026-03-02. Phone fallback: 540-641-0536."
 ---
 # Virginia Tech
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed anywhere online — may need to call 540-641-0
 ## Coach Contact
 
 - **Head Coach:** Chugger Adair
-- **Email:** *(verify at hokiesports.com staff directory)*
+- **Email:** chugger@vt.edu
 - **Phone:**
 - **Website:** https://hokiesports.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,5 @@ notes: "Email not publicly listed anywhere online — may need to call 540-641-0
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email attempted — cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu all bounced. |
+| 2026-03-02 | Email | Intro email resent to chugger@vt.edu. |

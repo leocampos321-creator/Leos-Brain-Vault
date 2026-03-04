@@ -5,10 +5,10 @@ city: "Raleigh"
 state: "NC"
 tier: 4
 coach: "Gary Higgins"
-email: ""
+email: "grhiggin@ncsu.edu"
 website: "https://gopack.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # NC State

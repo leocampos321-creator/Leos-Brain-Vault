@@ -5,10 +5,10 @@ city: "Berkeley"
 state: "CA"
 tier: 4
 coach: "Neil McGuire"
-email: ""
+email: "nmcguire@berkeley.edu"
 website: "https://calbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # California
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Neil McGuire
-- **Email:**
+- **Email:** nmcguire@berkeley.edu
 - **Phone:**
 - **Website:** https://calbears.com/sports/womens-soccer/coaches
 

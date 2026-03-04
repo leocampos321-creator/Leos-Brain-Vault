@@ -5,10 +5,10 @@ city: "Hanover"
 state: "NH"
 tier: 4
 coach: "Taylor Schram"
-email: ""
+email: "taylor.m.schram@dartmouth.edu"
 website: "https://dartmouthsports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Dartmouth
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Taylor Schram
-- **Email:**
+- **Email:** taylor.m.schram@dartmouth.edu
 - **Phone:**
 - **Website:** https://dartmouthsports.com/sports/womens-soccer/coaches
 

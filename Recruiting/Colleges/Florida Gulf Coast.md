@@ -23,6 +23,7 @@ notes: ""
 
 - **Head Coach:** Jim Blankenship
 - **Email:** jblanken@fgcu.edu
+- **Asst Coach:** Austin O'Connor — aoconnor@fgcu.edu (replied to intro email)
 - **Phone:**
 - **Website:** https://fgcuathletics.com/sports/womens-soccer/coaches
 
@@ -32,4 +33,5 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent to HC Jim Blankenship (jblanken@fgcu.edu) |
+| 2026-02-26 | Reply | NCAA compliance response from Asst Coach Austin O'Connor (aoconnor@fgcu.edu), CC'd HC Blankenship — mentioned April 25 ID camp |

@@ -5,11 +5,11 @@ city: "Stanford"
 state: "CA"
 tier: 1
 coach: "Paul Ratcliffe"
-email: ""
+email: "pratclif@stanford.edu"
 website: "https://gostanford.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: ""
+status: "emailed"
+notes: "Paul Ratcliffe — 24th season, 3x national champion (2011, 2017, 2019). Stanford uses SUNet IDs, not name-based emails. Correct email: pratclif@stanford.edu (confirmed via ExploreCourses instructor directory)."
 ---
 # Stanford
 
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Paul Ratcliffe
-- **Email:**
+- **Email:** pratclif@stanford.edu
 - **Phone:**
 - **Website:** https://gostanford.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,5 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email attempted — paul.ratcliffe@stanford.edu and pratcliffe@stanford.edu both bounced (User Unknown). |
+| 2026-02-27 | Email | Intro email resent to pratclif@stanford.edu (correct SUNet ID, confirmed via ExploreCourses). Delivered. |

@@ -5,10 +5,10 @@ city: "Lincoln"
 state: "NE"
 tier: 3
 coach: "John Walker"
-email: ""
+email: "jwalker@unl.edu"
 website: "https://huskers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Nebraska
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** John Walker
-- **Email:**
+- **Email:** jwalker@unl.edu *(unverified — ZoomInfo shows j***@unl.edu)*
 - **Phone:**
 - **Website:** https://huskers.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

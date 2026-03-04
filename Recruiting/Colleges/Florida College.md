@@ -5,11 +5,11 @@ city: "Temple Terrace"
 state: "FL"
 tier: 5
 coach: "Cortney MacKay"
-email: ""
+email: "cmackay@floridacollege.edu"
 website: "https://www.wearefc.com/sports/wsoc/coaches/index"
 interest: "unknown"
-status: "not_contacted"
-notes: "NAIA — email not publicly listed"
+status: "emailed"
+notes: "Email unverified — format-based; new HC (2025 grad, first-time coach)"
 ---
 # Florida College
 
@@ -22,7 +22,7 @@ notes: "NAIA — email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Cortney MacKay
-- **Email:** *(not publicly listed)*
+- **Email:** cmackay@floridacollege.edu *(unverified — format-based)*
 - **Phone:**
 - **Website:** https://www.wearefc.com/sports/wsoc/coaches/index
 
@@ -32,4 +32,5 @@ notes: "NAIA — email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com — email unverified (format-based) |
+| 2026-02-27 | Email | First attempt bounced (server connection failure, not bad address). Resent to cmackay@floridacollege.edu. Monitoring for bounce. |

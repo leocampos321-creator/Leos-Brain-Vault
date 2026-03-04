@@ -1,69 +1,54 @@
-# Template 5 — Thank You (Coach Response)
+# Template 5 — Response to a Coach
 
-**When to use:** A coach has replied to one of your emails, responded after a camp, or reached out expressing interest. This keeps the relationship warm and moves it forward.
+**When to use:** A coach has replied to one of Kendall's emails or reached out directly. Keep the relationship warm and move it forward.
 
 **Best sent:** Within 24 hours of receiving the coach's message.
 
 ---
 
-## Subject Line Options
-- `Re: [original subject line]` — always reply in the same thread if possible
-- `Thank You, Coach [Last Name] | Kendall Neary | Class of 2031` — if starting a new thread
+## Subject Line
+Always reply in the same thread. Keep the context intact.
 
 ---
 
-## Version A — Coach Replied to an Email
+## Email Body
 
-> Dear Coach [Last Name],
+> Coach [First Name],
 >
-> Thank you so much for taking the time to respond — it means a great deal to Kendall and our family.
+> Thank you for reaching out. [Direct response to what they said — one sentence, no gushing. E.g., "That means a lot." OR "I appreciate you taking the time."]
 >
-> [Respond directly to anything specific they said. Acknowledge it genuinely before moving forward.]
+> [Answer anything specific they asked — directly and technically, in Kendall's voice. Specific and honest. If they asked about upcoming events: "My next games are [dates] in [locations]." If they asked about her position or a skill: answer it the way she actually thinks about it.]
 >
-> Kendall continues to work hard preparing for [upcoming event / season] and remains very excited about [School Name]. We would love to stay connected as the recruiting process continues.
+> [Optional — one line on what she is currently working on or what is improving. E.g., "My [shooting/vision/defending] is getting better. I know when something changes and that part is changing."]
 >
-> Our next major event is **[Event Name]** in [City, State] on [Dates] if you are ever in the area. Kendall's game film is always current on her YouTube channel:
-> **youtube.com/@KendallSNeary_15**
+> I will keep you updated as more events come up.
 >
-> Thank you again, Coach [Last Name]. We look forward to continuing the conversation.
->
-> Sincerely,
-> Kendall Neary (and the Neary Family)
-> Class of 2031 | Attacking Midfielder / Striker
-> Florida Kraze Krush ECNL | ECNL Southeast
-> [YouTube link] | [contact email]
+> Kendall Neary
+> kendallsneary2031@gmail.com
+> Class of 2031 | Florida Kraze Krush ECNL
 
 ---
 
-## Version B — Coach Expressed Strong Interest / Invited a Call
+## Real Examples (Kendall's Actual Voice)
 
-> Dear Coach [Last Name],
->
-> Thank you so much — we are thrilled to hear from you and equally excited about [School Name].
->
-> We would love to schedule a call at your convenience. We are generally available [days/times — be flexible]. Please feel free to reach us directly at [phone] or [contact email].
->
-> In the meantime, Kendall's most recent game film is on her YouTube channel:
-> **youtube.com/@KendallSNeary_15**
->
-> We look forward to speaking with you soon, Coach [Last Name].
->
-> Sincerely,
-> Kendall Neary (and the Neary Family)
-> Class of 2031 | Attacking Midfielder / Striker
-> Florida Kraze Krush ECNL | ECNL Southeast
-> [contact email] | [phone]
+**To Daytona State (after scholarship mention):**
+> "It was great talking with you at camp. Watching your drills gave me a lot to think about. Thank you for your email and for watching me in training, games, and showcases. That means a lot. The scholarship mention means a lot too — I appreciate it. My league games are starting back up March 14 and 15 in Coral Springs and Fort Myers. I will keep you updated as more events get confirmed. My shooting has improved a lot. I am getting the shot off in the right situations and hitting it correctly. That part of my game feels different now."
+
+**To Tampa (after grad year mixup):**
+> "Thank you for reaching out. I just wanted to mention I'm actually in 7th grade, Class of 2031. I'm taking high school classes so I think that's where the mix-up happened. My league games start back up March 14-15 in Coral Springs and Fort Myers if you're able to watch. I'm also looking into the March 15 camp and will let you know. My shooting has improved a lot. I'm getting the ball off cleaner now and I'm making better decisions on when to hit it. My defending is still developing but it's getting better too. I'll keep you updated as more events come up."
 
 ---
 
 ## Checklist Before Sending
-- [ ] Reply in the same email thread whenever possible — keeps context intact
-- [ ] Respond within 24 hours — responsiveness signals seriousness
-- [ ] Address anything specific the coach said before pivoting to next steps
-- [ ] Include next upcoming event with dates — give coach a reason to stay tuned
+- [ ] Reply in the same thread always
+- [ ] Respond within 24 hours
+- [ ] Address what the coach specifically said before anything else
+- [ ] Include a concrete next event or update
 - [ ] Update college note status to `responded` and log in Contact History
+- [ ] Use `/draft-email` skill to build this with Kendall's input
 
 ## Notes
-- This email often comes from the parent rather than Kendall — "Kendall and our family" framing is appropriate and coaches expect it at this age
-- Never leave a coach's reply sitting unanswered — even a short "thank you, we'll be in touch" is better than silence
-- If a coach expresses strong interest, flag the college note interest level and consider scheduling a campus visit
+- Kendall writes her own emails. Never "our family" or "we." Never parent-voice.
+- Gratitude is one sentence, then back to business
+- If a coach expresses strong interest, update the college note `interest` field to `high`
+- No em dashes anywhere in the email

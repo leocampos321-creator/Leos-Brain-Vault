@@ -5,11 +5,11 @@ city: "Boca Raton"
 state: "FL"
 tier: 5
 coach: "John Markey"
-email: ""
+email: "jmarkey@lynn.edu"
 website: "https://lynnfightingknights.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed"
+status: "emailed"
+notes: "Email confirmed via search"
 ---
 # Lynn
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** John Markey
-- **Email:** *(not publicly listed)*
+- **Email:** jmarkey@lynn.edu
 - **Phone:**
 - **Website:** https://lynnfightingknights.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

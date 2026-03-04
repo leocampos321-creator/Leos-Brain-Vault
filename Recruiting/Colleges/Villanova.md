@@ -5,10 +5,10 @@ city: "Villanova"
 state: "PA"
 tier: 4
 coach: "Samar Azem"
-email: ""
+email: "samar.azem@villanova.edu"
 website: "https://villanova.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Villanova
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Samar Azem
-- **Email:**
+- **Email:** samar.azem@villanova.edu
 - **Phone:**
 - **Website:** https://villanova.com/sports/womens-soccer/coaches
 

@@ -5,7 +5,7 @@ city: "Tampa"
 state: "FL"
 tier: 3
 coach: "Chris Brown"
-email: ""
+email: "ashleymeade@usf.edu"
 website: "https://gousfbulls.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "emailed"

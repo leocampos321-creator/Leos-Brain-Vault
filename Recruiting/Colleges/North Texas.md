@@ -5,10 +5,10 @@ city: "Denton"
 state: "TX"
 tier: 4
 coach: "John Hedlund"
-email: ""
+email: "John.Hedlund@unt.edu"
 website: "https://meangreensports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # North Texas

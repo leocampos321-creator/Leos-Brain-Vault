@@ -5,10 +5,10 @@ city: "Spokane"
 state: "WA"
 tier: 3
 coach: "Katie Benz"
-email: ""
+email: "soccer@gonzaga.edu"
 website: "https://gozags.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Gonzaga
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Katie Benz
-- **Email:**
+- **Email:** soccer@gonzaga.edu
 - **Phone:**
 - **Website:** https://gozags.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

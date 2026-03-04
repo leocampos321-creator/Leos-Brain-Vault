@@ -38,6 +38,14 @@ Non-ECNL opponents included: West Florida Flames, Space Coast United, FC America
 
 ---
 
+## Callups & Notable Appearances
+
+| Date | Team | Event | Location | Notes |
+|------|------|-------|----------|-------|
+| Mar 1, 2026 | FKK 2010 Girls | ECNL Showcase | Lakewood Ranch, FL | Invited to play up 3 age groups (2013 → 2010). W 1-0. ~25 min played. |
+
+---
+
 ## Raw Game Log (ECNL only)
 
 | Opponent | Result | G | A | Shots | SOT |

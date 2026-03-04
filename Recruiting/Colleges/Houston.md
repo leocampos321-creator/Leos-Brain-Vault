@@ -5,10 +5,10 @@ city: "Houston"
 state: "TX"
 tier: 4
 coach: "Ben Williams"
-email: ""
+email: "bjwill20@central.uh.edu"
 website: "https://uhcougars.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Houston

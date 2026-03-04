@@ -33,3 +33,4 @@ notes: ""
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-02-25 | Email | Intro email sent to Graham.Winkworth@asu.edu |
+| 2026-02-26 | Reply | NCAA compliance auto-response from Rodrigo Selingardi (rselinga@asu.edu) — ID camp info provided |

@@ -18,7 +18,7 @@ When Leo opens a terminal session, assume we are working in this vault: `/Users/
 - **Grad Year:** Class of 2031 (current 7th grader)
 - **Club:** Florida Kraze Krush ECNL (2013 Team) — ECNL Southeast
 - **Positions:** Left Forward / Attacking Midfielder (#7, #10, #11) — primarily left forward; occasional center mid
-- **GPA:** 4.0 | **Academic Interest:** STEM
+- **GPA:** 4.0 unweighted / 4.667 weighted — always reference **both numbers** in emails and outreach. Never shrink the academics. | **Academic Interest:** STEM
 - **YouTube:** @KendallSNeary_15 ("Kendall Neary Soccer")
 - **Recruiting Email:** kendallsneary2031@gmail.com — ALL coach emails sent from this address only
 - **Parent Contact:** lcampos222@att.net — NEVER send coach emails from this address (hard guardrail)
@@ -39,6 +39,7 @@ Email Templates folder will hold pre/post-event templates when ready.
 4. **Update status after sending** — after a confirmed send, update the college note's YAML `status` from `not_contacted` to `emailed`.
 5. **Kendall's voice only** — all emails must sound like Kendall, not like a template or an adult writing for her. Read `Recruiting/Notes/Player Profile.md` (Voice & Personality section) before drafting any email. Key traits to reflect: direct and specific, no fluff, short sentences, confident without being showy, motivated by family. Use her actual phrases and patterns as a guide.
 6. **No em dashes, ever** — do not use em dashes (—) or double hyphens (--) in any email. Both are known AI writing signals. Use periods, commas, or plain sentence structure instead.
+7. **Always check for bounces after sending** — after any batch of emails is sent (verified or unverified addresses), immediately search kendallsneary2031@gmail.com for bounce notifications without waiting to be asked. Search for mailer-daemon/postmaster failures, identify which addresses failed, research correct alternatives, and resend. Do not stop until all emails have either delivered or been exhausted of reasonable alternatives.
 
 ## Vault Structure
 ```
@@ -61,6 +62,7 @@ Recruiting/
 
 ## Skills
 - `/process-invites` — reads new images in `Camp Invites/`, extracts data, updates `Camp Invite Tracker.md`
+- `/draft-email` — interviews Kendall to draft a recruiting email (post-game update, camp follow-up, coach response, or pre-showcase). Saves new voice material to Player Profile automatically.
 
 ## Camp Invite Tracker
 Status key: `invited` · `registered` · `attended` · `declined` · `expired` · `⚠️ upcoming`
@@ -75,9 +77,17 @@ The `⚠️ Action Required` section at the top of the tracker surfaces upcoming
 ## NCAA Recruiting Timeline (Class of 2031)
 - **June 15, 2029** (after sophomore year): coaches may begin direct contact — calls, texts, emails, DMs, verbal offers
 - **August 1, 2029** (before junior year): official/unofficial visits and off-campus contact begin
-- Before June 15, 2029: Kendall can contact coaches; coaches may only respond with camp/clinic info
+- Before June 15, 2029: Kendall can contact coaches; coaches may only respond with camp/clinic info, recruiting questionnaires, and general school materials
 - Verbal commitments are allowed at any time but are non-binding
-- Rules subject to change — verify current rules before any outreach planning
+- **Unlimited official visits** allowed (5-visit cap removed Jul 2023)
+- Rules verified current as of Feb 27, 2026 — verify again before any major outreach planning
+
+## House v. NCAA Settlement (effective Jul 2025)
+- **28-player hard roster cap** for D1 women's soccer (previously no hard cap; teams often carried 30+)
+- **Sport-specific scholarship caps eliminated** — schools that opt in can spread athletic aid across all 28 rostered players (previously limited to 14 equivalency scholarships)
+- Revenue sharing now allowed — up to ~$20.5M per school/year (2025-26), increasing 4% annually; separate from NIL
+- **NLI eliminated (Oct 2024)** — replaced by Written Offer of Athletics Aid, signed during the same traditional windows
+- **Recruiting impact:** coaches are shrinking prospect boards from 70-80 to 25-30; fewer annual roster spots to fill (~5-6 vs 10-12); evaluation per prospect is more intense; early relationship-building is critical
 
 ## Key Facts
 - Obsidian vault with Dataview plugin installed

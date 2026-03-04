@@ -5,10 +5,10 @@ city: "Fresno"
 state: "CA"
 tier: 4
 coach: "Gabriel Bolton"
-email: ""
+email: "bolton@mail.fresnostate.edu"
 website: "https://gobulldogs.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Fresno State

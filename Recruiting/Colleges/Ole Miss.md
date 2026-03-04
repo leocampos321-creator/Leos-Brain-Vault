@@ -5,10 +5,10 @@ city: "Oxford"
 state: "MS"
 tier: 4
 coach: "Todd Shulenberger"
-email: ""
+email: "tpshulen@olemiss.edu"
 website: "https://olemisssports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Ole Miss

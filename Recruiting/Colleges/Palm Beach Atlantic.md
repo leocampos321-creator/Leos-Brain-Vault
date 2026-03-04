@@ -5,11 +5,11 @@ city: "West Palm Beach"
 state: "FL"
 tier: 5
 coach: "Stephanie Cradduck"
-email: ""
+email: "stephanie_cradduck@pba.edu"
 website: "https://pbasailfish.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed"
+status: "emailed"
+notes: "Email unverified — format-based (first_last@pba.edu is confirmed PBA format)"
 ---
 # Palm Beach Atlantic
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Stephanie Cradduck
-- **Email:** *(not publicly listed)*
+- **Email:** stephanie_cradduck@pba.edu *(unverified — format-based)*
 - **Phone:**
 - **Website:** https://pbasailfish.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com — email unverified (format-based) |

@@ -5,10 +5,10 @@ city: "Miami"
 state: "FL"
 tier: 4
 coach: "Mat Dunn"
-email: ""
+email: "madunn@fiu.edu"
 website: "https://fiusports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: "Email not publicly listed — hired March 2025"
 ---
 # Florida International

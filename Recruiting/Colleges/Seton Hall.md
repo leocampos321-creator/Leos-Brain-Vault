@@ -5,10 +5,10 @@ city: "South Orange"
 state: "NJ"
 tier: 4
 coach: "Josh Osit"
-email: ""
+email: "joshua.osit@shu.edu"
 website: "https://shupirates.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Seton Hall

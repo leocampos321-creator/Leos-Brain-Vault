@@ -5,10 +5,10 @@ city: "Pittsburgh"
 state: "PA"
 tier: 3
 coach: "Ben Waldrum"
-email: ""
+email: "bwaldrum@athletics.pitt.edu"
 website: "https://pittsburghpanthers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Pittsburgh
@@ -21,8 +21,8 @@ notes: ""
 
 ## Coach Contact
 
-- **Head Coach:** Ben Waldrum
-- **Email:**
+- **Head Coach:** Ben Waldrum *(promoted to HC May 2025; Randy Waldrum moved to Technical Director)*
+- **Email:** bwaldrum@athletics.pitt.edu
 - **Phone:**
 - **Website:** https://pittsburghpanthers.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

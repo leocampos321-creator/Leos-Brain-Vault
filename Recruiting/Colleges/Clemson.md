@@ -5,11 +5,11 @@ city: "Clemson"
 state: "SC"
 tier: 4
 coach: "Eddie Radwanski"
-email: ""
+email: "eradwan@clemson.edu"
 website: "https://clemsontigers.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: ""
+status: "emailed"
+notes: "Eddie Radwanski — 15th season, 2016 ACC Coach of the Year, contracted through 2028. Clemson uses truncated usernames. Correct email: eradwan@clemson.edu (confirmed via Clemson staff directory). Phone: 864-656-1944."
 ---
 # Clemson
 
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Eddie Radwanski
-- **Email:**
+- **Email:** eradwan@clemson.edu
 - **Phone:**
 - **Website:** https://clemsontigers.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,5 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email attempted — eradwanski@clemson.edu bounced (User unknown). |
+| 2026-02-27 | Email | Intro email resent to eradwan@clemson.edu (correct truncated username, confirmed via Clemson staff directory). Delivered. |

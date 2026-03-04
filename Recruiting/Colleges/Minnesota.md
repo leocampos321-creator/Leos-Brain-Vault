@@ -5,10 +5,10 @@ city: "Minneapolis"
 state: "MN"
 tier: 3
 coach: "Erin Chastain"
-email: ""
+email: "chastain@umn.edu"
 website: "https://gophersports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Minnesota
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Erin Chastain
-- **Email:**
+- **Email:** chastain@umn.edu
 - **Phone:**
 - **Website:** https://gophersports.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

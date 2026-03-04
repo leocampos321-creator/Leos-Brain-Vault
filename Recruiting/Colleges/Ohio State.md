@@ -5,10 +5,10 @@ city: "Columbus"
 state: "OH"
 tier: 3
 coach: "Lori Walker-Hock"
-email: ""
+email: "WomensSoccer@osu.edu"
 website: "https://ohiostatebuckeyes.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # Ohio State
@@ -22,7 +22,7 @@ notes: ""
 ## Coach Contact
 
 - **Head Coach:** Lori Walker-Hock
-- **Email:**
+- **Email:** WomensSoccer@osu.edu
 - **Phone:**
 - **Website:** https://ohiostatebuckeyes.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |

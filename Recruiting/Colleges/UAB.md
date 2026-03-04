@@ -4,11 +4,11 @@ conference: "AAC"
 city: "Birmingham"
 state: "AL"
 tier: 4
-coach: "Mark Hiller"
-email: ""
+coach: "Lisa Mann"
+email: "mannl@uab.edu"
 website: "https://uabsports.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # UAB

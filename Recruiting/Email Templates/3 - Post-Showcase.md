@@ -1,74 +1,48 @@
-# Template 3 — Post-Showcase
+# Template 3 — Post-Game / Post-Showcase Update
 
-**When to use:** Within 48–72 hours after a major ECNL event. Strike while the event is fresh. Share game film so coaches who weren't there (or want a second look) can evaluate.
+**When to use:** Within 48 hours of a game, league weekend, or showcase. Every update needs something real attached — results, a specific moment, what clicked or what changed. Never a check-in.
 
 **Best sent:** Within 48 hours of the event ending.
 
 ---
 
-## Subject Line Options
-- `Kendall Neary | Class of 2031 | [Event Name] Recap + Game Film`
-- `Post-[Event Name] Follow-Up | Kendall Neary | Florida Kraze Krush ECNL | 2031`
+## Subject Line
+`Kendall Neary | Class of 2031 | [Event Name] Update`
 
 ---
 
-## Version A — Coach Was There (or May Have Been)
+## Email Body
 
-> Dear Coach [Last Name],
+> Coach [First Name],
 >
-> Thank you for the opportunity to compete at **[Event Name]** this past weekend. I hope you had a chance to watch Florida Kraze Krush play — it was a great experience competing at that level.
+> Wanted to follow up after [event/weekend — e.g., "this weekend's ECNL league games in Coral Springs and Fort Myers"].
 >
-> Our results: [brief summary, e.g., "We went 2-1-0, winning our group and advancing to the semifinal."]
-> My personal highlights: [brief, e.g., "I scored 2 goals and added an assist across three games."]
+> [Team result — one line. E.g., "We went 2-0."]
+> [Personal stats — one line. E.g., "I scored twice and added an assist."]
 >
-> I have uploaded game film from the event to my YouTube channel if you would like a closer look:
-> **youtube.com/@KendallSNeary_15** — [link to specific video if available]
+> [One or two sentences in Kendall's voice about what happened on the field — specific and technical. What clicked. What she worked through. E.g., "The first goal came off a sequence I saw developing two passes before it happened. I reset and hit it correctly." OR "That part of my game felt different this weekend. I know when something changes."]
 >
-> I remain very interested in [School Name] and would love to continue the conversation. Please feel free to reach out to my parents at [contact email] or [phone].
+> [Optional — if something specific improved: "My [shooting/defending/movement] is getting cleaner. I am working on it every day and I can feel it."]
 >
-> Thank you, Coach [Last Name].
+> Updated highlights: youtube.com/@KendallSNeary_15
 >
-> Sincerely,
+> I will keep you updated as the season continues.
+>
 > Kendall Neary
-> Class of 2031 | Attacking Midfielder / Striker
-> Florida Kraze Krush ECNL | ECNL Southeast
-> [YouTube link] | [contact email]
-
----
-
-## Version B — Coach Was Not There
-
-> Dear Coach [Last Name],
->
-> I wanted to follow up after competing at **[Event Name]** in [City, State] this past weekend.
->
-> Our results: [brief summary]
-> My personal highlights: [brief]
->
-> I know attending every event isn't always possible, so I have uploaded full game film from the weekend to my YouTube channel:
-> **youtube.com/@KendallSNeary_15** — [link to specific video if available]
->
-> I continue to have strong interest in [School Name] and would love to connect at a future event or schedule a call. My parents can be reached at [contact email] or [phone].
->
-> Thank you for your time, Coach [Last Name].
->
-> Sincerely,
-> Kendall Neary
-> Class of 2031 | Attacking Midfielder / Striker
-> Florida Kraze Krush ECNL | ECNL Southeast
-> [YouTube link] | [contact email]
+> kendallsneary2031@gmail.com
+> Class of 2031 | Florida Kraze Krush ECNL
 
 ---
 
 ## Checklist Before Sending
-- [ ] Send within 48–72 hours — urgency matters
-- [ ] Upload event game film to YouTube before sending
-- [ ] Link the specific video, not just the channel
-- [ ] Include honest but confident stats/results — don't oversell, don't undersell
-- [ ] Use Version A if coach was present or may have been; Version B if you know they weren't
-- [ ] Update college note status to `emailed` and log in Contact History table
+- [ ] Send within 48 hours — urgency matters
+- [ ] Fill in the specific moment section — this is what separates this email from every other update they receive
+- [ ] Upload any new footage to YouTube before sending if possible
+- [ ] Log outreach in college note Contact History
+- [ ] Use `/draft-email` skill to build this with Kendall's input
 
 ## Notes
-- This is the highest-leverage email in the sequence — coaches are actively reviewing prospects post-event
-- If you have a highlight clip from the event, upload it as a Short and link it alongside the full game film
-- Keep the recap section brief — 2 sentences max. Let the film do the talking.
+- The specific moment is non-negotiable. "I played well" is useless. "The first goal came off a 3-pass chain I saw two touches before it happened" is everything.
+- Keep the recap section tight — 2-3 sentences max. Let the film do the talking.
+- No em dashes anywhere in the email
+- Never mention parents or family contact info

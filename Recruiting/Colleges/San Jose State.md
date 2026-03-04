@@ -5,10 +5,10 @@ city: "San Jose"
 state: "CA"
 tier: 4
 coach: "Sonia Curvelo"
-email: ""
+email: "sonia.curvelo@sjsu.edu"
 website: "https://sjsuspartans.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
+status: "emailed"
 notes: ""
 ---
 # San Jose State

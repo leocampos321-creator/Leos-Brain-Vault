@@ -5,11 +5,11 @@ city: "Fort Lauderdale"
 state: "FL"
 tier: 5
 coach: "Amy Vaughan"
-email: ""
+email: "avaughan@nova.edu"
 website: "https://nsusharks.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "not_contacted"
-notes: "Email not publicly listed"
+status: "emailed"
+notes: "Email confirmed via search"
 ---
 # Nova Southeastern
 
@@ -22,7 +22,7 @@ notes: "Email not publicly listed"
 ## Coach Contact
 
 - **Head Coach:** Amy Vaughan
-- **Email:** *(not publicly listed)*
+- **Email:** avaughan@nova.edu
 - **Phone:**
 - **Website:** https://nsusharks.com/sports/womens-soccer/coaches
 
@@ -32,4 +32,4 @@ notes: "Email not publicly listed"
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |
