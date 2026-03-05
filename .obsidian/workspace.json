@@ -4,26 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "de04f2b585a4723b",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "72c343637ee2121c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SEO Notes"
-            }
-          }
-        ]
-      },
-      {
         "id": "abafe7ed8647da0f",
         "type": "tabs",
         "children": [
@@ -31,10 +11,14 @@
             "id": "d7b735e17ed88c6a",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Recruiting/Email Templates/1 - Initial Introduction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1 - Initial Introduction"
             }
           }
         ]
@@ -110,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "file": "Recruiting/Camp Invite Tracker.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for SEO Notes"
+              "title": "Backlinks for Camp Invite Tracker"
             }
           },
           {
@@ -129,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "file": "Recruiting/Camp Invite Tracker.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from SEO Notes"
+              "title": "Outgoing links from Camp Invite Tracker"
             }
           },
           {
@@ -172,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Recruiting/YouTube Strategy/SEO Notes.md",
+                "file": "Recruiting/Camp Invite Tracker.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of SEO Notes"
+              "title": "Outline of Camp Invite Tracker"
             }
           }
         ]
@@ -199,13 +183,36 @@
       "bases:Create new base": false
     }
   },
-  "active": "72c343637ee2121c",
+  "active": "d7b735e17ed88c6a",
   "lastOpenFiles": [
-    "Recruiting/YouTube Strategy/Description Templates.md",
-    "Recruiting/YouTube Strategy/SEO Notes.md",
-    "Recruiting/YouTube Strategy/Title Templates.md",
-    "Recruiting/YouTube Strategy/Hashtags.md",
-    "Recruiting/Notes/Player Profile.md",
+    "Recruiting/Camp Invite Tracker.md",
+    "Recruiting/Email Templates/Tier 3-4 Intro Drafts.md",
+    "CLAUDE.md",
+    "Recruiting/Notes/Spring 2026 Schedule.md",
+    "Recruiting/Colleges/St. Thomas (FL).md",
+    "Recruiting/Colleges/Southeastern.md",
+    "Recruiting/Colleges/New College of Florida.md",
+    "Recruiting/Colleges/Keiser.md",
+    "Recruiting/Colleges/Florida National.md",
+    "Recruiting/Colleges/Florida Memorial.md",
+    "Recruiting/Colleges/Florida College.md",
+    "Recruiting/Colleges/Ave Maria.md",
+    "Recruiting/Colleges/Tampa.md",
+    "Recruiting/Colleges/Saint Leo.md",
+    "Recruiting/Colleges/Palm Beach Atlantic.md",
+    "Recruiting/Colleges/Nova Southeastern.md",
+    "Recruiting/Colleges/Lynn.md",
+    "Recruiting/Colleges/Florida Southern.md",
+    "Recruiting/Colleges/Flagler.md",
+    "Recruiting/Colleges/Embry-Riddle.md",
+    "Recruiting/Colleges/Eckerd.md",
+    "Recruiting/Colleges/Barry.md",
+    "Recruiting/Colleges/Stetson.md",
+    "Recruiting/Colleges/Jacksonville.md",
+    "Recruiting/Colleges/Florida International.md",
+    "Recruiting/Colleges/Florida Gulf Coast.md",
+    "Recruiting/Camp Invites/E14C269F-C338-4B10-B5A8-80523D9E2956_4_5005_c.jpeg",
+    "Recruiting/Colleges",
     "Recruiting/YouTube Strategy",
     "Recruiting/Camp Invites/IMG_3670.png",
     "Recruiting/Camp Invites/IMG_3731.png",
@@ -216,11 +223,9 @@
     "Recruiting/Camp Invites/IMG_4011.png",
     "Recruiting/Camp Invites/IMG_4027.png",
     "Recruiting/Camp Invites/IMG_4014.png",
-    "Recruiting/Camp Invites/IMG_3933.png",
     "Recruiting/Camp Invites",
     "Recruiting/Video Tracker",
     "Recruiting/Email Templates",
-    "Welcome to Leo's Personal Vault.md",
     "Recruiting/Notes",
     "Recruiting"
   ]

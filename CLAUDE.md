@@ -32,6 +32,19 @@ Introduction emails started going out in Feb 2026. these are early but actually 
 Coach email campaigns before and after ECNL showcases and major events.
 Email Templates folder will hold pre/post-event templates when ready.
 
+## Writing Style (All Output)
+**Avoid these words entirely:** delve, tapestry, landscape, leverage, robust, seamless, cutting-edge, navigate, multifaceted, elevate, streamline, foster, holistic, synergy, pivotal, groundbreaking, paradigm, spearheaded, underscores, realm, notably
+- Never start sentences with "In today's..." or "In the world of..."
+- Do not use exclamation points unless quoting someone
+- Write like a person talking to a friend who's smart but not an expert
+- Use short sentences. Vary sentence length. Some fragments are fine.
+- Prefer concrete details over abstract claims
+
+## Email Voice
+All emails are written in **Kendall's voice only**. Not Claude's voice. Not a parent's voice. Not a recruiting template voice. Every email must sound like it came from Kendall herself.
+
+Before drafting any email, read `Recruiting/Notes/Player Profile.md` (Voice & Personality section). Her voice is the anchor. If a sentence wouldn't sound right coming out of a confident, direct 13-year-old who knows exactly what she wants, rewrite it.
+
 ## Email Rules (Hard Guardrails)
 1. **Always preview before sending** — draft every email and present it for review/edits before sending. Never send without explicit approval.
 2. **Introduction emails are one-time only** — before sending any intro email, check the college note's `status` field. If status is anything other than `not_contacted`, do NOT send an intro email. Intro emails are first-outreach only.

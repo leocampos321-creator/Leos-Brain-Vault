@@ -8,7 +8,7 @@ coach: "Wes Hart"
 email: "whart@ia.ua.edu"
 website: "https://rolltide.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: ""
 ---
 # Alabama
@@ -33,4 +33,5 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| 2026-02-27 | Intro Email Sent | Initial outreach to Wes Hart |
+| 2026-03-05 | Coach Response | Wes Hart replied. NCAA rules, pointed to Spring ID Camp Mar 14-15. Camps at rolltidesocceracademy.com. Winter camps sold out. Dates conflict with ECNL league games. |
