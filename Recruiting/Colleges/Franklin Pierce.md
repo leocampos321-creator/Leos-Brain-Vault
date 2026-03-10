@@ -8,7 +8,7 @@ coach: "Matt Johnson"
 email: "johnsonma@franklinpierce.edu"
 website: "https://fpuravens.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: "#3 in 2025 final poll. D2 National Championship runner-up 2025."
 ---
 # Franklin Pierce
@@ -34,3 +34,4 @@ D2 National Championship runner-up 2025 (lost to Florida Tech 0-3). Finished #3 
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-03-04 | Email | Intro email sent from kendallsneary2031@gmail.com |
+| 2026-03-08 | Coach response | Matt Johnson (HC / AD) replied. NCAA compliance note, asked to keep sending tournament/showcase updates. Shared recruiting questionnaire link. |

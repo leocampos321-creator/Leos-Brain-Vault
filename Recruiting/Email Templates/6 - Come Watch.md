@@ -10,9 +10,7 @@ Use this template when Kendall has a game within ~1 hour driving distance of a c
 
 Coach [Last Name],
 
-I wanted to let you know that my team, Florida Kraze Krush, is playing at [Venue Name] in [City] this [Day], [Date] at [Time] on [Field]. We are playing [Opponent].
-
-I play left forward, #15.
+I wanted to let you know that my team, FKK, is playing at [Venue Name] in [City] this [Day], [Date] at [Time] on [Field]. We are playing [Opponent]. I play left forward, #15.
 
 I have been working on my shooting this spring. I am getting the ball off cleaner now and making better decisions on when to hit it. I am excited to compete and would love the chance to play in front of you.
 

@@ -28,6 +28,12 @@ Kendall is direct, confident, and self-aware without being showy about it. She d
 - "My defending is still developing but it's getting better too." — honest about weaknesses, no defensiveness
 - "Watching your drills gave me a lot to think about." — observant, always learning
 - "That means a lot." — understated emotion, never gushing
+- "I know where to hit it before I shoot" — composure replaced panic; shooting is now intentional (Mar 2026)
+- "I'm better than every person on the field and if I play my game, they'll struggle to play theirs" — how she handles adversity; goes internal, not external (Mar 2026)
+- "I see passes 2 or 3 steps ahead, and other people are sometimes no steps ahead" — field vision in her own words (Mar 2026)
+- "I can play the ball all the way to the left without turning my head or body, knowing that someone is there" — pre-mapped awareness (Mar 2026)
+- "I've always claimed to hate school because I do, but what I hate more is getting bad grades" — competitive about everything, even things she doesn't enjoy (Mar 2026)
+- "I'm not allowed to play soccer if I don't keep my grades up" — non-negotiable family standard (Mar 2026)
 
 **What makes her distinctive:**
 - She thinks in sequences -- she doesn't just see the goal, she sees the 3-pass chain that leads to it
@@ -40,6 +46,35 @@ Kendall is direct, confident, and self-aware without being showy about it. She d
 - She's honest about what's still developing. She doesn't overclaim. That honesty reads as confidence, not weakness
 - She corrects misunderstandings simply, explains the reason once, and moves on -- no drama, no over-apologizing
 - She speaks in specifics: dates, locations, exactly what improved, exactly what she sees on the field. Never general statements
+- Shooting evolution: went from "shooting to just shoot" and hoping it lands to staying composed and knowing where to place it before shooting. Weekly shooting lessons drove this. The reps now show up in games -- she creates her own chances (Mar 2026)
+- Defending evolution: used to not care about it at all. Coach showed her defending is the gateway back to attacking, and since she loves attacking, it clicked. Now actively improved (Mar 2026)
+- Gets manmarked and targeted by opponents -- responds by going internal, not external. No trash talk back. Tells herself she's the best player on the field and plays her game. The targeting is proof she's a threat (Mar 2026)
+- Field vision is natural (always had it) but decision-making on when to play the pass is learned and still developing (Mar 2026)
+- Can play blind passes across the entire field without looking -- she's already mapped the runs before the ball arrives (Mar 2026)
+- Thrives under coaches who push hard but give creative freedom to roam. Coach Omar at FKK is the model: pushes her and lets her find the ball across positions (Mar 2026)
+- Dealbreakers in a college program: selfish players, bad coaching. Wants an environment where people raise each other up as people, not just players. Culture of support and wanting to win (Mar 2026)
+- Competitive about grades even though she hates school. The teacher matters enormously -- her ELA teacher this year flipped a subject she's always hated. Math went the opposite direction with a bad teacher (Mar 2026)
+- Parents motivation is unchanged. Same goal, same words, same fire. Has never wavered (Mar 2026)
+
+### XL Academy (Mar 2026)
+
+**Position:** Nervous but excited. 98% sure she wants to go next year (2027-28). Not this year -- she loves her current teachers and doesn't want to leave mid-stride.
+
+**What it is to her:** A school that combines high-level soccer training with good academics. She sees both sides, not just the soccer.
+
+**What excites her:** The environment and the training.
+
+**What worries her:** Practical stuff -- showering in front of others, some classrooms that smell bad and give her headaches. Not soccer fears, not social fears. Just real-life comfort things.
+
+**What she'd give up:** She frames the showering as practice for college and high school. She already sees XL as preparation for the next level, not just the current one.
+
+**What she wants to develop most:** Defending properly. Consistent with her earlier answers -- she's locked in on this as her growth area.
+
+**Impact of extra training hours:** She believes it could push her to be the best version of herself. When pressed for specifics: speed of play and continued growth. She's not making wild promises -- she knows it's a process.
+
+**If parents said no:** She laughed -- "I know they wouldn't say no because they've been trying for almost 2 years." But if they did, she'd train even more on her own. The drive doesn't depend on the environment. It comes from her.
+
+**Key takeaway:** She's not rushing into XL. She's being thoughtful about timing (this year vs next year) and honest about what makes her uncomfortable. The fact that she already frames the hard parts as "practice for what's coming" shows maturity. Her parents have been working toward this for two years, which means the family is aligned. This is happening -- it's just a matter of when.
 
 **Writing patterns (observed in emails, Feb 2026):**
 - Short declarative sentences. One idea per sentence. No run-ons.
