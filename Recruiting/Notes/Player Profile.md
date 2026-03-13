@@ -1,4 +1,5 @@
 Name: Kendall S. Neary
+Birthdate: April 25, 2013
 Grad Year: Class of 2031 (Current 7th Grader)
 Positions: Left Forward / Attacking Midfielder (#7, #10, #11)
 Club: Florida Kraze Krush ECNL (2013 Team)

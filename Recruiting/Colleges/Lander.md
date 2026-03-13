@@ -8,7 +8,7 @@ coach: "Chris Ayer"
 email: "cayer@lander.edu"
 website: "https://landerbearcats.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: "#22 in 2025 final poll. Ayer in 19th season. 2025-26 USC DII Southeast Region Staff of the Year."
 ---
 # Lander
@@ -34,3 +34,4 @@ Finished #22 in 2025 final United Soccer Coaches poll (14-4-2). Ayer in 19th sea
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-03-04 | Email | Intro email sent from kendallsneary2031@gmail.com |
+| 2026-03-12 | Reply received | Coach Ayer replied personally. Looks forward to seeing Kendall play. Invited to Elite Summer ID Camp Aug 1, 2026. Register at casoccerschool.com. Shared cell: (615) 300-0023. |

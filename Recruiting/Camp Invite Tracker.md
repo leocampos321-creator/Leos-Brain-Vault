@@ -42,6 +42,7 @@ Run `/process-invites` anytime you add a new image to `Recruiting/Camp Invites/`
 | TCU | Soccer ID Camp | Apr 18-19, 2026 | Fort Worth, TX | — | — | Eric Bell Soccer Academy website | ⚠️ upcoming | Coach response email (2026-02-27) |
 | TCU | Soccer ID Camp | Jun 27-28, 2026 | Fort Worth, TX | — | — | Eric Bell Soccer Academy website | invited | Coach response email (2026-02-27) |
 | Stanford | Junior Elite Camp | Jul 18-19, 2026 | Stanford University, Stanford CA | — | — | stanfordwomenssoccercamps.com | invited | Coach email (2026-03-09) |
+| Lander | Elite Summer ID Camp | Aug 1, 2026 | Lander University, Greenwood SC | — | — | casoccerschool.com | invited | Coach Ayer reply (2026-03-12) |
 
 ---
 

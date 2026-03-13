@@ -1,0 +1,5834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kendall Neary | Recruiting Dashboard</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117;
+    color: #e1e4e8;
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #2d333b;
+  }
+  .header h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .header p { color: #8b949e; font-size: 14px; }
+  .header .updated { color: #484f58; font-size: 12px; margin-top: 4px; }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #2d333b;
+    padding-bottom: 0;
+  }
+  .tab {
+    padding: 10px 20px;
+    background: transparent;
+    border: none;
+    color: #8b949e;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: all 0.2s;
+  }
+  .tab:hover { color: #e1e4e8; }
+  .tab.active { color: #58a6ff; border-bottom-color: #58a6ff; }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* Stats */
+  .stats-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .stat-card {
+    flex: 1;
+    min-width: 120px;
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .stat-card:hover, .stat-card.active {
+    border-color: #58a6ff;
+    background: #1c2333;
+  }
+  .stat-card .number {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .stat-card .label {
+    font-size: 12px;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .stat-total .number { color: #fff; }
+  .stat-emailed .number { color: #58a6ff; }
+  .stat-responded .number { color: #3fb950; }
+  .stat-not-contacted .number { color: #f0883e; }
+
+  /* Controls */
+  .controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .search-box {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 14px;
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 8px;
+    color: #e1e4e8;
+    font-size: 14px;
+    outline: none;
+  }
+  .search-box:focus { border-color: #58a6ff; }
+  .search-box::placeholder { color: #484f58; }
+  select.filter-select {
+    padding: 10px 14px;
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 8px;
+    color: #e1e4e8;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    min-width: 140px;
+  }
+  select.filter-select:focus { border-color: #58a6ff; }
+
+  /* Table */
+  .table-container {
+    overflow-x: auto;
+    border: 1px solid #2d333b;
+    border-radius: 12px;
+    background: #161b22;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead th {
+    background: #1c2128;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #8b949e;
+    border-bottom: 1px solid #2d333b;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  thead th:hover { color: #e1e4e8; }
+  thead th .sort-arrow { margin-left: 4px; opacity: 0.3; font-size: 10px; }
+  thead th.sorted .sort-arrow { opacity: 1; color: #58a6ff; }
+  tbody tr {
+    border-bottom: 1px solid #21262d;
+    transition: background 0.15s;
+  }
+  tbody tr:hover { background: #1c2128; }
+  tbody tr:last-child { border-bottom: none; }
+  td { padding: 9px 12px; white-space: nowrap; }
+  td.school-name { font-weight: 600; color: #fff; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .badge-emailed { background: rgba(88,166,255,0.15); color: #58a6ff; }
+  .badge-responded { background: rgba(63,185,80,0.15); color: #3fb950; }
+  .badge-not_contacted { background: rgba(240,136,62,0.15); color: #f0883e; }
+
+  .resp-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-left: 4px;
+  }
+  .resp-personal { background: rgba(63,185,80,0.2); color: #3fb950; }
+  .resp-auto { background: rgba(139,148,158,0.2); color: #8b949e; }
+  .resp-camp { background: rgba(210,153,34,0.2); color: #e3b341; }
+  .resp-personal-camp { background: rgba(163,113,247,0.2); color: #a371f7; }
+
+  .camp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    background: rgba(210,153,34,0.15);
+    color: #e3b341;
+  }
+
+  .div-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+  }
+  .div-D1 { background: rgba(88,166,255,0.15); color: #58a6ff; }
+  .div-D2 { background: rgba(163,113,247,0.15); color: #a371f7; }
+  .div-D3 { background: rgba(63,185,80,0.15); color: #3fb950; }
+  .div-NAIA { background: rgba(240,136,62,0.15); color: #f0883e; }
+  .div-NJCAA { background: rgba(139,148,158,0.15); color: #8b949e; }
+
+  .interest-high { color: #f778ba; font-weight: 600; }
+  .interest-unknown { color: #484f58; }
+
+  .tier-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .tier-1 { background: rgba(210,153,34,0.2); color: #e3b341; }
+  .tier-2 { background: rgba(163,113,247,0.15); color: #a371f7; }
+  .tier-3 { background: rgba(88,166,255,0.15); color: #58a6ff; }
+  .tier-4 { background: rgba(139,148,158,0.15); color: #8b949e; }
+  .tier-5 { background: rgba(72,79,88,0.15); color: #636c76; }
+
+  .email-link { color: #58a6ff; text-decoration: none; }
+  .email-link:hover { text-decoration: underline; }
+  .date-cell { color: #8b949e; font-size: 12px; }
+  .date-old { color: #f0883e; }
+  .empty-state { text-align: center; padding: 48px 16px; color: #484f58; }
+
+  /* Timeline */
+  .timeline {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .timeline-date-group {
+    margin-bottom: 24px;
+  }
+  .timeline-date {
+    font-size: 14px;
+    font-weight: 700;
+    color: #58a6ff;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #2d333b;
+  }
+  .timeline-event {
+    display: flex;
+    gap: 12px;
+    padding: 10px 16px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    background: #161b22;
+    border: 1px solid #21262d;
+    align-items: flex-start;
+  }
+  .timeline-event:hover { background: #1c2128; }
+  .timeline-school {
+    font-weight: 600;
+    color: #fff;
+    min-width: 160px;
+  }
+  .timeline-type {
+    font-size: 12px;
+    font-weight: 600;
+    min-width: 130px;
+  }
+  .timeline-type.sent { color: #58a6ff; }
+  .timeline-type.received { color: #3fb950; }
+  .timeline-notes {
+    font-size: 13px;
+    color: #8b949e;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  /* Stats Section */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .stats-panel {
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .stats-panel h3 {
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .rate-bar-container {
+    margin-bottom: 10px;
+  }
+  .rate-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+  .rate-bar-label span:first-child { color: #e1e4e8; }
+  .rate-bar-label span:last-child { color: #8b949e; }
+  .rate-bar {
+    height: 8px;
+    background: #21262d;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .rate-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s;
+  }
+  .rate-bar-fill.green { background: #3fb950; }
+  .rate-bar-fill.blue { background: #58a6ff; }
+
+  /* Player Stats - Enhanced Visuals */
+  .ps-hero {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .ps-record-ring {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 16px;
+    padding: 24px 16px;
+  }
+  .ps-record-ring svg { margin-bottom: 8px; }
+  .ps-record-text { font-size: 13px; font-weight: 700; color: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px; }
+
+  .ps-rings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .ps-ring-card {
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .ps-ring-card:hover { border-color: #3d444d; transform: translateY(-2px); }
+  .ps-ring-info { display: flex; flex-direction: column; }
+  .ps-ring-val { font-size: 22px; font-weight: 700; color: #fff; line-height: 1; }
+  .ps-ring-label { font-size: 10px; color: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+  .ps-ring-sub { font-size: 11px; color: #484f58; margin-top: 1px; }
+
+  /* Player Stats Filters */
+  .ps-filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .ps-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ps-filter-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #484f58;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .ps-toggle {
+    padding: 5px 12px;
+    border-radius: 6px;
+    border: 1px solid #2d333b;
+    background: #161b22;
+    color: #8b949e;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .ps-toggle:hover { border-color: #3d444d; color: #e1e4e8; }
+  .ps-toggle.active { background: #1c2333; border-color: #58a6ff; color: #58a6ff; }
+  .ps-toggle-W.active { border-color: #3fb950; color: #3fb950; background: rgba(63,185,80,0.1); }
+  .ps-toggle-L.active { border-color: #f85149; color: #f85149; background: rgba(248,81,73,0.1); }
+  .ps-toggle-D.active { border-color: #e3b341; color: #e3b341; background: rgba(227,179,65,0.1); }
+  .ps-toggle-ecnl.active { border-color: #e3b341; color: #e3b341; background: rgba(227,179,65,0.1); }
+  .ps-opp-select {
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #2d333b;
+    background: #161b22;
+    color: #e1e4e8;
+    font-size: 12px;
+    outline: none;
+    cursor: pointer;
+    min-width: 180px;
+    max-width: 260px;
+  }
+  .ps-opp-select:focus { border-color: #58a6ff; }
+  .ps-opp-select option { background: #161b22; color: #e1e4e8; }
+  .ps-filter-count {
+    font-size: 11px;
+    color: #484f58;
+    margin-left: auto;
+  }
+  .ps-filter-count strong { color: #58a6ff; }
+  .ps-reset-btn {
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #2d333b;
+    background: transparent;
+    color: #484f58;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .ps-reset-btn:hover { border-color: #f85149; color: #f85149; }
+
+  /* Form strip */
+  .ps-form-section { margin-bottom: 28px; }
+  .ps-section-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .ps-form-strip { display: flex; gap: 3px; flex-wrap: wrap; }
+  .ps-form-block {
+    width: 34px; height: 34px;
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10px; font-weight: 700;
+    cursor: default; position: relative;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .ps-form-block:hover { transform: scale(1.25); z-index: 2; box-shadow: 0 4px 16px rgba(0,0,0,0.4); }
+  .ps-form-W { background: rgba(63,185,80,0.2); color: #3fb950; }
+  .ps-form-L { background: rgba(248,81,73,0.2); color: #f85149; }
+  .ps-form-D { background: rgba(227,179,65,0.2); color: #e3b341; }
+  .ps-form-tooltip {
+    display: none; position: absolute; bottom: 120%; left: 50%;
+    transform: translateX(-50%);
+    background: #1c2128; border: 1px solid #3d444d;
+    border-radius: 8px; padding: 8px 12px;
+    font-size: 11px; white-space: nowrap;
+    color: #e1e4e8; z-index: 10; pointer-events: none;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  }
+  .ps-form-tooltip::after {
+    content: ''; position: absolute; top: 100%; left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent; border-top-color: #3d444d;
+  }
+  .ps-form-block:hover .ps-form-tooltip { display: block; }
+
+  /* Charts row */
+  .ps-charts-row {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .ps-chart-panel {
+    background: #161b22;
+    border: 1px solid #2d333b;
+    border-radius: 12px;
+    padding: 20px;
+    overflow-x: auto;
+  }
+  .ps-chart-title {
+    font-size: 11px; font-weight: 700;
+    color: #8b949e; text-transform: uppercase;
+    letter-spacing: 1px; margin-bottom: 16px;
+  }
+  .ps-bar-chart {
+    display: flex; align-items: flex-end;
+    gap: 3px; height: 130px;
+    min-width: fit-content;
+  }
+  .ps-bar-group {
+    display: flex; flex-direction: column;
+    align-items: center; gap: 0; min-width: 24px;
+    position: relative;
+  }
+  .ps-bar-stack {
+    display: flex; flex-direction: column-reverse;
+    width: 20px; border-radius: 3px 3px 0 0;
+    overflow: hidden;
+  }
+  .ps-bar-g { background: #58a6ff; min-height: 0; }
+  .ps-bar-a { background: #a371f7; min-height: 0; }
+  .ps-bar-opp-label {
+    font-size: 7px; color: #484f58;
+    writing-mode: vertical-rl; text-orientation: mixed;
+    max-height: 55px; overflow: hidden;
+    transform: rotate(180deg); margin-top: 4px;
+  }
+  .ps-bar-group:hover .ps-bar-stack { opacity: 0.85; }
+  .ps-bar-group .ps-bar-tip {
+    display: none; position: absolute; bottom: 105%;
+    background: #1c2128; border: 1px solid #3d444d;
+    border-radius: 6px; padding: 6px 10px;
+    font-size: 11px; white-space: nowrap; color: #e1e4e8;
+    z-index: 10; box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+  .ps-bar-group:hover .ps-bar-tip { display: block; }
+
+  .ps-legend {
+    display: flex; gap: 14px; margin-bottom: 12px; font-size: 11px;
+  }
+  .ps-legend-item { display: flex; align-items: center; gap: 5px; color: #8b949e; }
+  .ps-legend-dot { width: 10px; height: 10px; border-radius: 2px; }
+
+  /* Radar chart */
+  .ps-radar-container { display: flex; flex-direction: column; align-items: center; }
+
+  /* Goal involvement bar */
+  .ps-involvement {
+    background: #161b22; border: 1px solid #2d333b;
+    border-radius: 12px; padding: 18px 20px;
+    margin-bottom: 28px;
+    display: flex; align-items: center; gap: 20px;
+  }
+  .ps-involvement-pct {
+    font-size: 32px; font-weight: 800;
+    background: linear-gradient(135deg, #58a6ff, #a371f7);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+    min-width: 72px; text-align: center;
+  }
+  .ps-involvement-mid { flex: 1; }
+  .ps-involvement-text { font-size: 13px; color: #e1e4e8; margin-bottom: 6px; }
+  .ps-involvement-bar {
+    height: 10px; background: #21262d;
+    border-radius: 5px; overflow: hidden;
+  }
+  .ps-involvement-fill {
+    height: 100%; border-radius: 5px;
+    background: linear-gradient(90deg, #58a6ff, #a371f7);
+    transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .ps-involvement-detail { font-size: 11px; color: #484f58; white-space: nowrap; }
+
+  /* Heat map game log */
+  .gl-W { color: #3fb950; font-weight: 700; }
+  .gl-L { color: #f85149; font-weight: 700; }
+  .gl-D { color: #e3b341; font-weight: 700; }
+  .gl-home { font-size: 9px; color: #484f58; margin-left: 4px; font-weight: 400; }
+  .gl-score { font-weight: 600; color: #e1e4e8; }
+  .gl-heat-0 { color: #484f58; }
+  .gl-heat-1 { color: #8b949e; }
+  .gl-heat-2 { color: #58a6ff; }
+  .gl-heat-3 { color: #58a6ff; font-weight: 600; }
+  .gl-heat-4 { color: #79c0ff; font-weight: 700; text-shadow: 0 0 8px rgba(88,166,255,0.3); }
+  .gl-goal-cell { color: #58a6ff; font-weight: 700; }
+  .gl-assist-cell { color: #a371f7; font-weight: 700; }
+  .gl-zero { color: #2d333b; }
+  tbody tr.gl-row-W { border-left: 3px solid rgba(63,185,80,0.4); }
+  tbody tr.gl-row-L { border-left: 3px solid rgba(248,81,73,0.3); }
+  tbody tr.gl-row-D { border-left: 3px solid rgba(227,179,65,0.3); }
+
+  /* SVG animations */
+  @keyframes ring-fill {
+    from { stroke-dashoffset: var(--ring-circumference); }
+    to { stroke-dashoffset: var(--ring-target); }
+  }
+  .ps-ring-progress {
+    animation: ring-fill 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    stroke-dashoffset: var(--ring-circumference);
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .ps-animate { animation: fade-up 0.5s ease forwards; opacity: 0; }
+
+  @media (max-width: 900px) {
+    .ps-hero { grid-template-columns: 1fr; }
+    .ps-rings-grid { grid-template-columns: repeat(2, 1fr); }
+    .ps-charts-row { grid-template-columns: 1fr; }
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #2d333b;
+    color: #484f58;
+    font-size: 12px;
+  }
+
+  @media (max-width: 768px) {
+    body { padding: 12px; }
+    .stats-row { gap: 8px; }
+    .stat-card { padding: 12px; min-width: 70px; }
+    .stat-card .number { font-size: 24px; }
+    td, thead th { padding: 6px 8px; font-size: 12px; }
+    .stats-grid { grid-template-columns: 1fr; }
+    .timeline-event { flex-direction: column; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Kendall Neary Recruiting Dashboard</h1>
+  <p>Class of 2031 | Florida Kraze Krush ECNL</p>
+  <p class="updated">Last updated: March 12, 2026 at 10:12 PM</p>
+</div>
+
+<div class="tabs">
+  <button class="tab active" data-tab="schools">Schools</button>
+  <button class="tab" data-tab="timeline">Timeline</button>
+  <button class="tab" data-tab="stats">Response Rates</button>
+  <button class="tab" data-tab="playerstats">Player Stats</button>
+</div>
+
+<!-- SCHOOLS TAB -->
+<div class="tab-content active" id="tab-schools">
+  <div class="stats-row" id="statsRow">
+    <div class="stat-card stat-total" data-filter="all">
+      <div class="number" id="totalCount">0</div>
+      <div class="label">Total</div>
+    </div>
+    <div class="stat-card stat-emailed" data-filter="emailed">
+      <div class="number" id="emailedCount">0</div>
+      <div class="label">Emailed</div>
+    </div>
+    <div class="stat-card stat-responded" data-filter="responded">
+      <div class="number" id="respondedCount">0</div>
+      <div class="label">Responded</div>
+    </div>
+    <div class="stat-card stat-not-contacted" data-filter="not_contacted">
+      <div class="number" id="notContactedCount">0</div>
+      <div class="label">Not Contacted</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input type="text" class="search-box" id="searchBox" placeholder="Search school, coach, conference, or state...">
+    <select class="filter-select" id="divisionFilter">
+      <option value="">All Divisions</option>
+      <option value="D1">D1</option>
+      <option value="D2">D2</option>
+      <option value="D3">D3</option>
+      <option value="NAIA">NAIA</option>
+      <option value="NJCAA">NJCAA</option>
+    </select>
+    <select class="filter-select" id="conferenceFilter">
+      <option value="">All Conferences</option>
+    </select>
+    <select class="filter-select" id="tierFilter">
+      <option value="">All Tiers</option>
+      <option value="1">Tier 1</option>
+      <option value="2">Tier 2</option>
+      <option value="3">Tier 3</option>
+      <option value="4">Tier 4</option>
+      <option value="5">Tier 5</option>
+    </select>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="name">School <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="division">Div <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="conference">Conference <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="state">State <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="tier">Tier <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="coach">Coach <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="interest">Interest <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="status">Status <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="responseType">Reply Type <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="hasCamp">Camp <span class="sort-arrow">&#9650;</span></th>
+          <th data-sort="lastContact">Last Contact <span class="sort-arrow">&#9650;</span></th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <div class="empty-state" id="emptyState" style="display:none;">No schools match your filters.</div>
+  </div>
+</div>
+
+<!-- TIMELINE TAB -->
+<div class="tab-content" id="tab-timeline">
+  <div class="timeline" id="timelineContainer"></div>
+</div>
+
+<!-- STATS TAB -->
+<div class="tab-content" id="tab-stats">
+  <div class="stats-grid">
+    <div class="stats-panel">
+      <h3>Response Rate by Tier</h3>
+      <div id="tierRates"></div>
+    </div>
+    <div class="stats-panel">
+      <h3>Response Rate by Division</h3>
+      <div id="divRates"></div>
+    </div>
+    <div class="stats-panel" style="grid-column: 1 / -1;">
+      <h3>Response Rate by Conference</h3>
+      <div id="confRates"></div>
+    </div>
+    <div class="stats-panel" style="grid-column: 1 / -1;">
+      <h3>Tier Definitions</h3>
+      <div style="display:grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-size: 13px; line-height: 1.6;">
+        <span class="tier-badge tier-1" style="justify-self:center;">1</span>
+        <span style="color:#e1e4e8;">Elite, historically dominant programs (Stanford, UNC, Virginia, Duke, UCLA, Notre Dame, FSU, Georgetown, Baylor, Tennessee)</span>
+        <span class="tier-badge tier-2" style="justify-self:center;">2</span>
+        <span style="color:#e1e4e8;">Top programs, consistent national contenders (TCU, Penn State, Michigan, Arkansas, South Carolina, UCF, Portland, Santa Clara)</span>
+        <span class="tier-badge tier-3" style="justify-self:center;">3</span>
+        <span style="color:#e1e4e8;">Strong programs in competitive conferences (Harvard, Miami, Wake Forest, Virginia Tech, Pepperdine, Oklahoma, Ohio State)</span>
+        <span class="tier-badge tier-4" style="justify-self:center;">4</span>
+        <span style="color:#e1e4e8;">Solid D1 programs, mid-majors and Ivy League (Yale, Princeton, Brown, Stetson, Jacksonville, Florida, Auburn)</span>
+        <span class="tier-badge tier-5" style="justify-self:center;">5</span>
+        <span style="color:#e1e4e8;">D2, NAIA, NJCAA, and smaller programs (Lander, Barry, Lynn, Ave Maria, Nova Southeastern)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PLAYER STATS TAB -->
+<div class="tab-content" id="tab-playerstats">
+  <div id="psFilters"></div>
+  <div id="playerStatsContent"></div>
+</div>
+
+<div class="footer">
+  Kendall Neary | kendallsneary2031@gmail.com | Florida Kraze Krush ECNL Southeast
+</div>
+
+<script>
+const schools = [
+  {
+    "name": "Alabama",
+    "conference": "SEC",
+    "state": "AL",
+    "tier": "4",
+    "coach": "Wes Hart",
+    "email": "whart@ia.ua.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-05",
+    "responseType": "camp invite",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Arizona State",
+    "conference": "Big 12",
+    "state": "AZ",
+    "tier": "3",
+    "coach": "Graham Winkworth",
+    "email": "Graham.Winkworth@asu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "auto",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Arizona",
+    "conference": "Big 12",
+    "state": "AZ",
+    "tier": "3",
+    "coach": "Becca Moros",
+    "email": "rmoros@arizona.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Arkansas",
+    "conference": "SEC",
+    "state": "AR",
+    "tier": "2",
+    "coach": "Colby Hale",
+    "email": "cah013@uark.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Ashland",
+    "conference": "G-MAC",
+    "state": "OH",
+    "tier": "5",
+    "coach": "Cayleb Paulino",
+    "email": "cpaulino@ashland.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Auburn",
+    "conference": "SEC",
+    "state": "AL",
+    "tier": "4",
+    "coach": "James Armstrong",
+    "email": "asoccer@auburn.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Ave Maria",
+    "conference": "Sun Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Tyler Rosser",
+    "email": "tyler.rosser@avemaria.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Azusa Pacific",
+    "conference": "PacWest",
+    "state": "CA",
+    "tier": "5",
+    "coach": "Brooke Lincoln",
+    "email": "blincoln@apu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "BYU",
+    "conference": "Big 12",
+    "state": "UT",
+    "tier": "2",
+    "coach": "Jennifer Rockwood",
+    "email": "jennifer_rockwood@byu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Barry",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Jay Harris",
+    "email": "jaharris@barry.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Baylor",
+    "conference": "Big 12",
+    "state": "TX",
+    "tier": "1",
+    "coach": "Michelle Lenard",
+    "email": "michelle_lenard@baylor.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Boston College",
+    "conference": "ACC",
+    "state": "MA",
+    "tier": "3",
+    "coach": "Chris Watkins",
+    "email": "wsoccer@bc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Brown",
+    "conference": "Ivy League",
+    "state": "RI",
+    "tier": "4",
+    "coach": "Kia McNeill",
+    "email": "kia_mcneill@brown.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Butler",
+    "conference": "Big East",
+    "state": "IN",
+    "tier": "4",
+    "coach": "Tari St. John",
+    "email": "tstjohn@butler.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Cal Poly Pomona",
+    "conference": "CCAA",
+    "state": "CA",
+    "tier": "5",
+    "coach": "Jay Mason",
+    "email": "mason@cpp.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "California",
+    "conference": "ACC",
+    "state": "CA",
+    "tier": "4",
+    "coach": "Neil McGuire",
+    "email": "nmcguire@berkeley.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Catawba",
+    "conference": "SAC",
+    "state": "NC",
+    "tier": "5",
+    "coach": "Nick Brown",
+    "email": "dnbrown@catawba.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Charlotte",
+    "conference": "AAC",
+    "state": "NC",
+    "tier": "4",
+    "coach": "Sinead Byrne",
+    "email": "ninerwsoc@charlotte.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Cincinnati",
+    "conference": "Big 12",
+    "state": "OH",
+    "tier": "4",
+    "coach": "Erica Demers",
+    "email": "demersea@ucmail.uc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Clemson",
+    "conference": "ACC",
+    "state": "SC",
+    "tier": "4",
+    "coach": "Eddie Radwanski",
+    "email": "eradwan@clemson.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-27",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Colorado School of Mines",
+    "conference": "RMAC",
+    "state": "CO",
+    "tier": "5",
+    "coach": "Kevin Fickes",
+    "email": "kfickes@mines.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Colorado State",
+    "conference": "Mountain West",
+    "state": "CO",
+    "tier": "4",
+    "coach": "Keeley Hagen",
+    "email": "csufutbol@colostate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Colorado-Colorado Springs",
+    "conference": "RMAC",
+    "state": "CO",
+    "tier": "5",
+    "coach": "J.B. Belzer",
+    "email": "jbelzer@uccs.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Colorado",
+    "conference": "Big 12",
+    "state": "CO",
+    "tier": "2",
+    "coach": "Danny Sanchez",
+    "email": "danny.sanchez@colorado.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Columbia",
+    "conference": "Ivy League",
+    "state": "NY",
+    "tier": "4",
+    "coach": "Tracey Bartholomew",
+    "email": "columbiawsoccer@gmail.com",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Cornell",
+    "conference": "Ivy League",
+    "state": "NY",
+    "tier": "4",
+    "coach": "Rob Ferguson",
+    "email": "CornellSoccer@cornell.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Creighton",
+    "conference": "Big East",
+    "state": "NE",
+    "tier": "4",
+    "coach": "Jimmy Walker",
+    "email": "jameswalker@creighton.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Dallas Baptist",
+    "conference": "Lone Star",
+    "state": "TX",
+    "tier": "5",
+    "coach": "Marcus Wood",
+    "email": "marcusw@dbu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Dartmouth",
+    "conference": "Ivy League",
+    "state": "NH",
+    "tier": "4",
+    "coach": "Taylor Schram",
+    "email": "taylor.m.schram@dartmouth.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Daytona State",
+    "conference": "FCSAA / NJCAA Region 8",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Hope Clark",
+    "email": "Hope.Clark@DaytonaState.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "NJCAA",
+    "lastContact": "2026-02-26",
+    "responseType": "personal",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "DePaul",
+    "conference": "Big East",
+    "state": "IL",
+    "tier": "4",
+    "coach": "Michele O'Brien",
+    "email": "mobrie41@depaul.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Duke",
+    "conference": "ACC",
+    "state": "NC",
+    "tier": "1",
+    "coach": "Kieran Hall",
+    "email": "kieran.hall@duke.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "East Carolina",
+    "conference": "AAC",
+    "state": "NC",
+    "tier": "3",
+    "coach": "Emily Buccilla",
+    "email": "Buccillae18@ecu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Eckerd",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Luke Sheekey",
+    "email": "sheekel@eckerd.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Embry-Riddle",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Liam McIlhatton",
+    "email": "Liam.McIlhatton@erau.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Emmanuel",
+    "conference": "Conference Carolinas",
+    "state": "GA",
+    "tier": "5",
+    "coach": "Alex Latorre",
+    "email": "alex.latorre@ec.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Flagler",
+    "conference": "Peach Belt",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Ashley Martin",
+    "email": "AMartin@flagler.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida Atlantic",
+    "conference": "AAC",
+    "state": "FL",
+    "tier": "3",
+    "coach": "Patrick Baker",
+    "email": "bakerp@fau.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida College",
+    "conference": "NAIA Independent",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Cortney MacKay",
+    "email": "cmackay@floridacollege.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "2026-02-27",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida Gulf Coast",
+    "conference": "ASUN",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Jim Blankenship",
+    "email": "jblanken@fgcu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "camp invite",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida International",
+    "conference": "C-USA",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Mat Dunn",
+    "email": "madunn@fiu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida Memorial",
+    "conference": "Sun Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Marc Lue Young",
+    "email": "marc.lueyoung@fmuniv.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida National",
+    "conference": "NAIA Independent",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Giovanni De La Rosa",
+    "email": "",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida Southern",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D2",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida State",
+    "conference": "ACC",
+    "state": "FL",
+    "tier": "1",
+    "coach": "Brian Pensky",
+    "email": "bpensky@fsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida Tech",
+    "conference": "Sunshine State Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Katy Freels",
+    "email": "kfreels@fit.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Florida",
+    "conference": "SEC",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Nick Zimmerman",
+    "email": "Nickz@gators.ufl.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Franklin Pierce",
+    "conference": "NE-10",
+    "state": "NH",
+    "tier": "5",
+    "coach": "Matt Johnson",
+    "email": "johnsonma@franklinpierce.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D2",
+    "lastContact": "2026-03-08",
+    "responseType": "personal",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Fresno State",
+    "conference": "Mountain West",
+    "state": "CA",
+    "tier": "4",
+    "coach": "Gabriel Bolton",
+    "email": "bolton@mail.fresnostate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Gannon",
+    "conference": "PSAC",
+    "state": "PA",
+    "tier": "5",
+    "coach": "Colin Petersen",
+    "email": "petersen001@gannon.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Georgetown",
+    "conference": "Big East",
+    "state": "DC",
+    "tier": "1",
+    "coach": "Dave Nolan",
+    "email": "Naomi.Meiburger@georgetown.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Georgia",
+    "conference": "SEC",
+    "state": "GA",
+    "tier": "4",
+    "coach": "Keidane McAlpine",
+    "email": "ugasoccer@sports.uga.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 5
+  },
+  {
+    "name": "Gonzaga",
+    "conference": "WCC",
+    "state": "WA",
+    "tier": "3",
+    "coach": "Katie Benz",
+    "email": "soccer@gonzaga.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Grand Valley State",
+    "conference": "GLIAC",
+    "state": "MI",
+    "tier": "5",
+    "coach": "Katelyn Longino",
+    "email": "longinok@gvsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Harvard",
+    "conference": "Ivy League",
+    "state": "MA",
+    "tier": "3",
+    "coach": "Chris Hamblin",
+    "email": "hamblin@fas.harvard.edu",
+    "interest": "high",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 4
+  },
+  {
+    "name": "Houston",
+    "conference": "Big 12",
+    "state": "TX",
+    "tier": "4",
+    "coach": "Ben Williams",
+    "email": "bjwill20@central.uh.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Indiana",
+    "conference": "Big Ten",
+    "state": "IN",
+    "tier": "3",
+    "coach": "Josh Rife",
+    "email": "wsoccer@iu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Iowa State",
+    "conference": "Big 12",
+    "state": "IA",
+    "tier": "4",
+    "coach": "Matt Fannon",
+    "email": "mfannon@iastate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Iowa",
+    "conference": "Big Ten",
+    "state": "IA",
+    "tier": "2",
+    "coach": "Dean Ward",
+    "email": "dean-ward@uiowa.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Jacksonville",
+    "conference": "ASUN",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Ryan Moon",
+    "email": "rmoon2@ju.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-09",
+    "responseType": "personal + camp",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Kansas State",
+    "conference": "Big 12",
+    "state": "KS",
+    "tier": "4",
+    "coach": "Colleen Corbin",
+    "email": "ccorbin@kstatesports.com",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Kansas",
+    "conference": "Big 12",
+    "state": "KS",
+    "tier": "4",
+    "coach": "Nate Lie",
+    "email": "lien@ku.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Keiser",
+    "conference": "Sun Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Alex Adams",
+    "email": "alex.adams@keiseruniversity.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Kentucky",
+    "conference": "SEC",
+    "state": "KY",
+    "tier": "4",
+    "coach": "Troy Fabiano",
+    "email": "ukwomenssoccer@uky.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "LSU",
+    "conference": "SEC",
+    "state": "LA",
+    "tier": "4",
+    "coach": "Sian Hudson",
+    "email": "shudson@lsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Lander",
+    "conference": "Peach Belt",
+    "state": "SC",
+    "tier": "5",
+    "coach": "Chris Ayer",
+    "email": "cayer@lander.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D2",
+    "lastContact": "2026-03-12",
+    "responseType": "personal + camp",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Lenoir-Rhyne",
+    "conference": "SAC",
+    "state": "NC",
+    "tier": "5",
+    "coach": "Justin Maullin",
+    "email": "justin.maullin@lr.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Louisville",
+    "conference": "ACC",
+    "state": "KY",
+    "tier": "3",
+    "coach": "Hunter Norton",
+    "email": "hunter@GoCards.com",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Loyola Marymount",
+    "conference": "WCC",
+    "state": "CA",
+    "tier": "3",
+    "coach": "Chris Chamides",
+    "email": "chris.chamides@lmu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Lynn",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "John Markey",
+    "email": "jmarkey@lynn.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Marquette",
+    "conference": "Big East",
+    "state": "WI",
+    "tier": "4",
+    "coach": "Chris Allen",
+    "email": "wsoccer@marquette.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Maryland",
+    "conference": "Big Ten",
+    "state": "MD",
+    "tier": "3",
+    "coach": "Michael Marchiano",
+    "email": "michael.marchiano@umd.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Maryville",
+    "conference": "GLVC",
+    "state": "MO",
+    "tier": "5",
+    "coach": "Lori Lawson",
+    "email": "llawson@maryville.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Memphis",
+    "conference": "AAC",
+    "state": "TN",
+    "tier": "4",
+    "coach": "Brooks Monaghan",
+    "email": "bmonaghn@memphis.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Miami (FL)",
+    "conference": "ACC",
+    "state": "FL",
+    "tier": "3",
+    "coach": "Ken Masuhr",
+    "email": "soccer@miami.edu",
+    "interest": "high",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-09",
+    "responseType": "camp invite",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Michigan State",
+    "conference": "Big Ten",
+    "state": "MI",
+    "tier": "2",
+    "coach": "Jeff Hosler",
+    "email": "hosler@ath.msu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Michigan",
+    "conference": "Big Ten",
+    "state": "MI",
+    "tier": "2",
+    "coach": "Dave DiIanni",
+    "email": "diianni@umich.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Minnesota State-Mankato",
+    "conference": "NSIC",
+    "state": "MN",
+    "tier": "5",
+    "coach": "Brian Bahl",
+    "email": "brian.bahl@mnsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Minnesota",
+    "conference": "Big Ten",
+    "state": "MN",
+    "tier": "3",
+    "coach": "Erin Chastain",
+    "email": "chastain@umn.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Mississippi State",
+    "conference": "SEC",
+    "state": "MS",
+    "tier": "4",
+    "coach": "Kevin O'Brien",
+    "email": "soccer@athletics.msstate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Missouri-St. Louis",
+    "conference": "GLVC",
+    "state": "MO",
+    "tier": "5",
+    "coach": "Stephen Cavallo",
+    "email": "scavallo@umsl.edu",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Missouri",
+    "conference": "SEC",
+    "state": "MO",
+    "tier": "4",
+    "coach": "Stefanie Golan",
+    "email": "sgolan@missouri.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "NC State",
+    "conference": "ACC",
+    "state": "NC",
+    "tier": "4",
+    "coach": "Gary Higgins",
+    "email": "grhiggin@ncsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "NYU",
+    "conference": "UAA",
+    "state": "NY",
+    "tier": "5",
+    "coach": "",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D3",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Nebraska",
+    "conference": "Big Ten",
+    "state": "NE",
+    "tier": "3",
+    "coach": "John Walker",
+    "email": "jwalker@unl.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "New College of Florida",
+    "conference": "NAIA Independent",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Serge Lipovetsky",
+    "email": "slipovetsky@ncf.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "New Mexico",
+    "conference": "Mountain West",
+    "state": "NM",
+    "tier": "4",
+    "coach": "Karley Nelson",
+    "email": "karleyn@unm.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "North Florida",
+    "conference": "ASUN",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Eric Faulconer",
+    "email": "eric.faulconer@unf.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "North Georgia",
+    "conference": "Peach Belt",
+    "state": "GA",
+    "tier": "5",
+    "coach": "Kayley Ralton",
+    "email": "kayley.ralton@ung.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 5
+  },
+  {
+    "name": "North Greenville",
+    "conference": "Conference Carolinas",
+    "state": "SC",
+    "tier": "5",
+    "coach": "Katie Crim",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D2",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "North Texas",
+    "conference": "AAC",
+    "state": "TX",
+    "tier": "4",
+    "coach": "John Hedlund",
+    "email": "John.Hedlund@unt.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Northwestern",
+    "conference": "Big Ten",
+    "state": "IL",
+    "tier": "3",
+    "coach": "Michael Moynihan",
+    "email": "wsoccer@northwestern.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Notre Dame",
+    "conference": "ACC",
+    "state": "IN",
+    "tier": "1",
+    "coach": "Nate Norman",
+    "email": "nnorman@nd.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Nova Southeastern",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Amy Vaughan",
+    "email": "avaughan@nova.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Ohio State",
+    "conference": "Big Ten",
+    "state": "OH",
+    "tier": "3",
+    "coach": "Lori Walker-Hock",
+    "email": "WomensSoccer@osu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Oklahoma State",
+    "conference": "Big 12",
+    "state": "OK",
+    "tier": "4",
+    "coach": "Colin Carmichael",
+    "email": "colin.carmichael@okstate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 2
+  },
+  {
+    "name": "Oklahoma",
+    "conference": "Big 12",
+    "state": "OK",
+    "tier": "3",
+    "coach": "Matt Mott",
+    "email": "mattmott@ou.edu",
+    "interest": "high",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 2
+  },
+  {
+    "name": "Ole Miss",
+    "conference": "SEC",
+    "state": "MS",
+    "tier": "4",
+    "coach": "Todd Shulenberger",
+    "email": "tpshulen@olemiss.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Oregon",
+    "conference": "Big Ten",
+    "state": "OR",
+    "tier": "3",
+    "coach": "Tracy Joyner",
+    "email": "tjoyner@uoregon.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Palm Beach Atlantic",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Stephanie Cradduck",
+    "email": "stephanie_cradduck@pba.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Penn State",
+    "conference": "Big Ten",
+    "state": "PA",
+    "tier": "2",
+    "coach": "Erica Dambach",
+    "email": "emw13@psu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Penn",
+    "conference": "Ivy League",
+    "state": "PA",
+    "tier": "4",
+    "coach": "Krissy Turner",
+    "email": "dria-wsoc.recruiting@dria.upenn.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-04",
+    "responseType": "personal + camp",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Pepperdine",
+    "conference": "WCC",
+    "state": "CA",
+    "tier": "3",
+    "coach": "Tim Ward",
+    "email": "Tim.Ward@pepperdine.edu",
+    "interest": "high",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Pittsburgh",
+    "conference": "ACC",
+    "state": "PA",
+    "tier": "3",
+    "coach": "Ben Waldrum",
+    "email": "bwaldrum@athletics.pitt.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Portland",
+    "conference": "WCC",
+    "state": "OR",
+    "tier": "2",
+    "coach": "Michelle French",
+    "email": "frenchm@up.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Princeton",
+    "conference": "Ivy League",
+    "state": "NJ",
+    "tier": "4",
+    "coach": "Sean Driscoll",
+    "email": "wsoccer@princeton.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Providence",
+    "conference": "Big East",
+    "state": "RI",
+    "tier": "4",
+    "coach": "Sam Lopes",
+    "email": "slopes1@providence.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Rollins",
+    "conference": "Sunshine State Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Alicia Schuck",
+    "email": "aschuck@rollins.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Rutgers",
+    "conference": "Big Ten",
+    "state": "NJ",
+    "tier": "3",
+    "coach": "Mike O'Neill",
+    "email": "moneill@scarletknights.com",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "SMU",
+    "conference": "ACC",
+    "state": "TX",
+    "tier": "4",
+    "coach": "Nicole Nelson",
+    "email": "smusoccer@smu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Saint Leo",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Tyson John",
+    "email": "tyson.john@saintleo.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Samford",
+    "conference": "SoCon",
+    "state": "AL",
+    "tier": "4",
+    "coach": "Todd Yelton",
+    "email": "atyelton@samford.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "San Diego",
+    "conference": "WCC",
+    "state": "CA",
+    "tier": "3",
+    "coach": "Greg LaPorte",
+    "email": "glaporte@sandiego.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "San Jose State",
+    "conference": "Mountain West",
+    "state": "CA",
+    "tier": "4",
+    "coach": "Sonia Curvelo",
+    "email": "sonia.curvelo@sjsu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Santa Clara",
+    "conference": "WCC",
+    "state": "CA",
+    "tier": "2",
+    "coach": "Jerry Smith",
+    "email": "jsmith@scu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Seton Hall",
+    "conference": "Big East",
+    "state": "NJ",
+    "tier": "4",
+    "coach": "Josh Osit",
+    "email": "joshua.osit@shu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Shepherd",
+    "conference": "PSAC",
+    "state": "WV",
+    "tier": "5",
+    "coach": "Bob Meals",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D2",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "South Carolina",
+    "conference": "SEC",
+    "state": "SC",
+    "tier": "2",
+    "coach": "Shelley Smith",
+    "email": "smithsa7@mailbox.sc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "South Florida",
+    "conference": "AAC",
+    "state": "FL",
+    "tier": "3",
+    "coach": "Chris Brown",
+    "email": "ashleymeade@usf.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 2
+  },
+  {
+    "name": "Southeastern",
+    "conference": "Sun Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Skelly Kellar",
+    "email": "",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "NAIA",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "St. Cloud State",
+    "conference": "NSIC",
+    "state": "MN",
+    "tier": "5",
+    "coach": "Maggie Sherman",
+    "email": "maggie.sherman@stcloudstate.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "St. John's",
+    "conference": "Big East",
+    "state": "NY",
+    "tier": "4",
+    "coach": "Ian Stone",
+    "email": "stonei@stjohns.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "St. Thomas (FL)",
+    "conference": "Sun Conference",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Michelle Smith",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "NAIA",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "St. Thomas",
+    "conference": "Summit League",
+    "state": "MN",
+    "tier": "4",
+    "coach": "Gretta Macdonald",
+    "email": "gretta.macdonald@stthomas.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Stanford",
+    "conference": "ACC",
+    "state": "CA",
+    "tier": "1",
+    "coach": "Paul Ratcliffe",
+    "email": "pratclif@stanford.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-09",
+    "responseType": "camp invite",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Stetson",
+    "conference": "ASUN",
+    "state": "FL",
+    "tier": "4",
+    "coach": "Jamie Souza",
+    "email": "jsouza1@stetson.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-05",
+    "responseType": "personal + camp",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Syracuse",
+    "conference": "ACC",
+    "state": "NY",
+    "tier": "3",
+    "coach": "Nicky Adams",
+    "email": "nmadams@syr.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "TCU",
+    "conference": "Big 12",
+    "state": "TX",
+    "tier": "2",
+    "coach": "Eric Bell",
+    "email": "tcusoccer@tcu.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-02-27",
+    "responseType": "personal + camp",
+    "hasCamp": true,
+    "campCount": 2
+  },
+  {
+    "name": "Tampa",
+    "conference": "Sunshine State",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Erin Switalski",
+    "email": "eswitalski@ut.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D2",
+    "lastContact": "2026-02-26",
+    "responseType": "camp invite",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Tennessee",
+    "conference": "SEC",
+    "state": "TN",
+    "tier": "1",
+    "coach": "Joe Kirt",
+    "email": "jkirt@utk.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Texas A&M",
+    "conference": "SEC",
+    "state": "TX",
+    "tier": "2",
+    "coach": "Bobby Shuttleworth",
+    "email": "soccer@athletics.tamu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Texas",
+    "conference": "SEC",
+    "state": "TX",
+    "tier": "4",
+    "coach": "Margueritte Bates",
+    "email": "margueritte.bates@athletics.utexas.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Thomas Jefferson",
+    "conference": "CACC",
+    "state": "PA",
+    "tier": "5",
+    "coach": "Michelle Jacquette",
+    "email": "michelle.jacquette@jefferson.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Tulsa",
+    "conference": "AAC",
+    "state": "OK",
+    "tier": "4",
+    "coach": "Jim Rhein",
+    "email": "jim-rhein@utulsa.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UAB",
+    "conference": "AAC",
+    "state": "AL",
+    "tier": "4",
+    "coach": "Lisa Mann",
+    "email": "mannl@uab.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UCF",
+    "conference": "Big 12",
+    "state": "FL",
+    "tier": "2",
+    "coach": "Tiffany Roberts Sahaydak",
+    "email": "trsahaydak@athletics.ucf.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UCLA",
+    "conference": "Big Ten",
+    "state": "CA",
+    "tier": "1",
+    "coach": "Gof Boyoko",
+    "email": "gboyoko@g.ucla.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UConn",
+    "conference": "Big East",
+    "state": "CT",
+    "tier": "4",
+    "coach": "Margaret Rodriguez",
+    "email": "margaret.rodriguez@uconn.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UNC Chapel Hill",
+    "conference": "ACC",
+    "state": "NC",
+    "tier": "1",
+    "coach": "Damon Nahas",
+    "email": "dnahas@email.unc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "UNLV",
+    "conference": "Mountain West",
+    "state": "NV",
+    "tier": "4",
+    "coach": "Kacey Bingham",
+    "email": "kacey.bingham@unlv.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "USC",
+    "conference": "Big Ten",
+    "state": "CA",
+    "tier": "3",
+    "coach": "Jane Alukonis",
+    "email": "socpros@usc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-27",
+    "responseType": "camp invite",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Utah",
+    "conference": "Big 12",
+    "state": "UT",
+    "tier": "3",
+    "coach": "Hideki Nakada",
+    "email": "h.nakada@utah.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-26",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Vanderbilt",
+    "conference": "SEC",
+    "state": "TN",
+    "tier": "4",
+    "coach": "Darren Ambrose",
+    "email": "vusoccer@vanderbilt.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Villanova",
+    "conference": "Big East",
+    "state": "PA",
+    "tier": "4",
+    "coach": "Samar Azem",
+    "email": "samar.azem@villanova.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Virginia Tech",
+    "conference": "ACC",
+    "state": "VA",
+    "tier": "3",
+    "coach": "Chugger Adair",
+    "email": "chugger@vt.edu",
+    "interest": "high",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-03-02",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Virginia",
+    "conference": "ACC",
+    "state": "VA",
+    "tier": "1",
+    "coach": "Steve Swanson",
+    "email": "ss4ub@virginia.edu",
+    "interest": "unknown",
+    "status": "responded",
+    "division": "D1",
+    "lastContact": "2026-03-07",
+    "responseType": "personal + camp",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Wake Forest",
+    "conference": "ACC",
+    "state": "NC",
+    "tier": "3",
+    "coach": "Tony da Luz",
+    "email": "daluz@wfu.edu",
+    "interest": "high",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-24",
+    "responseType": "",
+    "hasCamp": true,
+    "campCount": 1
+  },
+  {
+    "name": "Washburn",
+    "conference": "MIAA",
+    "state": "KS",
+    "tier": "5",
+    "coach": "Davy Phillips",
+    "email": "davy.phillips@washburn.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Washington",
+    "conference": "Big Ten",
+    "state": "WA",
+    "tier": "2",
+    "coach": "Nicole Van Dyke",
+    "email": "nvandyke@uw.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "West Chester",
+    "conference": "PSAC",
+    "state": "PA",
+    "tier": "5",
+    "coach": "Betty Ann Kempf Townsley",
+    "email": "ekempf@wcupa.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "West Florida",
+    "conference": "Gulf South",
+    "state": "FL",
+    "tier": "5",
+    "coach": "Joe Bartlinski",
+    "email": "jbartlinski@uwf.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "West Virginia",
+    "conference": "Big 12",
+    "state": "WV",
+    "tier": "2",
+    "coach": "Nikki Izzo-Brown",
+    "email": "Lisa.Stoia@mail.wvu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Western Washington",
+    "conference": "GNAC",
+    "state": "WA",
+    "tier": "5",
+    "coach": "Travis Connell",
+    "email": "travis.connell@wwu.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D2",
+    "lastContact": "2026-03-04",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Wichita State",
+    "conference": "AAC",
+    "state": "KS",
+    "tier": "4",
+    "coach": "N/A - No D1 program",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Wingate",
+    "conference": "SAC",
+    "state": "NC",
+    "tier": "5",
+    "coach": "Katie Mitchell",
+    "email": "",
+    "interest": "unknown",
+    "status": "not_contacted",
+    "division": "D2",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Wisconsin",
+    "conference": "Big Ten",
+    "state": "WI",
+    "tier": "2",
+    "coach": "Paula Wilkins",
+    "email": "PLW@athletics.wisc.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "2026-02-25",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Xavier",
+    "conference": "Big East",
+    "state": "OH",
+    "tier": "4",
+    "coach": "Katy Etelman",
+    "email": "etelmank@xavier.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  },
+  {
+    "name": "Yale",
+    "conference": "Ivy League",
+    "state": "CT",
+    "tier": "4",
+    "coach": "Sarah Martinez",
+    "email": "sarah.martinez@yale.edu",
+    "interest": "unknown",
+    "status": "emailed",
+    "division": "D1",
+    "lastContact": "",
+    "responseType": "",
+    "hasCamp": false,
+    "campCount": 0
+  }
+];
+const events = [
+  {
+    "date": "2026-03-12",
+    "school": "Lander",
+    "type": "Reply received",
+    "notes": "Coach Ayer replied personally. Looks forward to seeing Kendall play. Invited to Elite Summer ID Camp Aug 1, 2026. Register at casoccerschool.com. Shared cell: (615) 300-0023.",
+    "conference": "Peach Belt",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-09",
+    "school": "Jacksonville",
+    "type": "Coach response",
+    "notes": "Kevan Regnier (asst coach) replied. ID Camp invite for Apr 11. Small camps (~25 players), personal feedback. Registration: jaxwomenssoccer.com.",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-09",
+    "school": "Miami (FL)",
+    "type": "Reply received",
+    "notes": "Confirmed in database, keep sending schedules. Camp info: Usoccercamps.com. Fill out questionnaire at miamihurricanes.com.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-09",
+    "school": "Stanford",
+    "type": "Coach response",
+    "notes": "Amy Ratcliffe emailed Junior Elite Camp invite for Jul 18-19, 2026. Registration: stanfordwomenssoccercamps.com. Forwarded from lcampos222@att.net. Note: potential conflict with ECNL Nationals in Seattle (Jul 11-18).",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-08",
+    "school": "Franklin Pierce",
+    "type": "Coach response",
+    "notes": "Matt Johnson (HC / AD) replied. NCAA compliance note, asked to keep sending tournament/showcase updates. Shared recruiting questionnaire link.",
+    "conference": "NE-10",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-08",
+    "school": "Miami (FL)",
+    "type": "Come Watch sent",
+    "notes": "Mullins Park, Mar 14 vs FC Prime, 9:00 AM, Field 1.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-07",
+    "school": "Virginia",
+    "type": "Coach response",
+    "notes": "Ron Raab replied. NCAA compliance note, academic guidance (AP/Honors courses, PSAT/SAT), camp invite (Advanced Centers of Excellence), social media links.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-05",
+    "school": "Alabama",
+    "type": "Coach Response",
+    "notes": "Wes Hart replied. NCAA rules, pointed to Spring ID Camp Mar 14-15. Camps at rolltidesocceracademy.com. Winter camps sold out. Dates conflict with ECNL league games.",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-05",
+    "school": "Stetson",
+    "type": "Coach response",
+    "notes": "Jamie Souza replied. Personal invite to Spring ID Camp Apr 11, 9am-4:30pm at home field. Registration: souzasoccercamps.com. Staff feedback via email after camp.",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Ashland",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "G-MAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Azusa Pacific",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "PacWest",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Cal Poly Pomona",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "CCAA",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Catawba",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "SAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Colorado School of Mines",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "RMAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Colorado-Colorado Springs",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "RMAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Dallas Baptist",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Lone Star",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Franklin Pierce",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "NE-10",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Gannon",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "PSAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Grand Valley State",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "GLIAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Lander",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Peach Belt",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Lenoir-Rhyne",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "SAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Maryville",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "GLVC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Minnesota State-Mankato",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "NSIC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Missouri-St. Louis",
+    "type": "Email",
+    "notes": "Intro email BOUNCED. scavallo@umsl.edu rejected (address not found). Need correct email.",
+    "conference": "GLVC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Penn",
+    "type": "Coach Response",
+    "notes": "Coach Turner replied. Acknowledged interest, noted NCAA contact rules (June 15, 2029), invited Kendall to camps. Included cell number.",
+    "conference": "Ivy League",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "St. Cloud State",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "NSIC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Thomas Jefferson",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "CACC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Washburn",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "MIAA",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "West Chester",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "PSAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "West Florida",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Gulf South",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-04",
+    "school": "Western Washington",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "GNAC",
+    "division": "D2"
+  },
+  {
+    "date": "2026-03-02",
+    "school": "Penn",
+    "type": "Intro Email Sent",
+    "notes": "Initial outreach to Coach Turner",
+    "conference": "Ivy League",
+    "division": "D1"
+  },
+  {
+    "date": "2026-03-02",
+    "school": "Virginia Tech",
+    "type": "Email",
+    "notes": "Intro email resent to chugger@vt.edu.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "Alabama",
+    "type": "Intro Email Sent",
+    "notes": "Initial outreach to Wes Hart",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "Clemson",
+    "type": "Email",
+    "notes": "Intro email resent to eradwan@clemson.edu (correct truncated username, confirmed via Clemson staff directory). Delivered.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "Florida College",
+    "type": "Email",
+    "notes": "First attempt bounced (server connection failure, not bad address). Resent to cmackay@floridacollege.edu. Monitoring for bounce.",
+    "conference": "NAIA Independent",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "Stanford",
+    "type": "Email",
+    "notes": "Intro email resent to pratclif@stanford.edu (correct SUNet ID, confirmed via ExploreCourses). Delivered.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "TCU",
+    "type": "Response",
+    "notes": "TCU replied. Acknowledged Kendall, said they look forward to watching her play. Cited NCAA rule 13.4.1 (no recruiting materials until June 15 after sophomore year) but encouraged Kendall to keep sending updates. Invited to TCU Soccer ID Camps: Apr 18-19 and Jun 27-28. Registration open at Eric Bell Soccer Academy website. TCU was 2025 NCAA College Cup Finalist.",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-27",
+    "school": "USC",
+    "type": "Response",
+    "notes": "Assistant Coach Sugar Shinohara replied. NCAA rules prevent contact until June 15 of junior year. Invited Kendall to 2026 ID Camps: Mar 15, Jun 27, Jul 26 (9am-3pm). Register at socalsocceracademy.com. Contact: socpros@usc.edu / 480-717-8482.",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Arizona State",
+    "type": "Reply",
+    "notes": "NCAA compliance auto-response from Rodrigo Selingardi (rselinga@asu.edu) \u2014 ID camp info provided",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Barry",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Clemson",
+    "type": "Email",
+    "notes": "Intro email attempted \u2014 eradwanski@clemson.edu bounced (User unknown).",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Daytona State",
+    "type": "Reply sent",
+    "notes": "Kendall replied \u2014 thanked Coach Clark, acknowledged scholarship, shared March 14-15 league games in Coral Springs and Fort Myers, mentioned shooting improvement.",
+    "conference": "FCSAA / NJCAA Region 8",
+    "division": "NJCAA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Eckerd",
+    "type": "Email FAILED",
+    "notes": "lsheekey@eckerd.edu bounced 5.1.1 \u2014 resent to luke.sheekey@",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Eckerd",
+    "type": "Email FAILED",
+    "notes": "luke.sheekey@eckerd.edu also bounced 5.1.1 \u2014 both formats wrong",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Eckerd",
+    "type": "Email",
+    "notes": "Resent to sheekel@eckerd.edu \u2014 inferred from Eckerd staff email pattern (last6+first_initial)",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Embry-Riddle",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 email unverified (format-based)",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Emmanuel",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Conference Carolinas",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Florida College",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 email unverified (format-based)",
+    "conference": "NAIA Independent",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Florida Gulf Coast",
+    "type": "Email",
+    "notes": "Intro email sent to HC Jim Blankenship (jblanken@fgcu.edu)",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Florida Gulf Coast",
+    "type": "Reply",
+    "notes": "NCAA compliance response from Asst Coach Austin O'Connor (aoconnor@fgcu.edu), CC'd HC Blankenship \u2014 mentioned April 25 ID camp",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Florida National",
+    "type": "Email FAILED",
+    "notes": "gdelarosa@fnu.edu \u2014 5.4.1 Access Denied",
+    "conference": "NAIA Independent",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Florida National",
+    "type": "Email FAILED",
+    "notes": "delarosa@fnu.edu \u2014 also 5.4.1 Access Denied. Exchange server blocking all external email. Cannot reach this coach via email.",
+    "conference": "NAIA Independent",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Georgia",
+    "type": "Email",
+    "notes": "Intro email sent to ugasoccer@sports.uga.edu (delivered) and k.mcalpine@uga.edu (bounced \u2014 access denied).",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Gonzaga",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "WCC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Keiser",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 aadams@ access denied, resent to alex.adams@",
+    "conference": "Sun Conference",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Louisville",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Lynn",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Maryland",
+    "type": "Email",
+    "notes": "Intro email attempted \u2014 michael.marchiano@umd.edu bounced (does not exist).",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Minnesota",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Nebraska",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "New College of Florida",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "NAIA Independent",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Northwestern",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Nova Southeastern",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Ohio State",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Oregon",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Palm Beach Atlantic",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 email unverified (format-based)",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Pittsburgh",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Rutgers",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Saint Leo",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 tjohn@ access denied, resent to tyson.john@",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Samford",
+    "type": "Email",
+    "notes": "Intro email attempted \u2014 tyelton@samford.edu and todd.yelton@samford.edu both bounced \"address rejected.\" Email undelivered. Try samfordsports.com recruiting form or call 205-726-2011.",
+    "conference": "SoCon",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "San Diego",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "WCC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Southeastern",
+    "type": "Email FAILED",
+    "notes": "skellar@seu.edu bounced 5.1.1",
+    "conference": "Sun Conference",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Southeastern",
+    "type": "Email FAILED",
+    "notes": "skelly.kellar@seu.edu also bounced 5.1.1 \u2014 correct email unknown, manual lookup needed",
+    "conference": "Sun Conference",
+    "division": "NAIA"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Stanford",
+    "type": "Email",
+    "notes": "Intro email attempted \u2014 paul.ratcliffe@stanford.edu and pratcliffe@stanford.edu both bounced (User Unknown).",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Syracuse",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Tampa",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Tampa",
+    "type": "Reply received",
+    "notes": "Coach Switalski asked about upcoming events, invited to March 15 ID Camp (12 spots) and April 18-19 camp. Tracking as Class of 2028 (incorrect \u2014 Kendall is Class of 2031).",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Tampa",
+    "type": "Reply sent",
+    "notes": "Kendall replied \u2014 clarified she's 7th grade/Class of 2031 (taking HS classes caused confusion), mentioned March 14-15 league games in Coral Springs and Fort Myers, said she's looking into the March 15 camp, noted shooting and defending improvement.",
+    "conference": "Sunshine State",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Texas",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "UConn",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 margaret.rodriguez@uconn.edu (delivered).",
+    "conference": "Big East",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "USC",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Utah",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-26",
+    "school": "Virginia Tech",
+    "type": "Email",
+    "notes": "Intro email attempted \u2014 cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu all bounced.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Arizona State",
+    "type": "Email",
+    "notes": "Intro email sent to Graham.Winkworth@asu.edu",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Boston College",
+    "type": "Email",
+    "notes": "Intro email sent to wsoccer@bc.edu",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Daytona State",
+    "type": "Reply received",
+    "notes": "Coach Clark confirmed she has evaluated Kendall in training, games, and showcases. Mentioned conditional full scholarship (tuition, fees, books, meals, housing): \"Should Daytona State stay on your radar and your development continues on the same path, there will be a full scholarship available for you when the time comes.\" Asked to be kept updated on upcoming showcases and tournaments.",
+    "conference": "FCSAA / NJCAA Region 8",
+    "division": "NJCAA"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Georgetown",
+    "type": "Email FAILED",
+    "notes": "Dave.Nolan@georgetown.edu bounced \u2014 invalid recipient",
+    "conference": "Big East",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Georgetown",
+    "type": "Email",
+    "notes": "Resent to Naomi.Meiburger@georgetown.edu (assistant coach) \u2014 same intro template",
+    "conference": "Big East",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Harvard",
+    "type": "Email",
+    "notes": "Intro email sent to hamblin@fas.harvard.edu",
+    "conference": "Ivy League",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Indiana",
+    "type": "Email",
+    "notes": "Intro email sent to wsoccer@iu.edu",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Iowa",
+    "type": "Email",
+    "notes": "Intro email sent to dean-ward@uiowa.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Acknowledged his new role as HC (hired Feb 12, 2026).",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Miami (FL)",
+    "type": "Reply received",
+    "notes": "Auto-acknowledgment from soccer@miami.edu \u2014 added to database, NCAA rules limit further direct contact until June 2029. Recommended: fill out recruiting questionnaire at miamihurricanes.com. Monitoring inbox for future schedule updates.",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Oklahoma",
+    "type": "Email",
+    "notes": "Intro email sent to mattmott@ou.edu",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Pepperdine",
+    "type": "Email",
+    "notes": "Intro email sent to Tim.Ward@pepperdine.edu",
+    "conference": "WCC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Santa Clara",
+    "type": "Email",
+    "notes": "Intro email sent to jsmith@scu.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Included personal connection to Julie Doyle (SCU alum, Orlando Pride).",
+    "conference": "WCC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "South Carolina",
+    "type": "Email",
+    "notes": "Intro email sent to smithsa7@mailbox.sc.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade).",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Stetson",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to jsouza1@stetson.edu",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "TCU",
+    "type": "Email",
+    "notes": "Intro email sent to tcusoccer@tcu.edu (program shared email) \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade).",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Texas A&M",
+    "type": "Email",
+    "notes": "Intro email sent to soccer@athletics.tamu.edu (program shared email) \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Acknowledged Shuttleworth's new role as HC (hired Dec 2025).",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "UCF",
+    "type": "Email",
+    "notes": "Intro email sent to trsahaydak@athletics.ucf.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Noted personal connection: Kendall trains with coach's daughter at FKK, they know each other.",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Washington",
+    "type": "Email",
+    "notes": "Intro email sent to nvandyke@uw.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade).",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "West Virginia",
+    "type": "Email",
+    "notes": "Intro email sent to Lisa.Stoia@mail.wvu.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade). Sent to Lisa Stoia (Sr. Assoc. HC) \u2014 Izzo-Brown email not found.",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-25",
+    "school": "Wisconsin",
+    "type": "Email",
+    "notes": "Intro email sent to PLW@athletics.wisc.edu \u2014 standard intro template with upgraded academic language (4.667 weighted GPA, HS credits in 7th grade).",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Arkansas",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to cah013@uark.edu",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "BYU",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to jennifer_rockwood@byu.edu",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Baylor",
+    "type": "Intro email FAILED",
+    "notes": "Email to mlenard@baylor.edu did not go through \u2014 wrong format",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Baylor",
+    "type": "Intro email sent",
+    "notes": "Resent to michelle_lenard@baylor.edu",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Colorado",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to danny.sanchez@colorado.edu",
+    "conference": "Big 12",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Columbia",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "Ivy League",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Daytona State",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "FCSAA / NJCAA Region 8",
+    "division": "NJCAA"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Duke",
+    "type": "Intro email FAILED",
+    "notes": "Email to khall@duke.edu did not go through \u2014 silent rejection",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Duke",
+    "type": "Intro email sent",
+    "notes": "Resent to kieran.hall@duke.edu",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "East Carolina",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "AAC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Florida Atlantic",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "AAC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Florida Tech",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "Sunshine State Conference",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Florida",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "LSU",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Miami (FL)",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Michigan State",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to hosler@ath.msu.edu",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Michigan",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to diianni@umich.edu",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Missouri",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "North Florida",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "ASUN",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "North Georgia",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "Peach Belt",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Notre Dame",
+    "type": "Intro email FAILED",
+    "notes": "Email to mnorman@nd.edu did not go through \u2014 wrong initial",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Notre Dame",
+    "type": "Intro email sent",
+    "notes": "Resent to nnorman@nd.edu",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Penn State",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to emw13@psu.edu",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Portland",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to frenchm@up.edu",
+    "conference": "WCC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Rollins",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to aschuck@rollins.edu",
+    "conference": "Sunshine State Conference",
+    "division": "D2"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "South Florida",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template \u2014 sent to Ashley Meade (assistant coach)",
+    "conference": "AAC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "St. Thomas",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "Summit League",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Tennessee",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to jkirt@utk.edu and jmorga79@utk.edu",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "UCLA",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to gboyoko@g.ucla.edu",
+    "conference": "Big Ten",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Vanderbilt",
+    "type": "Email",
+    "notes": "Intro email sent from kendallsneary2031@gmail.com \u2014 FKK Camp hybrid template",
+    "conference": "SEC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Virginia",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to ss4ub@virginia.edu",
+    "conference": "ACC",
+    "division": "D1"
+  },
+  {
+    "date": "2026-02-24",
+    "school": "Wake Forest",
+    "type": "Intro email sent",
+    "notes": "Sent from kendallsneary2031@gmail.com to daluz@wfu.edu",
+    "conference": "ACC",
+    "division": "D1"
+  }
+];
+const tierStats = {"4": {"total": 56, "responded": 4}, "3": {"total": 28, "responded": 1}, "2": {"total": 16, "responded": 1}, "5": {"total": 48, "responded": 4}, "1": {"total": 10, "responded": 2}};
+const divStats = {"D1": {"total": 110, "responded": 8}, "D2": {"total": 38, "responded": 3}, "NAIA": {"total": 8, "responded": 0}, "NJCAA": {"total": 1, "responded": 1}, "D3": {"total": 1, "responded": 0}};
+const playerStats = {
+  "games": [
+    {
+      "opponent": "FC Prime",
+      "home": false,
+      "fkkScore": 1,
+      "oppScore": 3,
+      "result": "L",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 2,
+      "challenges": 8,
+      "shotsOnTarget": 1,
+      "goalConversion": 0,
+      "passCompletion": 45,
+      "successfulAction": 42,
+      "touches": 48,
+      "passes": 37,
+      "successPasses": 17,
+      "forwardPasses": 9,
+      "challengesWon": 3,
+      "dribblingDuels": 8,
+      "dribblingDuelsWon": 2,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 6,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "Sporting Jax",
+      "home": false,
+      "fkkScore": 1,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 6,
+      "challenges": 4,
+      "shotsOnTarget": 1,
+      "goalConversion": 0,
+      "passCompletion": 83,
+      "successfulAction": 65,
+      "touches": 40,
+      "passes": 31,
+      "successPasses": 26,
+      "forwardPasses": 5,
+      "challengesWon": 1,
+      "dribblingDuels": 9,
+      "dribblingDuelsWon": 7,
+      "crosses": 4,
+      "successfulCrosses": 3,
+      "interceptedPasses": 2,
+      "breakingLines": 2,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "West Florida Flames",
+      "home": true,
+      "fkkScore": 2,
+      "oppScore": 2,
+      "result": "D",
+      "ecnl": false,
+      "goals": 1,
+      "assists": 1,
+      "shots": 5,
+      "challenges": 5,
+      "shotsOnTarget": 3,
+      "goalConversion": 33,
+      "passCompletion": 66,
+      "successfulAction": 54,
+      "touches": 41,
+      "passes": 27,
+      "successPasses": 18,
+      "forwardPasses": 6,
+      "challengesWon": 1,
+      "dribblingDuels": 17,
+      "dribblingDuelsWon": 11,
+      "crosses": 3,
+      "successfulCrosses": 2,
+      "interceptedPasses": 5,
+      "breakingLines": 2,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Concorde Platinum",
+      "home": false,
+      "fkkScore": 1,
+      "oppScore": 1,
+      "result": "D",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "challenges": 13,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 57,
+      "successfulAction": 44,
+      "touches": 33,
+      "passes": 21,
+      "successPasses": 12,
+      "forwardPasses": 6,
+      "challengesWon": 3,
+      "dribblingDuels": 5,
+      "dribblingDuelsWon": 5,
+      "crosses": 1,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 5,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "GSA",
+      "home": false,
+      "fkkScore": 0,
+      "oppScore": 0,
+      "result": "D",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 3,
+      "challenges": 6,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 57,
+      "successfulAction": 53,
+      "touches": 50,
+      "passes": 40,
+      "successPasses": 23,
+      "forwardPasses": 7,
+      "challengesWon": 3,
+      "dribblingDuels": 8,
+      "dribblingDuelsWon": 5,
+      "crosses": 2,
+      "successfulCrosses": 0,
+      "interceptedPasses": 6,
+      "breakingLines": 6,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "CESA",
+      "home": true,
+      "fkkScore": 9,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 3,
+      "assists": 0,
+      "shots": 6,
+      "challenges": 8,
+      "shotsOnTarget": 5,
+      "goalConversion": 60,
+      "passCompletion": 62,
+      "successfulAction": 59,
+      "touches": 60,
+      "passes": 53,
+      "successPasses": 33,
+      "forwardPasses": 7,
+      "challengesWon": 4,
+      "dribblingDuels": 7,
+      "dribblingDuelsWon": 5,
+      "crosses": 1,
+      "successfulCrosses": 1,
+      "interceptedPasses": 15,
+      "breakingLines": 7,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "South Carolina United FC",
+      "home": true,
+      "fkkScore": 3,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 2,
+      "shots": 6,
+      "challenges": 20,
+      "shotsOnTarget": 6,
+      "goalConversion": 16,
+      "passCompletion": 58,
+      "successfulAction": 55,
+      "touches": 77,
+      "passes": 74,
+      "successPasses": 43,
+      "forwardPasses": 8,
+      "challengesWon": 11,
+      "dribblingDuels": 27,
+      "dribblingDuelsWon": 17,
+      "crosses": 4,
+      "successfulCrosses": 3,
+      "interceptedPasses": 23,
+      "breakingLines": 1,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "UFA",
+      "home": false,
+      "fkkScore": 5,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 5,
+      "shots": 4,
+      "challenges": 10,
+      "shotsOnTarget": 2,
+      "goalConversion": 0,
+      "passCompletion": 75,
+      "successfulAction": 68,
+      "touches": 62,
+      "passes": 56,
+      "successPasses": 42,
+      "forwardPasses": 40,
+      "challengesWon": 6,
+      "dribblingDuels": 8,
+      "dribblingDuelsWon": 7,
+      "crosses": 3,
+      "successfulCrosses": 2,
+      "interceptedPasses": 3,
+      "breakingLines": 17,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "Atlanta Fire United",
+      "home": false,
+      "fkkScore": 7,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 3,
+      "assists": 1,
+      "shots": 8,
+      "challenges": 8,
+      "shotsOnTarget": 3,
+      "goalConversion": 100,
+      "passCompletion": 74,
+      "successfulAction": 70,
+      "touches": 67,
+      "passes": 51,
+      "successPasses": 38,
+      "forwardPasses": 25,
+      "challengesWon": 6,
+      "dribblingDuels": 2,
+      "dribblingDuelsWon": 1,
+      "crosses": 3,
+      "successfulCrosses": 1,
+      "interceptedPasses": 0,
+      "breakingLines": 2,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Concorde Fire Premier",
+      "home": true,
+      "fkkScore": 7,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 6,
+      "challenges": 25,
+      "shotsOnTarget": 2,
+      "goalConversion": 0,
+      "passCompletion": 70,
+      "successfulAction": 69,
+      "touches": 52,
+      "passes": 51,
+      "successPasses": 36,
+      "forwardPasses": 6,
+      "challengesWon": 21,
+      "dribblingDuels": 2,
+      "dribblingDuelsWon": 1,
+      "crosses": 2,
+      "successfulCrosses": 1,
+      "interceptedPasses": 13,
+      "breakingLines": 4,
+      "aerialChallenges": 3,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Alabama FC",
+      "home": true,
+      "fkkScore": 4,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1,
+      "challenges": 22,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 51,
+      "successfulAction": 48,
+      "touches": 50,
+      "passes": 47,
+      "successPasses": 24,
+      "forwardPasses": 2,
+      "challengesWon": 10,
+      "dribblingDuels": 3,
+      "dribblingDuelsWon": 1,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 17,
+      "breakingLines": 2,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Orlando City- Seminole",
+      "home": true,
+      "fkkScore": 7,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 2,
+      "assists": 0,
+      "shots": 3,
+      "challenges": 5,
+      "shotsOnTarget": 2,
+      "goalConversion": 100,
+      "passCompletion": 62,
+      "successfulAction": 59,
+      "touches": 59,
+      "passes": 56,
+      "successPasses": 35,
+      "forwardPasses": 14,
+      "challengesWon": 1,
+      "dribblingDuels": 4,
+      "dribblingDuelsWon": 4,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 10,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Tampa Bay United",
+      "home": false,
+      "fkkScore": 3,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "challenges": 3,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 100,
+      "successfulAction": 80,
+      "touches": 2,
+      "passes": 2,
+      "successPasses": 2,
+      "forwardPasses": 2,
+      "challengesWon": 2,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 1,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Florida Premier FC",
+      "home": true,
+      "fkkScore": 2,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 1,
+      "shots": 4,
+      "challenges": 16,
+      "shotsOnTarget": 4,
+      "goalConversion": 25,
+      "passCompletion": 52,
+      "successfulAction": 51,
+      "touches": 65,
+      "passes": 61,
+      "successPasses": 32,
+      "forwardPasses": 16,
+      "challengesWon": 9,
+      "dribblingDuels": 6,
+      "dribblingDuelsWon": 6,
+      "crosses": 1,
+      "successfulCrosses": 0,
+      "interceptedPasses": 1,
+      "breakingLines": 8,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Orlando City- Seminole",
+      "home": false,
+      "fkkScore": 8,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 1,
+      "shots": 6,
+      "challenges": 5,
+      "shotsOnTarget": 1,
+      "goalConversion": 100,
+      "passCompletion": 71,
+      "successfulAction": 66,
+      "touches": 63,
+      "passes": 57,
+      "successPasses": 41,
+      "forwardPasses": 21,
+      "challengesWon": 3,
+      "dribblingDuels": 21,
+      "dribblingDuelsWon": 20,
+      "crosses": 3,
+      "successfulCrosses": 1,
+      "interceptedPasses": 1,
+      "breakingLines": 5,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Tampa Bay United",
+      "home": true,
+      "fkkScore": 4,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 1,
+      "shots": 6,
+      "challenges": 2,
+      "shotsOnTarget": 4,
+      "goalConversion": 25,
+      "passCompletion": 72,
+      "successfulAction": 66,
+      "touches": 54,
+      "passes": 48,
+      "successPasses": 35,
+      "forwardPasses": 14,
+      "challengesWon": 1,
+      "dribblingDuels": 6,
+      "dribblingDuelsWon": 6,
+      "crosses": 6,
+      "successfulCrosses": 5,
+      "interceptedPasses": 0,
+      "breakingLines": 6,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Space Coast United",
+      "home": true,
+      "fkkScore": 10,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": false,
+      "goals": 3,
+      "assists": 1,
+      "shots": 8,
+      "challenges": 0,
+      "shotsOnTarget": 4,
+      "goalConversion": 75,
+      "passCompletion": 70,
+      "successfulAction": 62,
+      "touches": 35,
+      "passes": 27,
+      "successPasses": 19,
+      "forwardPasses": 13,
+      "challengesWon": 0,
+      "dribblingDuels": 5,
+      "dribblingDuelsWon": 5,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 7,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "FC America",
+      "home": true,
+      "fkkScore": 8,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 2,
+      "shots": 3,
+      "challenges": 7,
+      "shotsOnTarget": 1,
+      "goalConversion": 0,
+      "passCompletion": 80,
+      "successfulAction": 70,
+      "touches": 44,
+      "passes": 41,
+      "successPasses": 33,
+      "forwardPasses": 22,
+      "challengesWon": 3,
+      "dribblingDuels": 1,
+      "dribblingDuelsWon": 1,
+      "crosses": 1,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 15,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Space Coast United",
+      "home": false,
+      "fkkScore": 12,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 2,
+      "shots": 4,
+      "challenges": 2,
+      "shotsOnTarget": 1,
+      "goalConversion": 0,
+      "passCompletion": 71,
+      "successfulAction": 64,
+      "touches": 32,
+      "passes": 28,
+      "successPasses": 20,
+      "forwardPasses": 6,
+      "challengesWon": 2,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 5,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Florida Elite Soccer Academy",
+      "home": false,
+      "fkkScore": 4,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 2,
+      "assists": 1,
+      "shots": 5,
+      "challenges": 1,
+      "shotsOnTarget": 4,
+      "goalConversion": 50,
+      "passCompletion": 50,
+      "successfulAction": 50,
+      "touches": 47,
+      "passes": 44,
+      "successPasses": 22,
+      "forwardPasses": 11,
+      "challengesWon": 1,
+      "dribblingDuels": 7,
+      "dribblingDuelsWon": 7,
+      "crosses": 3,
+      "successfulCrosses": 1,
+      "interceptedPasses": 0,
+      "breakingLines": 10,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "Team Boca",
+      "home": true,
+      "fkkScore": 2,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "challenges": 1,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 83,
+      "successfulAction": 85,
+      "touches": 6,
+      "passes": 6,
+      "successPasses": 5,
+      "forwardPasses": 5,
+      "challengesWon": 1,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 1,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "NASA Tophat",
+      "home": true,
+      "fkkScore": 0,
+      "oppScore": 1,
+      "result": "L",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 0,
+      "shots": 4,
+      "challenges": 0,
+      "shotsOnTarget": 1,
+      "goalConversion": 0,
+      "passCompletion": 70,
+      "successfulAction": 60,
+      "touches": 28,
+      "passes": 24,
+      "successPasses": 17,
+      "forwardPasses": 9,
+      "challengesWon": 0,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 8,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "Florida Hawks FC",
+      "home": true,
+      "fkkScore": 6,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": false,
+      "goals": 1,
+      "assists": 2,
+      "shots": 9,
+      "challenges": 1,
+      "shotsOnTarget": 5,
+      "goalConversion": 20,
+      "passCompletion": 75,
+      "successfulAction": 65,
+      "touches": 65,
+      "passes": 56,
+      "successPasses": 42,
+      "forwardPasses": 20,
+      "challengesWon": 0,
+      "dribblingDuels": 4,
+      "dribblingDuelsWon": 4,
+      "crosses": 3,
+      "successfulCrosses": 1,
+      "interceptedPasses": 0,
+      "breakingLines": 12,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "NASA Tophat",
+      "home": true,
+      "fkkScore": 3,
+      "oppScore": 2,
+      "result": "W",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "challenges": 4,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 58,
+      "successfulAction": 55,
+      "touches": 34,
+      "passes": 34,
+      "successPasses": 20,
+      "forwardPasses": 5,
+      "challengesWon": 1,
+      "dribblingDuels": 4,
+      "dribblingDuelsWon": 2,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 1,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "West Florida Flames",
+      "home": false,
+      "fkkScore": 3,
+      "oppScore": 2,
+      "result": "W",
+      "ecnl": false,
+      "goals": 1,
+      "assists": 1,
+      "shots": 3,
+      "challenges": 20,
+      "shotsOnTarget": 3,
+      "goalConversion": 33,
+      "passCompletion": 63,
+      "successfulAction": 54,
+      "touches": 75,
+      "passes": 72,
+      "successPasses": 46,
+      "forwardPasses": 24,
+      "challengesWon": 5,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 4,
+      "successfulCrosses": 2,
+      "interceptedPasses": 0,
+      "breakingLines": 17,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Florida Premier FC",
+      "home": false,
+      "fkkScore": 3,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 0,
+      "shots": 1,
+      "challenges": 2,
+      "shotsOnTarget": 1,
+      "goalConversion": 100,
+      "passCompletion": 62,
+      "successfulAction": 62,
+      "touches": 49,
+      "passes": 48,
+      "successPasses": 30,
+      "forwardPasses": 15,
+      "challengesWon": 1,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 1,
+      "breakingLines": 11,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Jacksonville FC",
+      "home": false,
+      "fkkScore": 2,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "challenges": 0,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 35,
+      "successfulAction": 35,
+      "touches": 17,
+      "passes": 14,
+      "successPasses": 5,
+      "forwardPasses": 1,
+      "challengesWon": 0,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 0,
+      "successfulCrosses": 0,
+      "interceptedPasses": 1,
+      "breakingLines": 0,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Florida Elite Soccer Academy",
+      "home": true,
+      "fkkScore": 5,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 2,
+      "shots": 4,
+      "challenges": 9,
+      "shotsOnTarget": 3,
+      "goalConversion": 33,
+      "passCompletion": 75,
+      "successfulAction": 70,
+      "touches": 73,
+      "passes": 69,
+      "successPasses": 52,
+      "forwardPasses": 18,
+      "challengesWon": 5,
+      "dribblingDuels": 12,
+      "dribblingDuelsWon": 11,
+      "crosses": 1,
+      "successfulCrosses": 1,
+      "interceptedPasses": 1,
+      "breakingLines": 13,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Jacksonville FC",
+      "home": true,
+      "fkkScore": 7,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": true,
+      "goals": 1,
+      "assists": 2,
+      "shots": 7,
+      "challenges": 5,
+      "shotsOnTarget": 2,
+      "goalConversion": 50,
+      "passCompletion": 65,
+      "successfulAction": 62,
+      "touches": 55,
+      "passes": 47,
+      "successPasses": 31,
+      "forwardPasses": 13,
+      "challengesWon": 5,
+      "dribblingDuels": 11,
+      "dribblingDuelsWon": 10,
+      "crosses": 1,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 13,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Brevard SA",
+      "home": true,
+      "fkkScore": 4,
+      "oppScore": 1,
+      "result": "W",
+      "ecnl": false,
+      "goals": 1,
+      "assists": 1,
+      "shots": 4,
+      "challenges": 6,
+      "shotsOnTarget": 2,
+      "goalConversion": 50,
+      "passCompletion": 52,
+      "successfulAction": 45,
+      "touches": 26,
+      "passes": 21,
+      "successPasses": 11,
+      "forwardPasses": 3,
+      "challengesWon": 2,
+      "dribblingDuels": 3,
+      "dribblingDuelsWon": 2,
+      "crosses": 1,
+      "successfulCrosses": 1,
+      "interceptedPasses": 0,
+      "breakingLines": 1,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    },
+    {
+      "opponent": "Brevard SA",
+      "home": true,
+      "fkkScore": 4,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": false,
+      "goals": 0,
+      "assists": 1,
+      "shots": 7,
+      "challenges": 4,
+      "shotsOnTarget": 0,
+      "goalConversion": 0,
+      "passCompletion": 62,
+      "successfulAction": 54,
+      "touches": 66,
+      "passes": 61,
+      "successPasses": 38,
+      "forwardPasses": 17,
+      "challengesWon": 1,
+      "dribblingDuels": 4,
+      "dribblingDuelsWon": 4,
+      "crosses": 1,
+      "successfulCrosses": 0,
+      "interceptedPasses": 0,
+      "breakingLines": 14,
+      "aerialChallenges": 1,
+      "successfulAerialDuels": 1
+    },
+    {
+      "opponent": "South Orlando",
+      "home": true,
+      "fkkScore": 6,
+      "oppScore": 0,
+      "result": "W",
+      "ecnl": false,
+      "goals": 1,
+      "assists": 1,
+      "shots": 2,
+      "challenges": 3,
+      "shotsOnTarget": 2,
+      "goalConversion": 50,
+      "passCompletion": 84,
+      "successfulAction": 76,
+      "touches": 40,
+      "passes": 38,
+      "successPasses": 32,
+      "forwardPasses": 11,
+      "challengesWon": 0,
+      "dribblingDuels": 0,
+      "dribblingDuelsWon": 0,
+      "crosses": 3,
+      "successfulCrosses": 0,
+      "interceptedPasses": 1,
+      "breakingLines": 2,
+      "aerialChallenges": 0,
+      "successfulAerialDuels": 0
+    }
+  ],
+  "totals": {
+    "goals": 25,
+    "assists": 28,
+    "shots": 127,
+    "shotsOnTarget": 63,
+    "touches": 1515,
+    "passes": 1342,
+    "successPasses": 880,
+    "forwardPasses": 381,
+    "challenges": 225,
+    "challengesWon": 112,
+    "dribblingDuels": 184,
+    "dribblingDuelsWon": 144,
+    "crosses": 51,
+    "successfulCrosses": 25,
+    "interceptedPasses": 90,
+    "breakingLines": 214
+  },
+  "avgPassCompletion": 65.9,
+  "avgSuccessfulAction": 59.9,
+  "record": {
+    "wins": 27,
+    "losses": 2,
+    "draws": 3
+  },
+  "gamesPlayed": 32
+};
+
+// ——— SCHOOLS TAB ———
+let currentFilter = 'all';
+let currentSort = { key: 'name', dir: 'asc' };
+let searchTerm = '';
+let conferenceFilter = '';
+let tierFilter = '';
+let divisionFilter = '';
+
+const conferences = [...new Set(schools.map(s => s.conference))].sort();
+const confSelect = document.getElementById('conferenceFilter');
+conferences.forEach(c => {
+  const opt = document.createElement('option');
+  opt.value = c; opt.textContent = c;
+  confSelect.appendChild(opt);
+});
+
+function updateStats() {
+  document.getElementById('totalCount').textContent = schools.length;
+  document.getElementById('emailedCount').textContent = schools.filter(s => s.status === 'emailed').length;
+  document.getElementById('respondedCount').textContent = schools.filter(s => s.status === 'responded').length;
+  document.getElementById('notContactedCount').textContent = schools.filter(s => s.status === 'not_contacted').length;
+}
+
+function daysSince(dateStr) {
+  if (!dateStr) return 999;
+  const d = new Date(dateStr);
+  const now = new Date();
+  return Math.floor((now - d) / 86400000);
+}
+
+function getFiltered() {
+  return schools.filter(s => {
+    if (currentFilter !== 'all' && s.status !== currentFilter) return false;
+    if (conferenceFilter && s.conference !== conferenceFilter) return false;
+    if (tierFilter && s.tier !== tierFilter) return false;
+    if (divisionFilter && s.division !== divisionFilter) return false;
+    if (searchTerm) {
+      const t = searchTerm.toLowerCase();
+      return s.name.toLowerCase().includes(t) ||
+             s.coach.toLowerCase().includes(t) ||
+             s.conference.toLowerCase().includes(t) ||
+             s.state.toLowerCase().includes(t) ||
+             s.email.toLowerCase().includes(t);
+    }
+    return true;
+  }).sort((a, b) => {
+    let av = a[currentSort.key];
+    let bv = b[currentSort.key];
+    if (av === undefined || av === null) av = '';
+    if (bv === undefined || bv === null) bv = '';
+    if (currentSort.key === 'tier' || currentSort.key === 'campCount') {
+      av = parseInt(av) || 99; bv = parseInt(bv) || 99;
+    } else if (currentSort.key === 'hasCamp') {
+      av = a.hasCamp ? 0 : 1; bv = b.hasCamp ? 0 : 1;
+    } else {
+      av = String(av).toLowerCase(); bv = String(bv).toLowerCase();
+    }
+    if (av < bv) return currentSort.dir === 'asc' ? -1 : 1;
+    if (av > bv) return currentSort.dir === 'asc' ? 1 : -1;
+    return 0;
+  });
+}
+
+function respBadge(type) {
+  if (!type) return '';
+  const map = {
+    'personal': '<span class="resp-badge resp-personal">Personal</span>',
+    'auto': '<span class="resp-badge resp-auto">Auto</span>',
+    'camp invite': '<span class="resp-badge resp-camp">Camp Invite</span>',
+    'personal + camp': '<span class="resp-badge resp-personal-camp">Personal + Camp</span>',
+  };
+  return map[type] || '';
+}
+
+function render() {
+  const filtered = getFiltered();
+  const tbody = document.getElementById('tableBody');
+  const empty = document.getElementById('emptyState');
+  if (filtered.length === 0) {
+    tbody.innerHTML = '';
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+  tbody.innerHTML = filtered.map(s => {
+    const days = daysSince(s.lastContact);
+    const dateClass = days > 21 ? 'date-cell date-old' : 'date-cell';
+    const campHtml = s.hasCamp
+      ? `<span class="camp-badge">&#9733; ${s.campCount}</span>`
+      : '<span style="color:#484f58">--</span>';
+    return `<tr>
+      <td class="school-name">${s.name}</td>
+      <td><span class="div-badge div-${s.division}">${s.division}</span></td>
+      <td>${s.conference}</td>
+      <td>${s.state}</td>
+      <td><span class="tier-badge tier-${s.tier}">${s.tier}</span></td>
+      <td>${s.coach || '<span style="color:#484f58">--</span>'}</td>
+      <td><span class="interest-${s.interest}">${s.interest}</span></td>
+      <td><span class="badge badge-${s.status}">${s.status.replace('_', ' ')}</span></td>
+      <td>${respBadge(s.responseType)}</td>
+      <td>${campHtml}</td>
+      <td class="${dateClass}">${s.lastContact || '--'}</td>
+    </tr>`;
+  }).join('');
+}
+
+document.getElementById('searchBox').addEventListener('input', e => { searchTerm = e.target.value; render(); });
+document.getElementById('conferenceFilter').addEventListener('change', e => { conferenceFilter = e.target.value; render(); });
+document.getElementById('tierFilter').addEventListener('change', e => { tierFilter = e.target.value; render(); });
+document.getElementById('divisionFilter').addEventListener('change', e => { divisionFilter = e.target.value; render(); });
+
+document.querySelectorAll('.stat-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const filter = card.dataset.filter;
+    currentFilter = currentFilter === filter ? 'all' : filter;
+    document.querySelectorAll('.stat-card').forEach(c => c.classList.remove('active'));
+    if (currentFilter !== 'all') card.classList.add('active');
+    render();
+  });
+});
+
+document.querySelectorAll('thead th[data-sort]').forEach(th => {
+  th.addEventListener('click', () => {
+    const key = th.dataset.sort;
+    if (currentSort.key === key) {
+      currentSort.dir = currentSort.dir === 'asc' ? 'desc' : 'asc';
+    } else {
+      currentSort = { key, dir: 'asc' };
+    }
+    document.querySelectorAll('thead th').forEach(t => t.classList.remove('sorted'));
+    th.classList.add('sorted');
+    th.querySelector('.sort-arrow').innerHTML = currentSort.dir === 'asc' ? '&#9650;' : '&#9660;';
+    render();
+  });
+});
+
+// ——— TIMELINE TAB ———
+function renderTimeline() {
+  const container = document.getElementById('timelineContainer');
+  const grouped = {};
+  events.forEach(e => {
+    if (!e.date) return;
+    if (!grouped[e.date]) grouped[e.date] = [];
+    grouped[e.date].push(e);
+  });
+  const dates = Object.keys(grouped).sort().reverse();
+  container.innerHTML = dates.map(date => {
+    const evts = grouped[date];
+    return `<div class="timeline-date-group">
+      <div class="timeline-date">${date}</div>
+      ${evts.map(e => {
+        const typeClass = e.type.toLowerCase().includes('reply') || e.type.toLowerCase().includes('response') ? 'received' : 'sent';
+        return `<div class="timeline-event">
+          <div class="timeline-school">${e.school}</div>
+          <div class="timeline-type ${typeClass}">${e.type}</div>
+          <div class="timeline-notes">${e.notes}</div>
+        </div>`;
+      }).join('')}
+    </div>`;
+  }).join('');
+}
+
+// ——— STATS TAB ———
+function renderRateBar(container, label, responded, total) {
+  const pct = total > 0 ? Math.round((responded / total) * 100) : 0;
+  return `<div class="rate-bar-container">
+    <div class="rate-bar-label">
+      <span>${label}</span>
+      <span>${responded}/${total} (${pct}%)</span>
+    </div>
+    <div class="rate-bar">
+      <div class="rate-bar-fill green" style="width:${pct}%"></div>
+    </div>
+  </div>`;
+}
+
+function renderStats() {
+  // Tier rates
+  const tierContainer = document.getElementById('tierRates');
+  const tierOrder = ['1','2','3','4','5'];
+  tierContainer.innerHTML = tierOrder.map(t => {
+    const s = tierStats[t] || {total:0, responded:0};
+    return renderRateBar(tierContainer, `Tier ${t}`, s.responded, s.total);
+  }).join('');
+
+  // Division rates
+  const divContainer = document.getElementById('divRates');
+  const divOrder = ['D1','D2','D3','NAIA','NJCAA'];
+  divContainer.innerHTML = divOrder.map(d => {
+    const s = divStats[d] || {total:0, responded:0};
+    return renderRateBar(divContainer, d, s.responded, s.total);
+  }).join('');
+
+  // Conference rates
+  const confContainer = document.getElementById('confRates');
+  const confStats = {};
+  schools.forEach(s => {
+    if (!confStats[s.conference]) confStats[s.conference] = {total:0, responded:0};
+    confStats[s.conference].total++;
+    if (s.status === 'responded') confStats[s.conference].responded++;
+  });
+  const confSorted = Object.entries(confStats)
+    .sort((a,b) => {
+      const pctA = a[1].total > 0 ? a[1].responded / a[1].total : 0;
+      const pctB = b[1].total > 0 ? b[1].responded / b[1].total : 0;
+      return pctB - pctA;
+    });
+  confContainer.innerHTML = confSorted.map(([conf, s]) =>
+    renderRateBar(confContainer, conf, s.responded, s.total)
+  ).join('');
+}
+
+// ——— PLAYER STATS TAB ———
+
+// Filter state
+let psFilterResult = 'all';  // 'all', 'W', 'L', 'D'
+let psFilterVenue = 'all';   // 'all', 'home', 'away'
+let psFilterOpponents = [];  // empty = all
+let psFilterEcnl = 'all';   // 'all', 'ecnl', 'non-ecnl'
+
+function getFilteredGames() {
+  if (!playerStats) return [];
+  return playerStats.games.filter(g => {
+    if (psFilterResult !== 'all' && g.result !== psFilterResult) return false;
+    if (psFilterVenue === 'home' && !g.home) return false;
+    if (psFilterVenue === 'away' && g.home) return false;
+    if (psFilterEcnl === 'ecnl' && !g.ecnl) return false;
+    if (psFilterEcnl === 'non-ecnl' && g.ecnl) return false;
+    if (psFilterOpponents.length > 0 && !psFilterOpponents.includes(g.opponent)) return false;
+    return true;
+  });
+}
+
+function computeStatsFromGames(games) {
+  const n = games.length;
+  if (n === 0) return null;
+  const sumFields = [
+    'goals','assists','shots','shotsOnTarget','touches','passes',
+    'successPasses','forwardPasses','challenges','challengesWon',
+    'dribblingDuels','dribblingDuelsWon','crosses','successfulCrosses',
+    'interceptedPasses','breakingLines',
+  ];
+  const totals = {};
+  sumFields.forEach(f => { totals[f] = games.reduce((s, g) => s + g[f], 0); });
+  return {
+    games,
+    totals,
+    avgPassCompletion: Math.round(games.reduce((s, g) => s + g.passCompletion, 0) / n * 10) / 10,
+    avgSuccessfulAction: Math.round(games.reduce((s, g) => s + g.successfulAction, 0) / n * 10) / 10,
+    record: {
+      wins: games.filter(g => g.result === 'W').length,
+      losses: games.filter(g => g.result === 'L').length,
+      draws: games.filter(g => g.result === 'D').length,
+    },
+    gamesPlayed: n,
+  };
+}
+
+function renderPsFilters() {
+  const fc = document.getElementById('psFilters');
+  if (!playerStats) { fc.innerHTML = ''; return; }
+  const allGames = playerStats.games;
+  const ecnlOpps = [...new Set(allGames.filter(g => g.ecnl).map(g => g.opponent))].sort();
+  const nonEcnlOpps = [...new Set(allGames.filter(g => !g.ecnl).map(g => g.opponent))].sort();
+  const filtered = getFilteredGames();
+  const ecnlCount = allGames.filter(g => g.ecnl).length;
+  const isFiltered = psFilterResult !== 'all' || psFilterVenue !== 'all' || psFilterEcnl !== 'all' || psFilterOpponents.length > 0;
+
+  fc.innerHTML = `<div class="ps-filters">
+    <div class="ps-filter-group">
+      <span class="ps-filter-label">Result</span>
+      <button class="ps-toggle ${psFilterResult==='all'?'active':''}" data-result="all">All</button>
+      <button class="ps-toggle ps-toggle-W ${psFilterResult==='W'?'active':''}" data-result="W">W</button>
+      <button class="ps-toggle ps-toggle-L ${psFilterResult==='L'?'active':''}" data-result="L">L</button>
+      <button class="ps-toggle ps-toggle-D ${psFilterResult==='D'?'active':''}" data-result="D">D</button>
+    </div>
+    <div class="ps-filter-group">
+      <span class="ps-filter-label">Venue</span>
+      <button class="ps-toggle ${psFilterVenue==='all'?'active':''}" data-venue="all">All</button>
+      <button class="ps-toggle ${psFilterVenue==='home'?'active':''}" data-venue="home">Home</button>
+      <button class="ps-toggle ${psFilterVenue==='away'?'active':''}" data-venue="away">Away</button>
+    </div>
+    <div class="ps-filter-group">
+      <span class="ps-filter-label">Competition</span>
+      <button class="ps-toggle ${psFilterEcnl==='all'?'active':''}" data-ecnl="all">All</button>
+      <button class="ps-toggle ${psFilterEcnl==='ecnl'?'active':''}" data-ecnl="ecnl" style="${psFilterEcnl==='ecnl'?'border-color:#e3b341;color:#e3b341;background:rgba(227,179,65,0.1)':''}">ECNL</button>
+      <button class="ps-toggle ${psFilterEcnl==='non-ecnl'?'active':''}" data-ecnl="non-ecnl">Non-ECNL</button>
+    </div>
+    <div class="ps-filter-group">
+      <span class="ps-filter-label">Opponent</span>
+      <select class="ps-opp-select" id="psOppSelect" multiple size="1">
+        <optgroup label="ECNL Southeast (${ecnlCount} games)">
+          ${ecnlOpps.map(o => `<option value="${o}" ${psFilterOpponents.includes(o)?'selected':''}>${o}</option>`).join('')}
+        </optgroup>
+        <optgroup label="Other Competition">
+          ${nonEcnlOpps.map(o => `<option value="${o}" ${psFilterOpponents.includes(o)?'selected':''}>${o}</option>`).join('')}
+        </optgroup>
+      </select>
+    </div>
+    ${isFiltered ? `<button class="ps-reset-btn" id="psResetBtn">Reset</button>` : ''}
+    <div class="ps-filter-count">Showing <strong>${filtered.length}</strong> of ${allGames.length} games</div>
+  </div>`;
+
+  // Event listeners
+  fc.querySelectorAll('[data-result]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      psFilterResult = btn.dataset.result;
+      renderPsFilters();
+      renderPlayerStats();
+    });
+  });
+  fc.querySelectorAll('[data-venue]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      psFilterVenue = btn.dataset.venue;
+      renderPsFilters();
+      renderPlayerStats();
+    });
+  });
+  fc.querySelectorAll('[data-ecnl]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      psFilterEcnl = btn.dataset.ecnl;
+      // Clear opponent selection when switching competition filter
+      psFilterOpponents = [];
+      renderPsFilters();
+      renderPlayerStats();
+    });
+  });
+  const oppSel = document.getElementById('psOppSelect');
+  if (oppSel) {
+    oppSel.addEventListener('change', () => {
+      psFilterOpponents = [...oppSel.selectedOptions].map(o => o.value);
+      renderPsFilters();
+      renderPlayerStats();
+    });
+  }
+  const resetBtn = document.getElementById('psResetBtn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      psFilterResult = 'all';
+      psFilterVenue = 'all';
+      psFilterEcnl = 'all';
+      psFilterOpponents = [];
+      renderPsFilters();
+      renderPlayerStats();
+    });
+  }
+}
+
+function svgRing(radius, stroke, pct, color, size) {
+  const r = radius;
+  const circ = 2 * Math.PI * r;
+  const offset = circ - (pct / 100) * circ;
+  const s = size || (r + stroke) * 2;
+  return `<svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}">
+    <circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="#21262d" stroke-width="${stroke}" />
+    <circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${color}" stroke-width="${stroke}"
+      stroke-linecap="round" stroke-dasharray="${circ}" transform="rotate(-90 ${s/2} ${s/2})"
+      class="ps-ring-progress" style="--ring-circumference:${circ};--ring-target:${offset}" />
+  </svg>`;
+}
+
+function renderPlayerStats() {
+  const container = document.getElementById('playerStatsContent');
+  if (!playerStats) {
+    container.innerHTML = '<div class="empty-state">No player stats available. Export CSV from DarkHorse AI.</div>';
+    return;
+  }
+
+  const filteredGames = getFilteredGames();
+  const ps = computeStatsFromGames(filteredGames);
+
+  if (!ps) {
+    container.innerHTML = '<div class="empty-state" style="padding:32px;">No games match the current filters.</div>';
+    return;
+  }
+
+  const t = ps.totals;
+  const n = ps.gamesPlayed;
+  const r = ps.record;
+  const gp = (v) => n > 0 ? (v / n).toFixed(1) : '0';
+  const winPct = n > 0 ? Math.round((r.wins / n) * 100) : 0;
+
+  const shotAcc = t.shots > 0 ? Math.round((t.shotsOnTarget / t.shots) * 100) : 0;
+  const dribSucc = t.dribblingDuels > 0 ? Math.round((t.dribblingDuelsWon / t.dribblingDuels) * 100) : 0;
+  const challWin = t.challenges > 0 ? Math.round((t.challengesWon / t.challenges) * 100) : 0;
+
+  const teamGoals = ps.games.reduce((s, g) => s + g.fkkScore, 0);
+  const involvement = teamGoals > 0 ? Math.round(((t.goals + t.assists) / teamGoals) * 100) : 0;
+
+  // --- HERO SECTION ---
+  let html = `<div class="ps-hero">
+    <div class="ps-record-ring">
+      ${svgRing(70, 8, winPct, '#3fb950', 170)}
+      <div style="margin-top:-120px;position:relative;text-align:center;margin-bottom:60px;">
+        <div style="font-size:36px;font-weight:800;color:#fff;">${r.wins}-${r.losses}-${r.draws}</div>
+        <div style="font-size:11px;color:#8b949e;margin-top:2px;">${winPct}% WIN RATE</div>
+      </div>
+      <div class="ps-record-text">${n} Games</div>
+    </div>
+    <div class="ps-rings-grid">
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, Math.min((t.goals/n)*100/3*100, 100), '#58a6ff', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#58a6ff">${t.goals}</div>
+          <div class="ps-ring-label">Goals</div>
+          <div class="ps-ring-sub">${gp(t.goals)}/game</div>
+        </div>
+      </div>
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, Math.min((t.assists/n)*100/3*100, 100), '#a371f7', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#a371f7">${t.assists}</div>
+          <div class="ps-ring-label">Assists</div>
+          <div class="ps-ring-sub">${gp(t.assists)}/game</div>
+        </div>
+      </div>
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, shotAcc, '#e3b341', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#e3b341">${shotAcc}%</div>
+          <div class="ps-ring-label">Shot Accuracy</div>
+          <div class="ps-ring-sub">${t.shotsOnTarget}/${t.shots}</div>
+        </div>
+      </div>
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, ps.avgPassCompletion, '#f778ba', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#f778ba">${ps.avgPassCompletion}%</div>
+          <div class="ps-ring-label">Pass Completion</div>
+          <div class="ps-ring-sub">${gp(t.successPasses)} avg/game</div>
+        </div>
+      </div>
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, dribSucc, '#f0883e', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#f0883e">${dribSucc}%</div>
+          <div class="ps-ring-label">Dribble Success</div>
+          <div class="ps-ring-sub">${t.dribblingDuelsWon}/${t.dribblingDuels}</div>
+        </div>
+      </div>
+      <div class="ps-ring-card">
+        ${svgRing(24, 5, challWin, '#79c0ff', 62)}
+        <div class="ps-ring-info">
+          <div class="ps-ring-val" style="color:#79c0ff">${challWin}%</div>
+          <div class="ps-ring-label">Challenges Won</div>
+          <div class="ps-ring-sub">${t.challengesWon}/${t.challenges}</div>
+        </div>
+      </div>
+    </div>
+  </div>`;
+
+  // --- GOAL INVOLVEMENT BAR ---
+  html += `<div class="ps-involvement">
+    <div class="ps-involvement-pct">${involvement}%</div>
+    <div class="ps-involvement-mid">
+      <div class="ps-involvement-text">Goal Involvement — scored or assisted on ${t.goals + t.assists} of ${teamGoals} team goals</div>
+      <div class="ps-involvement-bar">
+        <div class="ps-involvement-fill" style="width:0%" id="involvementBar"></div>
+      </div>
+    </div>
+    <div class="ps-involvement-detail">${t.goals}G + ${t.assists}A</div>
+  </div>`;
+
+  // --- FORM STRIP ---
+  html += `<div class="ps-form-section">
+    <div class="ps-section-label">Match Results</div>
+    <div class="ps-form-strip">`;
+  ps.games.forEach((g, i) => {
+    const scoreStr = `${g.fkkScore}-${g.oppScore}`;
+    html += `<div class="ps-form-block ps-form-${g.result}">
+      ${g.result}
+      <div class="ps-form-tooltip">
+        <strong>Game ${i+1}</strong> vs ${g.opponent}<br>
+        <span style="color:${g.result==='W'?'#3fb950':g.result==='L'?'#f85149':'#e3b341'}">${g.result} ${scoreStr}</span>
+        ${g.goals || g.assists ? '<br>' + (g.goals ? g.goals+'G ' : '') + (g.assists ? g.assists+'A' : '') : ''}
+      </div>
+    </div>`;
+  });
+  html += `</div></div>`;
+
+  // --- CHARTS ROW: Bar chart + Radar ---
+  const maxGA = Math.max(...ps.games.map(g => g.goals + g.assists), 1);
+  const barScale = 120 / Math.max(maxGA, 5);
+
+  html += `<div class="ps-charts-row">
+    <div class="ps-chart-panel">
+      <div class="ps-chart-title">Goals + Assists by Game</div>
+      <div class="ps-legend">
+        <div class="ps-legend-item"><div class="ps-legend-dot" style="background:#58a6ff"></div>Goals</div>
+        <div class="ps-legend-item"><div class="ps-legend-dot" style="background:#a371f7"></div>Assists</div>
+      </div>
+      <div class="ps-bar-chart">`;
+
+  ps.games.forEach((g, i) => {
+    const gH = g.goals * barScale;
+    const aH = g.assists * barScale;
+    const opp = g.opponent.replace(/Florida Kraze Krush\s*/g, '').substring(0, 12);
+    html += `<div class="ps-bar-group">
+      ${(g.goals + g.assists > 0) ? `<div class="ps-bar-tip">${g.goals}G ${g.assists}A vs ${g.opponent}</div>` : ''}
+      <div class="ps-bar-stack">
+        ${g.goals > 0 ? `<div class="ps-bar-g" style="height:${gH}px"></div>` : ''}
+        ${g.assists > 0 ? `<div class="ps-bar-a" style="height:${aH}px"></div>` : ''}
+        ${g.goals + g.assists === 0 ? `<div style="height:2px;background:#21262d;border-radius:1px;"></div>` : ''}
+      </div>
+      <div class="ps-bar-opp-label">${opp}</div>
+    </div>`;
+  });
+
+  html += `</div></div>`;
+
+  // --- RADAR CHART ---
+  const radarStats = [
+    { label: 'Scoring', val: Math.min((t.goals / n) / 2 * 100, 100) },
+    { label: 'Creating', val: Math.min((t.assists / n) / 2 * 100, 100) },
+    { label: 'Passing', val: ps.avgPassCompletion },
+    { label: 'Dribbling', val: dribSucc },
+    { label: 'Defending', val: challWin },
+    { label: 'Work Rate', val: Math.min((t.touches / n) / 80 * 100, 100) },
+  ];
+  const radarR = 110;
+  const radarCx = 150, radarCy = 145;
+  const numAxes = radarStats.length;
+  const angleStep = (2 * Math.PI) / numAxes;
+
+  function radarPoint(i, pct) {
+    const angle = -Math.PI/2 + i * angleStep;
+    const dist = (pct / 100) * radarR;
+    return [radarCx + dist * Math.cos(angle), radarCy + dist * Math.sin(angle)];
+  }
+
+  let radarSvg = `<svg width="300" height="300" viewBox="0 0 300 290">`;
+  [0.25, 0.5, 0.75, 1].forEach(pct => {
+    let pts = [];
+    for (let i = 0; i < numAxes; i++) {
+      const [x, y] = radarPoint(i, pct * 100);
+      pts.push(`${x},${y}`);
+    }
+    radarSvg += `<polygon points="${pts.join(' ')}" fill="none" stroke="#21262d" stroke-width="1"/>`;
+  });
+  for (let i = 0; i < numAxes; i++) {
+    const [x, y] = radarPoint(i, 100);
+    radarSvg += `<line x1="${radarCx}" y1="${radarCy}" x2="${x}" y2="${y}" stroke="#21262d" stroke-width="1"/>`;
+  }
+  let dataPts = [];
+  radarStats.forEach((s, i) => {
+    const [x, y] = radarPoint(i, s.val);
+    dataPts.push(`${x},${y}`);
+  });
+  radarSvg += `<polygon points="${dataPts.join(' ')}" fill="rgba(88,166,255,0.12)" stroke="#58a6ff" stroke-width="2"/>`;
+  radarStats.forEach((s, i) => {
+    const [x, y] = radarPoint(i, s.val);
+    radarSvg += `<circle cx="${x}" cy="${y}" r="4" fill="#58a6ff"/>`;
+    const [lx, ly] = radarPoint(i, 118);
+    const anchor = lx < radarCx - 10 ? 'end' : lx > radarCx + 10 ? 'start' : 'middle';
+    radarSvg += `<text x="${lx}" y="${ly}" fill="#8b949e" font-size="11" font-weight="600" text-anchor="${anchor}" dominant-baseline="middle">${s.label}</text>`;
+  });
+  radarSvg += `</svg>`;
+
+  html += `<div class="ps-chart-panel ps-radar-container">
+    <div class="ps-chart-title">Player Profile</div>
+    ${radarSvg}
+  </div></div>`;
+
+  // --- GAME LOG TABLE (heat-mapped) ---
+  const maxTouches = Math.max(...ps.games.map(g => g.touches), 1);
+  const maxShots = Math.max(...ps.games.map(g => g.shots), 1);
+  const maxChallenges = Math.max(...ps.games.map(g => g.challenges), 1);
+
+  function heatClass(val, max) {
+    if (val === 0) return 'gl-zero';
+    const pct = max > 0 ? val / max : 0;
+    if (pct >= 0.75) return 'gl-heat-4';
+    if (pct >= 0.5) return 'gl-heat-3';
+    if (pct >= 0.25) return 'gl-heat-2';
+    return 'gl-heat-1';
+  }
+
+  html += `<div>
+    <div class="ps-section-label">Game Log</div>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:30px;cursor:default">#</th>
+            <th style="width:30px;cursor:default"></th>
+            <th style="cursor:default">Score</th>
+            <th style="cursor:default">Opponent</th>
+            <th style="cursor:default">G</th>
+            <th style="cursor:default">A</th>
+            <th style="cursor:default">Shots</th>
+            <th style="cursor:default">SOT</th>
+            <th style="cursor:default">Pass%</th>
+            <th style="cursor:default">Touches</th>
+            <th style="cursor:default">Challenges</th>
+            <th style="cursor:default">Won</th>
+            <th style="cursor:default">Dribbles</th>
+            <th style="cursor:default">Won</th>
+            <th style="cursor:default">Intercept</th>
+            <th style="cursor:default">Line Brk</th>
+          </tr>
+        </thead>
+        <tbody>`;
+
+  ps.games.forEach((g, i) => {
+    html += `<tr class="gl-row-${g.result}">
+      <td style="color:#484f58;font-size:11px">${i + 1}</td>
+      <td class="gl-${g.result}">${g.result}</td>
+      <td class="gl-score">${g.fkkScore}-${g.oppScore}</td>
+      <td class="school-name">${g.opponent}<span class="gl-home">${g.home ? 'H' : 'A'}</span>${g.ecnl ? '<span style="margin-left:6px;font-size:8px;padding:1px 4px;border-radius:3px;background:rgba(227,179,65,0.15);color:#e3b341;font-weight:700;letter-spacing:0.5px;">ECNL</span>' : ''}</td>
+      <td class="${g.goals > 0 ? 'gl-goal-cell' : 'gl-zero'}">${g.goals}</td>
+      <td class="${g.assists > 0 ? 'gl-assist-cell' : 'gl-zero'}">${g.assists}</td>
+      <td class="${heatClass(g.shots, maxShots)}">${g.shots}</td>
+      <td class="${heatClass(g.shotsOnTarget, maxShots)}">${g.shotsOnTarget}</td>
+      <td class="${g.passCompletion >= 75 ? 'gl-heat-4' : g.passCompletion >= 60 ? 'gl-heat-2' : 'gl-heat-1'}">${g.passCompletion}%</td>
+      <td class="${heatClass(g.touches, maxTouches)}">${g.touches}</td>
+      <td class="${heatClass(g.challenges, maxChallenges)}">${g.challenges}</td>
+      <td class="${heatClass(g.challengesWon, maxChallenges)}">${g.challengesWon}</td>
+      <td class="${g.dribblingDuels > 0 ? 'gl-heat-2' : 'gl-zero'}">${g.dribblingDuels}</td>
+      <td class="${g.dribblingDuelsWon > 0 ? 'gl-heat-3' : 'gl-zero'}">${g.dribblingDuelsWon}</td>
+      <td class="${g.interceptedPasses > 0 ? 'gl-heat-2' : 'gl-zero'}">${g.interceptedPasses}</td>
+      <td class="${g.breakingLines > 0 ? 'gl-heat-2' : 'gl-zero'}">${g.breakingLines}</td>
+    </tr>`;
+  });
+
+  html += `</tbody></table></div>
+    <div style="margin-top:12px;font-size:11px;color:#484f58;text-align:right;">
+      Source: DarkHorse AI | ${n} game${n !== 1 ? 's' : ''} shown
+    </div>
+  </div>`;
+
+  container.innerHTML = html;
+
+  setTimeout(() => {
+    const bar = document.getElementById('involvementBar');
+    if (bar) bar.style.width = involvement + '%';
+  }, 100);
+}
+
+// ——— TABS ———
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+  });
+});
+
+// Init
+updateStats();
+render();
+renderTimeline();
+renderStats();
+renderPsFilters();
+renderPlayerStats();
+</script>
+</body>
+</html>
