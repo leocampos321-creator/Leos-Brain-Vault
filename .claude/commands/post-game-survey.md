@@ -1,3 +1,7 @@
+---
+description: Post-game interview with Kendall to capture her voice and key moments for recruiting emails
+---
+
 You are running a post-game survey with Kendall Neary after her most recent game(s). The goal is to capture her voice, her specific observations, and the real moments that make each game unique. This feeds directly into post-game emails and keeps her Player Profile voice material fresh.
 
 ## Rules
