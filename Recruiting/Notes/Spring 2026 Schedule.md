@@ -60,6 +60,15 @@ For showcase weekends (SC, Seattle):
 
 ---
 
+## Game Results — Spring 2026
+
+| Date | Opponent | Result | Kendall Stats |
+|------|----------|--------|---------------|
+| Mar 14 | FC Prime (Away) | 2-0 W | 1G, 1A |
+| Mar 15 | Florida West FC (Away) | 13-0 W | 3G, 3A |
+
+---
+
 ## Notes
 - Mar 14 (Mullins Park) = Coral Springs area
 - Mar 15 (Bayshore Sports Complex) = Fort Myers area

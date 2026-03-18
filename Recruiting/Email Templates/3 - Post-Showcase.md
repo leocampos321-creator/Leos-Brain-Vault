@@ -7,7 +7,7 @@
 ---
 
 ## Subject Line
-`Game Update | Kendall Neary | Class of 2031 | FL Kraze Krush ECNL`
+`Weekend Update | Kendall Neary | Class of 2031 | FL Kraze Krush ECNL`
 
 ---
 
@@ -15,17 +15,32 @@
 
 > Coach [Name],
 >
-> I wanted to give you a quick update. I reached out a few weeks ago introducing myself. I play left forward for Florida Kraze Krush in ECNL Southeast. Class of 2031.
+> Quick update from this weekend. [One sentence: number of games, results summary].
 >
-> This past weekend we played [Opponent]. We won [X-X]. I had [X goals / X assists] and [one line about role in the game, e.g., "created several chances off the left side"].
+> [Game 1] highlights: [specific YouTube video URL]
+> [Game 2] highlights: [specific YouTube video URL]
 >
-> [One specific moment from the game in Kendall's voice. Concrete and technical. E.g., "On my second goal I received a ball at the top of the box, took one touch to set it, and placed it far post. The sequence started two passes before me. I saw the whole thing develop before it happened."]
+> [Game 1 result line: opponent, score, stats. Then one specific moment in two sentences max. Concrete and technical.]
 >
-> [Optional: honest self-assessment of what's growing. E.g., "My shooting feels different right now. I am hitting the ball cleaner and making better decisions on when to pull the trigger versus when to play someone in. That part of my game is growing."]
+> [Game 2 result line: opponent, score, stats. Then one specific moment in two sentences max. Concrete and technical.]
 >
 > Next up: [Next opponent] on [Date].
 >
-> Watch the highlights: [specific YouTube video URL]
+> Kendall Neary
+> kendallsneary2031@gmail.com
+> Class of 2031 | Florida Kraze Krush ECNL
+
+### Single-Game Variant
+
+> Coach [Name],
+>
+> Quick update from this weekend.
+>
+> Highlights: [specific YouTube video URL]
+>
+> [Result line: opponent, score, stats. Then one specific moment in two sentences max.]
+>
+> Next up: [Next opponent] on [Date].
 >
 > Kendall Neary
 > kendallsneary2031@gmail.com
@@ -33,17 +48,24 @@
 
 ---
 
+## Format Rules
+- **Video links go right after the opening line.** First thing coaches see without scrolling.
+- **Two sentences max per game highlight.** Result + stats in one sentence, specific moment in one or two. The film does the talking.
+- **Total email length: 6-8 sentences.** In and out. Coaches are scanning in 10-15 seconds.
+- **No self-assessment paragraphs.** Save "what I'm working on" for intro emails. Post-game updates are about the wins and the film.
+- **No team narrative.** This is about Kendall, not the squad dynamic.
+
 ## Voice Rules
 - This is Kendall's voice. Not a template. Not an adult writing for her.
 - Read `Recruiting/Notes/Player Profile.md` before drafting.
 - Short declarative sentences. One idea per sentence.
-- The specific moment is non-negotiable. "I played well" is useless. "The first goal came off a 3-pass chain I saw two touches before it happened" is everything.
-- Honest about what's developing. No overclaiming.
+- The specific moment is non-negotiable. "I played well" is useless. "I hit it over the wall and it sank into the side netting" is everything.
 - Always forward-looking in the close. Next game, next event, next step.
 - No em dashes. No exclamation points.
 
 ## What NOT to Include
-- **No academics.** Coaches already have that from the intro email. Save academics for pre-showcase emails where new eyes might see Kendall's name for the first time.
+- **No academics.** Coaches already have that from the intro email.
+- **No "still working on" content.** Let coaches evaluate weaknesses on film.
 - No parent contact info.
 - No generic channel link. Always link the specific game video.
 

@@ -13,6 +13,8 @@ When Leo opens a terminal session, assume we are working in this vault: `/Users/
 
 **At the start of every session:** Run `date` and report the current date and time to Leo before doing anything else.
 
+**Always verify days of the week.** When referencing game dates, schedule dates, or any specific day, run `date -j -f '%Y-%m-%d' 'YYYY-MM-DD' '+%A'` (or equivalent) to confirm the actual day. Never guess or assume. Getting game days wrong matters — it affects emails, surveys, and Kendall's credibility with coaches.
+
 ## Player
 - **Name:** Kendall S. Neary
 - **Grad Year:** Class of 2031 (current 7th grader)
