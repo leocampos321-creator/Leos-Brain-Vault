@@ -5,11 +5,11 @@ city: "Blacksburg"
 state: "VA"
 tier: 3
 coach: "Chugger Adair"
-email: "chugger@vt.edu"
+email: "adair@vt.edu"
 website: "https://hokiesports.com/sports/womens-soccer/coaches"
 interest: "high"
 status: "emailed"
-notes: "Previous attempts (cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu) all bounced. Resent to chugger@vt.edu on 2026-03-02. Phone fallback: 540-641-0536."
+notes: "Previous attempts (cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu, chugger@vt.edu) all bounced. Corrected to adair@vt.edu (NCSA verified) on 2026-03-19. Phone fallback: 540-641-0536."
 ---
 # Virginia Tech
 

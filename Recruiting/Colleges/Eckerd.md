@@ -5,11 +5,11 @@ city: "St. Petersburg"
 state: "FL"
 tier: 5
 coach: "Luke Sheekey"
-email: "sheekel@eckerd.edu"
+email: "sheekeyl@eckerd.edu"
 website: "https://eckerdtritons.com/sports/womens-soccer/coaches"
 interest: "unknown"
 status: "emailed"
-notes: "Email unverified — format-based (initial+last, 61% of school)"
+notes: "Email corrected from sheekel@eckerd.edu to sheekeyl@eckerd.edu (NCSA verified) on 2026-03-19."
 ---
 # Eckerd
 
