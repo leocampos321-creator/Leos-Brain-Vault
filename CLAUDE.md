@@ -56,53 +56,12 @@ Before drafting any email, read `Recruiting/Notes/Player Profile.md` (Voice & Pe
 6. **No em dashes, ever** — do not use em dashes (—) or double hyphens (--) in any email. Both are known AI writing signals. Use periods, commas, or plain sentence structure instead.
 7. **Always check for bounces after sending** — after any batch of emails is sent (verified or unverified addresses), immediately search kendallsneary2031@gmail.com for bounce notifications without waiting to be asked. Search for mailer-daemon/postmaster failures, identify which addresses failed, research correct alternatives, and resend. Do not stop until all emails have either delivered or been exhausted of reasonable alternatives.
 
-## Vault Structure
-```
-Recruiting/
-├── College Database.md       # Dataview dashboard — 100 D1 programs
-├── Camp Invite Tracker.md    # All camp invites; run /process-invites to update
-├── Colleges/                 # 100 individual school notes (YAML frontmatter)
-├── Camp Invites/             # Screenshot images of email invites
-├── Email Templates/          # (empty — to be built)
-├── Notes/
-│   ├── Player Profile.md
-│   └── Stats.md
-├── Video Tracker/            # (empty — to be built)
-└── YouTube Strategy/
-    ├── Description Templates.md
-    ├── Hashtags.md
-    ├── SEO Notes.md
-    └── Title Templates.md
-```
-
 ## Skills
 - `/process-invites` — reads new images in `Camp Invites/`, extracts data, updates `Camp Invite Tracker.md`
 - `/draft-email` — interviews Kendall to draft a recruiting email (post-game update, camp follow-up, coach response, or pre-showcase). Saves new voice material to Player Profile automatically.
 
-## Camp Invite Tracker
-Status key: `invited` · `registered` · `attended` · `declined` · `expired` · `⚠️ upcoming`
-
-The `⚠️ Action Required` section at the top of the tracker surfaces upcoming camps that need attention.
-
-## Stats
-- ECNL and all-competition stats tracked in `Recruiting/Notes/Stats.md`
-- Source: DarkHorse AI (directional, not 100% accurate)
-- Current data: 2023-24 / 2024-25 combined — 17G / 16A across 20 ECNL games (ECNL); 25G / 28A across 32 games (all-competition)
-
-## NCAA Recruiting Timeline (Class of 2031)
-- **June 15, 2029** (after sophomore year): coaches may begin direct contact — calls, texts, emails, DMs, verbal offers
-- **August 1, 2029** (before junior year): official/unofficial visits and off-campus contact begin
-- Before June 15, 2029: Kendall can contact coaches; coaches may only respond with camp/clinic info, recruiting questionnaires, and general school materials
-- Verbal commitments are allowed at any time but are non-binding
-- **Unlimited official visits** allowed (5-visit cap removed Jul 2023)
-- Rules verified current as of Feb 27, 2026 — verify again before any major outreach planning
-
-## House v. NCAA Settlement (effective Jul 2025)
-- **28-player hard roster cap** for D1 women's soccer (previously no hard cap; teams often carried 30+)
-- **Sport-specific scholarship caps eliminated** — schools that opt in can spread athletic aid across all 28 rostered players (previously limited to 14 equivalency scholarships)
-- Revenue sharing now allowed — up to ~$20.5M per school/year (2025-26), increasing 4% annually; separate from NIL
-- **NLI eliminated (Oct 2024)** — replaced by Written Offer of Athletics Aid, signed during the same traditional windows
-- **Recruiting impact:** coaches are shrinking prospect boards from 70-80 to 25-30; fewer annual roster spots to fill (~5-6 vs 10-12); evaluation per prospect is more intense; early relationship-building is critical
+## Reference (On-Demand)
+For NCAA rules, House settlement, vault structure, camp tracker status key, stats, and resume details: read `Recruiting/Notes/Reference.md`
 
 ## Key Facts
 - Obsidian vault with Dataview plugin installed
