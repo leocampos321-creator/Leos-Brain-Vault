@@ -66,6 +66,7 @@ For showcase weekends (SC, Seattle):
 |------|----------|--------|---------------|
 | Mar 14 | FC Prime (Away) | 2-0 W | 1G, 1A |
 | Mar 15 | Florida West FC (Away) | 13-0 W | 3G, 3A |
+| Mar 28 | Orlando Pride (Home) | 3-1 W | 2G (1 PK, 1 left-footed shot) |
 
 ---
 

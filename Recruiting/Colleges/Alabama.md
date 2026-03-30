@@ -35,3 +35,5 @@ notes: ""
 |------|------|-------|
 | 2026-02-27 | Intro Email Sent | Initial outreach to Wes Hart |
 | 2026-03-05 | Coach Response | Wes Hart replied. NCAA rules, pointed to Spring ID Camp Mar 14-15. Camps at rolltidesocceracademy.com. Winter camps sold out. Dates conflict with ECNL league games. |
+| 2026-03-19 | Email | Weekend update sent (2-0 win vs FC Prime, goal + assist, highlight link) |
+| 2026-03-22 | Coach Response | Wes Hart replied. NCAA rules reminder, shared Summer ID Camp dates: June 6-7, July 25-26. Junior Elite Camp July 7-9. Jan and March camps sold out. Registration at rolltidesocceracademy.com. |

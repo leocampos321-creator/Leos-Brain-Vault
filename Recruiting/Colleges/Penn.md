@@ -34,3 +34,5 @@ notes: ""
 |------|------|-------|
 | 2026-03-02 | Intro Email Sent | Initial outreach to Coach Turner |
 | 2026-03-04 | Coach Response | Coach Turner replied. Acknowledged interest, noted NCAA contact rules (June 15, 2029), invited Kendall to camps. Included cell number. |
+| 2026-03-19 | Email | Weekend update sent (2-0 win vs FC Prime, goal + assist, highlight link) |
+| 2026-03-19 | Coach response | Kamryn Stablein (assistant coach) replied. NCAA rules reminder (June 15, 2029), shared camp registration link: pennwomenssoccer.totalcamps.com. |

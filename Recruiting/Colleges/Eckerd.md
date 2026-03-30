@@ -22,7 +22,7 @@ notes: "Email corrected from sheekel@eckerd.edu to sheekeyl@eckerd.edu (NCSA ver
 ## Coach Contact
 
 - **Head Coach:** Luke Sheekey
-- **Email:** sheekel@eckerd.edu *(unverified — lsheekey@ and luke.sheekey@ both bounced 5.1.1; pattern from other Eckerd staff suggests last6+first_initial format)*
+- **Email:** sheekeyl@eckerd.edu *(NCSA-verified 2026-03-19)*
 - **Phone:**
 - **Website:** https://eckerdtritons.com/sports/womens-soccer/coaches
 
@@ -35,3 +35,5 @@ notes: "Email corrected from sheekel@eckerd.edu to sheekeyl@eckerd.edu (NCSA ver
 | 2026-02-26 | Email FAILED | lsheekey@eckerd.edu bounced 5.1.1 — resent to luke.sheekey@ |
 | 2026-02-26 | Email FAILED | luke.sheekey@eckerd.edu also bounced 5.1.1 — both formats wrong |
 | 2026-02-26 | Email | Resent to sheekel@eckerd.edu — inferred from Eckerd staff email pattern (last6+first_initial) |
+| 2026-03-19 | Email FAILED | Weekend update bounced on sheekel@eckerd.edu (address not found) |
+| 2026-03-19 | Email | Weekend update resent to sheekeyl@eckerd.edu (NCSA-verified corrected address) |

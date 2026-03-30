@@ -22,7 +22,7 @@ notes: "Attended FKK Girls College ID Camp Feb 21-22, 2026. D2 Conference Caroli
 
 ## Coach Contact
 
-- **Head Coach:** Alex Latorre | alex.latorre@ec.edu *(confirmed delivered)*
+- **Head Coach:** Alex Latorre | alex.latorre@ec.edu *(Barracuda spam filter blocked 2026-03-19)*
 - **Website:** https://goeulions.com/sports/womens-soccer/coaches
 
 ## Recruiting Notes
@@ -34,3 +34,4 @@ Attended FKK Girls College ID Camp February 21-22, 2026.
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |
+| 2026-03-19 | Email FAILED | Weekend update bounced on alex.latorre@ec.edu (Barracuda spam filter: "Recipient address rejected: Access denied") |

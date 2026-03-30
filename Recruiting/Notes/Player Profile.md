@@ -46,6 +46,9 @@ Kendall is direct, confident, and self-aware without being showy about it. She d
 - She describes technical improvements with mechanical precision -- not "I'm shooting better" but exactly what changed and why
 - She's honest about what's still developing. She doesn't overclaim. That honesty reads as confidence, not weakness
 - She corrects misunderstandings simply, explains the reason once, and moves on -- no drama, no over-apologizing
+- Weak foot development: 8+ weeks of dedicated left-foot training paying off in games. Scored top-left with her weak foot against Orlando Pride because a defender closed her right -- didn't hesitate, trusted the reps (Mar 2026)
+- Composure under repeated provocation: opponent fouled her multiple times without calls. Wanted to react by the 3rd-4th foul but chose not to. Let her play respond instead (Mar 2026)
+- Self-aware about coasting against weaker opponents. Recognized her flat first half against a lower-ranked team was a mindset issue, not a skill issue. "Staying locked in" is a growth area she identified on her own (Mar 2026)
 - She speaks in specifics: dates, locations, exactly what improved, exactly what she sees on the field. Never general statements
 - Shooting evolution: went from "shooting to just shoot" and hoping it lands to staying composed and knowing where to place it before shooting. Weekly shooting lessons drove this. The reps now show up in games -- she creates her own chances (Mar 2026)
 - Defending evolution: used to not care about it at all. Coach showed her defending is the gateway back to attacking, and since she loves attacking, it clicked. Now actively improved (Mar 2026)
@@ -60,6 +63,10 @@ Kendall is direct, confident, and self-aware without being showy about it. She d
 - "la pelota" — uses Spanish casually for the ball; bilingual texture in how she talks about the game (Mar 2026 post-game)
 - "just play more freely and with no fear" — how she describes playing when the game opens up (Mar 2026 post-game)
 - "my passes are always creative" — confident, matter-of-fact self-assessment; creativity is constant, not situational (Mar 2026 post-game)
+- "i knew once i shot it, it was going in" — pre-shot certainty on her weak foot goal; total confidence in the moment (Mar 2026 post-game)
+- "i just let the game do the talking" — how she handles physical play and no-calls; no words, just performance (Mar 2026 post-game)
+- "knowing im the goat and wanting to win more than anyone else on the field" — internal response to adversity; pure self-belief fuels composure (Mar 2026 post-game)
+- "not passing and watching but rather passing and getting the ball back and creating something new" — how she describes her attacking role; active creator, not a spectator (Mar 2026 post-game)
 - Dealbreakers in a college program: selfish players, bad coaching. Wants an environment where people raise each other up as people, not just players. Culture of support and wanting to win (Mar 2026)
 - Competitive about grades even though she hates school. The teacher matters enormously -- her ELA teacher this year flipped a subject she's always hated. Math went the opposite direction with a bad teacher (Mar 2026)
 - Parents motivation is unchanged. Same goal, same words, same fire. Has never wavered (Mar 2026)

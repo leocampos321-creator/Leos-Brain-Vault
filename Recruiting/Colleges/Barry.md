@@ -8,7 +8,7 @@ coach: "Jay Harris"
 email: "jaharris@barry.edu"
 website: "https://gobarrybucs.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: "Email confirmed via search"
 ---
 # Barry
@@ -33,3 +33,5 @@ notes: "Email confirmed via search"
 | Date | Type | Notes |
 |------|------|-------|
 | 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |
+| 2026-03-19 | Email | Weekend update sent (2-0 win vs FC Prime, goal + assist, highlight link) |
+| 2026-03-19 | Coach response | Jay Harris replied. Thanked Kendall, asked to follow @barryuwsoccer on Instagram. |

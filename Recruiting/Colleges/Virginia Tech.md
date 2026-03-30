@@ -22,7 +22,7 @@ notes: "Previous attempts (cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu, 
 ## Coach Contact
 
 - **Head Coach:** Chugger Adair
-- **Email:** chugger@vt.edu
+- **Email:** adair@vt.edu
 - **Phone:**
 - **Website:** https://hokiesports.com/sports/womens-soccer/coaches
 
@@ -34,3 +34,5 @@ notes: "Previous attempts (cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu, 
 |------|------|-------|
 | 2026-02-26 | Email | Intro email attempted — cadair@vt.edu, charles.adair@vt.edu, chadair@vt.edu all bounced. |
 | 2026-03-02 | Email | Intro email resent to chugger@vt.edu. |
+| 2026-03-19 | Email FAILED | Weekend update bounced on chugger@vt.edu (address not found) |
+| 2026-03-19 | Email | Weekend update resent to adair@vt.edu (NCSA-verified corrected address) |
