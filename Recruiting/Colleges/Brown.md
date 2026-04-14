@@ -8,7 +8,7 @@ coach: "Kia McNeill"
 email: "kia_mcneill@brown.edu"
 website: "https://brownbears.com/sports/womens-soccer/coaches"
 interest: "unknown"
-status: "emailed"
+status: "responded"
 notes: ""
 ---
 # Brown
@@ -32,4 +32,4 @@ notes: ""
 
 | Date | Type | Notes |
 |------|------|-------|
-|  |  |  |
+| Apr 12 | Reply from Coach McNeill | Keep sending highlights, schedules, academics. NCAA formal correspondence allowed after Jun 15 post-sophomore year. ID Clinics: Jun 14, Jun 27-28, Jul 20, Jul 23-24, Jul 26-28. 99% of roster attended at least one. Register at bearswomenssoccerclinics.com. |

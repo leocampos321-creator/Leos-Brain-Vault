@@ -19,9 +19,15 @@
 ## ECNL South Carolina National Event
 **Event:** ECNL Girls South Carolina National Event
 **Dates:** May 8 (Fri) – May 10 (Sun), 2026
-**Location:** South Carolina (TBD venue)
+**Location:** MeSA Soccer Complex, South Carolina
 
 Major recruiting showcase. D1 and D2 coaches attend in large numbers.
+
+| Date | Time | Opponent | Field | Game # |
+|------|------|----------|-------|--------|
+| May 8 (Fri) | 9:50 AM | Fairfax Virginia Union G13 | Field #12 | 1030569 |
+| May 9 (Sat) | 1:30 PM | Arlington Soccer ECNL G13 | Field #19 | 1030694 |
+| May 10 (Sun) | 11:00 AM | World Class FC ECNL G13 | Field #13 | 1030758 |
 
 | Action | Target Window | Notes |
 |--------|--------------|-------|
@@ -67,6 +73,7 @@ For showcase weekends (SC, Seattle):
 | Mar 14 | FC Prime (Away) | 2-0 W | 1G, 1A |
 | Mar 15 | Florida West FC (Away) | 13-0 W | 3G, 3A |
 | Mar 28 | Orlando Pride (Home) | 3-1 W | 2G (1 PK, 1 left-footed shot) |
+| Apr 12 | Jacksonville FC (Away) | 5-0 W | 2G, 1A |
 
 ---
 

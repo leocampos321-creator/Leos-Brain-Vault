@@ -13,8 +13,10 @@ Add new seasons below as data becomes available. Keep ECNL and all-competition s
 | Season | GP | G | A | G+A | G+A/GP | Shots | SOT | Shot% | Dribble% |
 |--------|----|---|---|-----|--------|-------|-----|-------|----------|
 | 2023-24 / 2024-25 (combined) | 20 | 17 | 16 | 33 | 1.65 | 78 | 41 | 52.6% | 78.8% |
+| 2025-26 (in progress) | 12 | 15 | 13 | 28 | 2.33 | — | — | — | — |
 
-**Team record in these games:** 17W–2D–1L (ECNL Southeast)
+**Team record 2023-24/2024-25:** 17W-2D-1L (ECNL Southeast)
+**Team record 2025-26:** 10W-2D-0L (ECNL Southeast)
 
 ---
 
@@ -46,7 +48,29 @@ Non-ECNL opponents included: West Florida Flames, Space Coast United, FC America
 
 ---
 
-## Raw Game Log (ECNL only)
+## Raw Game Log — 2025-26 ECNL
+
+*Fall 2025 stats from DarkHorse CSV (matched by opponent + result). Spring 2026 stats from post-game records.*
+*Note: The fall 2025 games below also appear in the prior-season game log. The "2023-24 / 2024-25 combined" totals above likely include fall 2025 data and may need cleanup.*
+
+| Date | Opponent | H/A | Result | G | A | Shots | SOT |
+|------|----------|-----|--------|---|---|-------|-----|
+| Sep 6 | Alabama FC | H | W 4-0 | 0 | 0 | 1 | 0 |
+| Sep 7 | Concorde Fire Premier | H | W 7-1 | 0 | 0 | 6 | 2 |
+| Sep 13 | Atlanta Fire United | A | W 7-0 | 3 | 1 | 8 | 3 |
+| Sep 14 | UFA | A | W 5-1 | 0 | 5 | 4 | 2 |
+| Sep 27 | South Carolina United | H | W 3-0 | 1 | 2 | 6 | 6 |
+| Sep 28 | CESA Liberty | H | W 9-1 | 3 | 0 | 6 | 5 |
+| Oct 25 | GSA | A | D 0-0 | 0 | 0 | 3 | 0 |
+| Oct 26 | Concorde Platinum | A | D 1-1 | 0 | 0 | 0 | 0 |
+| Mar 14 | FC Prime | A | W 2-0 | 1 | 1 | — | — |
+| Mar 15 | Florida West FC | A | W 13-0 | 3 | 3 | — | — |
+| Mar 28 | Orlando Pride | H | W 3-1 | 2 | 0 | — | — |
+| Apr 12 | Jacksonville FC | A | W 5-0 | 2 | 1 | — | — |
+
+---
+
+## Raw Game Log — Prior Seasons (ECNL only)
 
 | Opponent | Result | G | A | Shots | SOT |
 |----------|--------|---|---|-------|-----|
