@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Kendall Neary — vs Jacksonville FC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0a0a0a 100%);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  /* Subtle geometric accents */
+  body::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 800px;
+    height: 800px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,122,255,0.08) 0%, transparent 70%);
+  }
+
+  body::after {
+    content: '';
+    position: absolute;
+    bottom: -300px;
+    left: -100px;
+    width: 900px;
+    height: 900px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,59,48,0.06) 0%, transparent 70%);
+  }
+
+  .container {
+    text-align: center;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+
+  /* Top bar: club + league */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .top-bar .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+  }
+
+  /* Player name */
+  .player-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 120px;
+    letter-spacing: 8px;
+    line-height: 1;
+    text-transform: uppercase;
+    background: linear-gradient(180deg, #ffffff 30%, rgba(255,255,255,0.7) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.25);
+    margin-top: -12px;
+  }
+
+  /* Matchup line */
+  .matchup {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 8px;
+  }
+
+  .matchup-label {
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.4);
+  }
+
+  .opponent {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  /* Result badge */
+  .result {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(52,199,89,0.12);
+    border: 1px solid rgba(52,199,89,0.3);
+    border-radius: 8px;
+    padding: 10px 28px;
+  }
+
+  .result-w {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: #34c759;
+    letter-spacing: 2px;
+  }
+
+  .result-score {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: #fff;
+    letter-spacing: 2px;
+  }
+
+  /* Stats row */
+  .stats {
+    display: flex;
+    gap: 64px;
+    margin-top: 8px;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    line-height: 1;
+    color: #fff;
+  }
+
+  .stat-label {
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 4px;
+  }
+
+  /* Date line */
+  .date {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+    margin-top: 8px;
+  }
+
+  /* Divider */
+  .divider {
+    width: 80px;
+    height: 2px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 1px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span>Florida Kraze Krush ECNL</span>
+      <span class="dot"></span>
+      <span>ECNL Southeast</span>
+    </div>
+
+    <div class="player-name">Kendall Neary</div>
+    <div class="number">#15 &nbsp;|&nbsp; Left Forward</div>
+
+    <div class="divider"></div>
+
+    <div class="matchup">
+      <span class="matchup-label">vs</span>
+      <span class="opponent">Jacksonville FC</span>
+    </div>
+
+    <div class="result">
+      <span class="result-w">W</span>
+      <span class="result-score">5 — 0</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Goals</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Assist</div>
+      </div>
+    </div>
+
+    <div class="date">April 12, 2026</div>
+  </div>
+</body>
+</html>
