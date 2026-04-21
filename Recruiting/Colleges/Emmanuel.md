@@ -35,3 +35,4 @@ Attended FKK Girls College ID Camp February 21-22, 2026.
 |------|------|-------|
 | 2026-02-26 | Email | Intro email sent from kendallsneary2031@gmail.com |
 | 2026-03-19 | Email FAILED | Weekend update bounced on alex.latorre@ec.edu (Barracuda spam filter: "Recipient address rejected: Access denied") |
+| 2026-04-21 | Email FAILED | SC Showcase email bounced on alex.latorre@ec.edu (same Barracuda block). No alternative email found on goeulions.com. |

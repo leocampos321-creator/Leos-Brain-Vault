@@ -74,6 +74,8 @@ For showcase weekends (SC, Seattle):
 | Mar 15 | Florida West FC (Away) | 13-0 W | 3G, 3A |
 | Mar 28 | Orlando Pride (Home) | 3-1 W | 2G (1 PK, 1 left-footed shot) |
 | Apr 12 | Jacksonville FC (Away) | 5-0 W | 2G, 1A |
+| Apr 18 | Tampa Bay United (Home) | 3-0 W | 1G |
+| Apr 19 | Florida Premier FC (Home) | 0-1 L | — |
 
 ---
 

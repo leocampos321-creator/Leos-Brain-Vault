@@ -1,7 +1,7 @@
 Name: Kendall S. Neary
 Birthdate: April 25, 2013
 Grad Year: Class of 2031 (Current 7th Grader)
-Positions: Left Forward / Attacking Midfielder (#15)
+Positions: Left Forward / Attacking Midfielder (Jersey #15; plays the 11, 10, and 8)
 Club: Florida Kraze Krush ECNL (2013 Team)
 Conference: ECNL Southeast
 GPA: 4.0 Unweighted / 4.667 Weighted
@@ -67,6 +67,14 @@ Kendall is direct, confident, and self-aware without being showy about it. She d
 - "i just let the game do the talking" — how she handles physical play and no-calls; no words, just performance (Mar 2026 post-game)
 - "knowing im the goat and wanting to win more than anyone else on the field" — internal response to adversity; pure self-belief fuels composure (Mar 2026 post-game)
 - "not passing and watching but rather passing and getting the ball back and creating something new" — how she describes her attacking role; active creator, not a spectator (Mar 2026 post-game)
+- "she fell like a pancake" — describes a defender eating her hazard step; vivid, playful imagery (Apr 2026 post-game)
+- "i need to do something, my team cant win without me" — halftime self-talk in a loss; puts the game on her own shoulders without hesitation (Apr 2026 post-game)
+- "pressure aint got nothing on me" — pure, unbothered confidence (Apr 2026 post-game)
+- "it stands out pulling that off at u13" — self-aware about what's impressive for her age level; knows her own highlights (Apr 2026 post-game)
+- "my want to win was intense" — raw competitive fire; she doesn't dress up the feeling (Apr 2026 post-game)
+- "i can handle pressure, its motivation" — reframes pressure as fuel, not a burden (Apr 2026 post-game)
+- "tough moments happen in every game its just the ability to adapt and learn" — mature perspective on adversity for a 13-year-old (Apr 2026 post-game)
+- "like no spaces it was so fast like the flash" — describes a touch-hit finish inside the 6; pure instinct and speed (Apr 2026 post-game)
 - Dealbreakers in a college program: selfish players, bad coaching. Wants an environment where people raise each other up as people, not just players. Culture of support and wanting to win (Mar 2026)
 - Competitive about grades even though she hates school. The teacher matters enormously -- her ELA teacher this year flipped a subject she's always hated. Math went the opposite direction with a bad teacher (Mar 2026)
 - Parents motivation is unchanged. Same goal, same words, same fire. Has never wavered (Mar 2026)

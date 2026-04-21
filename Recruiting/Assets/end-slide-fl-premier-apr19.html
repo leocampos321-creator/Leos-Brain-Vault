@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kendall Neary — End Card</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    font-family: 'Oswald', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    position: relative;
+  }
+
+  /* Diagonal accent stripe — mirrored to right side */
+  .stripe {
+    position: absolute;
+    top: 0;
+    right: -200px;
+    width: 600px;
+    height: 100%;
+    background: linear-gradient(225deg, #c41e3a 0%, #8b0000 100%);
+    transform: skewX(12deg);
+    z-index: 1;
+  }
+
+  .stripe-accent {
+    position: absolute;
+    top: 0;
+    right: 340px;
+    width: 8px;
+    height: 100%;
+    background: #fff;
+    transform: skewX(12deg);
+    z-index: 2;
+    opacity: 0.9;
+  }
+
+  /* Subtle grid overlay */
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 0;
+  }
+
+  .number {
+    font-size: 160px;
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.06);
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    z-index: 2;
+    letter-spacing: -5px;
+    font-family: 'Oswald', sans-serif;
+  }
+
+  /* Content container */
+  .content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0 200px;
+    text-align: center;
+  }
+
+  .player-name {
+    font-size: 88px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    line-height: 1.05;
+    margin-bottom: 16px;
+  }
+
+  .player-name .first { color: #fff; }
+  .player-name .last { color: #c41e3a; }
+
+  .divider {
+    width: 120px;
+    height: 5px;
+    background: #c41e3a;
+    margin: 20px auto 36px;
+  }
+
+  .info-row {
+    font-family: 'Roboto', sans-serif;
+    font-size: 28px;
+    color: rgba(255, 255, 255, 0.55);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+
+  .contact-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 30px;
+    color: rgba(255, 255, 255, 0.85);
+    letter-spacing: 0.5px;
+  }
+
+  .contact-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c41e3a;
+    width: 140px;
+    text-align: right;
+  }
+
+  .contact-value {
+    font-weight: 400;
+  }
+
+  .tag {
+    display: inline-block;
+    border: 2px solid rgba(196, 30, 58, 0.6);
+    padding: 8px 28px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 48px;
+  }
+</style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="stripe"></div>
+  <div class="stripe-accent"></div>
+  <div class="number">#15</div>
+  <div class="content">
+    <div class="player-name">
+      <span class="first">Kendall</span> <span class="last">Neary</span>
+    </div>
+    <div class="divider"></div>
+    <div class="info-row">Class of 2031 | Left Forward | #15</div>
+    <div class="contact-block">
+      <div class="contact-item">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">kendallsneary2031@gmail.com</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">YouTube</span>
+        <span class="contact-value">@KendallSNeary_15</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Club</span>
+        <span class="contact-value">Florida Kraze Krush ECNL G13</span>
+      </div>
+    </div>
+    <div class="tag">Full Highlights on YouTube</div>
+  </div>
+</body>
+</html>

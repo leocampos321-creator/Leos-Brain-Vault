@@ -22,7 +22,6 @@
     position: relative;
   }
 
-  /* Subtle geometric accents */
   body::before {
     content: '';
     position: absolute;
@@ -45,39 +44,76 @@
     background: radial-gradient(circle, rgba(255,59,48,0.06) 0%, transparent 70%);
   }
 
-  .container {
-    text-align: center;
+  .layout {
     z-index: 1;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 32px;
+    gap: 80px;
+    padding: 0 120px;
   }
 
-  /* Top bar: club + league */
+  /* Photo area — left side */
+  .photo-area {
+    flex-shrink: 0;
+    width: 560px;
+    height: 760px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.04);
+    border: 2px solid rgba(255,255,255,0.08);
+    position: relative;
+  }
+
+  .photo-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Placeholder text — only shows if no image */
+  .photo-area .placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.15);
+  }
+
+  /* Right side — info */
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
   .top-bar {
     display: flex;
     align-items: center;
     gap: 16px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 3px;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.45);
   }
 
   .top-bar .dot {
-    width: 6px;
-    height: 6px;
+    width: 5px;
+    height: 5px;
     border-radius: 50%;
     background: rgba(255,255,255,0.3);
   }
 
-  /* Player name */
   .player-name {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 120px;
-    letter-spacing: 8px;
+    font-size: 110px;
+    letter-spacing: 6px;
     line-height: 1;
     text-transform: uppercase;
     background: linear-gradient(180deg, #ffffff 30%, rgba(255,255,255,0.7) 100%);
@@ -87,18 +123,23 @@
 
   .number {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 52px;
+    font-size: 44px;
     letter-spacing: 4px;
     color: rgba(255,255,255,0.25);
-    margin-top: -12px;
+    margin-top: -8px;
   }
 
-  /* Matchup line */
+  .divider {
+    width: 80px;
+    height: 2px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 1px;
+  }
+
   .matchup {
     display: flex;
     align-items: center;
-    gap: 24px;
-    margin-top: 8px;
+    gap: 20px;
   }
 
   .matchup-label {
@@ -111,12 +152,11 @@
 
   .opponent {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 48px;
+    font-size: 44px;
     letter-spacing: 3px;
     color: rgba(255,255,255,0.85);
   }
 
-  /* Result badge */
   .result {
     display: inline-flex;
     align-items: center;
@@ -125,42 +165,39 @@
     border: 1px solid rgba(52,199,89,0.3);
     border-radius: 8px;
     padding: 10px 28px;
+    align-self: flex-start;
   }
 
   .result-w {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 36px;
+    font-size: 34px;
     color: #34c759;
     letter-spacing: 2px;
   }
 
   .result-score {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 36px;
+    font-size: 34px;
     color: #fff;
     letter-spacing: 2px;
   }
 
-  /* Stats row */
   .stats {
     display: flex;
-    gap: 64px;
-    margin-top: 8px;
+    gap: 56px;
   }
 
-  .stat {
-    text-align: center;
-  }
+  .stat { text-align: center; }
 
   .stat-number {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 72px;
+    font-size: 68px;
     line-height: 1;
     color: #fff;
   }
 
   .stat-label {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -168,60 +205,59 @@
     margin-top: 4px;
   }
 
-  /* Date line */
   .date {
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 600;
     letter-spacing: 4px;
     text-transform: uppercase;
     color: rgba(255,255,255,0.3);
-    margin-top: 8px;
-  }
-
-  /* Divider */
-  .divider {
-    width: 80px;
-    height: 2px;
-    background: rgba(255,255,255,0.15);
-    border-radius: 1px;
   }
 </style>
 </head>
 <body>
-  <div class="container">
-    <div class="top-bar">
-      <span>Florida Kraze Krush ECNL</span>
-      <span class="dot"></span>
-      <span>ECNL Southeast</span>
+  <div class="layout">
+    <!-- LEFT: Player photo -->
+    <div class="photo-area">
+      <!-- Replace the placeholder below with: <img src="kendall.jpg" alt="Kendall Neary"> -->
+      <span class="placeholder">Drop photo here</span>
     </div>
 
-    <div class="player-name">Kendall Neary</div>
-    <div class="number">#15 &nbsp;|&nbsp; Left Forward</div>
-
-    <div class="divider"></div>
-
-    <div class="matchup">
-      <span class="matchup-label">vs</span>
-      <span class="opponent">Jacksonville FC</span>
-    </div>
-
-    <div class="result">
-      <span class="result-w">W</span>
-      <span class="result-score">5 — 0</span>
-    </div>
-
-    <div class="stats">
-      <div class="stat">
-        <div class="stat-number">2</div>
-        <div class="stat-label">Goals</div>
+    <!-- RIGHT: Game info -->
+    <div class="info">
+      <div class="top-bar">
+        <span>Florida Kraze Krush ECNL</span>
+        <span class="dot"></span>
+        <span>ECNL Southeast</span>
       </div>
-      <div class="stat">
-        <div class="stat-number">1</div>
-        <div class="stat-label">Assist</div>
-      </div>
-    </div>
 
-    <div class="date">April 12, 2026</div>
+      <div class="player-name">Kendall Neary</div>
+      <div class="number">#15 &nbsp;|&nbsp; Left Forward</div>
+
+      <div class="divider"></div>
+
+      <div class="matchup">
+        <span class="matchup-label">vs</span>
+        <span class="opponent">Jacksonville FC</span>
+      </div>
+
+      <div class="result">
+        <span class="result-w">W</span>
+        <span class="result-score">5 — 0</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Goals</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">1</div>
+          <div class="stat-label">Assist</div>
+        </div>
+      </div>
+
+      <div class="date">April 12, 2026</div>
+    </div>
   </div>
 </body>
 </html>
